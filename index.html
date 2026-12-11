@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Victor Van Wonterghem | Portfolio</title>
+<meta name="description" content="Portfolio van Victor Van Wonterghem, student Idea & Innovation Management aan Howest: projecten, schoolprojecten, stage, kijkstages en blog.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Poppins:wght@200;300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--petrol:#035772;--deep:#044047;--abyss:#002c31;--aqua:#a2d2d7;--mist:#a5c8d4;--sea:#76aab0;--lime:#e0fd2c;--paper:#f6f9f5;--ink:#0b2a30;--soft:#3c5e64;
+--sky:linear-gradient(115deg,#a2d2d7 0%,#76aab0 32%,#035772 68%,#044047 100%)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:300 16.5px/1.75 Poppins,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",sans-serif;line-height:1.08;margin:0;color:var(--petrol)}
+h2{font-size:clamp(32px,4.6vw,54px);font-weight:500;letter-spacing:-.02em}
+h3{font-size:22px;font-weight:700}
+p{margin:0 0 1em;max-width:66ch}
+b,strong{font-weight:500}
+a{color:inherit}
+img{max-width:100%;display:block}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--lime);outline-offset:3px;border-radius:8px}
+.band{padding-block:clamp(56px,8vw,112px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin-inline:auto}
+.narrow{max-width:780px;margin-inline:auto}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;color:var(--petrol);margin-bottom:16px;font-size:15px;font-weight:400}
+.eyebrow:before{content:"";width:28px;height:2px;background:currentColor}
+.on-dark .eyebrow{color:var(--lime)}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 24px;border-radius:999px;border:2px solid var(--petrol);text-decoration:none;font-weight:400;color:var(--petrol);background:transparent;transition:transform .2s,background .2s,color .2s}
+.btn:hover{transform:translateY(-2px);background:var(--petrol);color:#fff}
+.btn.lime{background:var(--lime);border-color:var(--lime);color:var(--abyss);font-weight:500}
+.btn.lime:hover{background:#fff;border-color:#fff}
+.btn.ghost{border-color:rgba(255,255,255,.7);color:#fff}
+.btn.ghost:hover{background:#fff;color:var(--petrol)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.soon{font-size:14px;color:var(--soft);font-style:italic}
+
+/* header */
+#prog{position:fixed;top:0;left:0;height:3px;width:0;background:var(--lime);z-index:90}
+header{position:sticky;top:0;z-index:60;background:var(--sky);box-shadow:0 8px 30px rgba(0,44,49,.18)}
+header .bar{display:flex;align-items:center;gap:18px;min-height:72px;padding-inline:max(5vw,16px)}
+.logo{flex:none;font:700 15px "Space Grotesk",sans-serif;letter-spacing:.06em;color:var(--deep);text-decoration:none;border:3px solid var(--petrol);border-radius:16px;padding:7px 22px;background:rgba(255,255,255,.18);transition:background .2s}
+.logo:hover{background:rgba(255,255,255,.4)}
+nav{margin-left:auto;display:flex;background:rgba(3,87,114,.92);border-radius:14px;padding:4px;overflow-x:auto;scrollbar-width:none}
+nav a{flex:none;text-decoration:none;color:var(--paper);font-size:15px;padding:9px 14px;border-radius:10px;transition:color .2s,background .2s}
+nav a:hover{background:rgba(255,255,255,.08)}
+nav a.on{color:var(--lime)}
+@media(max-width:860px){header .bar{flex-wrap:wrap;gap:8px;padding-block:10px}nav{margin-left:0;width:100%}}
+
+.view{display:none}
+.view.show{display:block;animation:in .45s ease-out}
+@keyframes in{from{opacity:0;transform:translateY(14px)}}
+
+/* page heads */
+.phead{background:var(--sky);color:#fff;padding:clamp(48px,7vw,96px) max(5vw,16px) clamp(40px,5vw,72px)}
+.phead h1{color:#fff;font-size:clamp(40px,6vw,80px);font-weight:500;letter-spacing:-.03em}
+.phead p{color:#e3f0f2;font-size:clamp(17px,1.6vw,20px);margin-top:18px}
+.crumb{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:999px;background:rgba(0,44,49,.45);color:#fff;font-size:15px;margin-bottom:22px;text-decoration:none}
+.crumb:hover{background:var(--abyss)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.tags span{background:var(--lime);color:var(--abyss);border-radius:999px;padding:4px 12px;font-size:14px;font-weight:500}
+
+/* home */
+.hero{background:var(--sky);padding-top:clamp(36px,5vw,64px)}
+.panel{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);background:var(--mist);border-radius:28px;overflow:hidden;box-shadow:0 40px 80px rgba(0,44,49,.28)}
+.panel .txt{padding:clamp(28px,6vw,88px)}
+.hero h1{font-size:clamp(44px,6.6vw,88px);font-weight:400;letter-spacing:-.03em}
+.welcome{font:500 clamp(19px,2vw,23px) "Space Grotesk",sans-serif;color:var(--deep);margin:26px 0 10px}
+.hero p{color:#12404a;font-weight:400}
+.motto{display:inline-block;margin-top:6px;font:700 17px "Space Grotesk",sans-serif;color:var(--petrol);background:var(--lime);padding:6px 14px;border-radius:10px}
+.portrait{position:relative;background:#e9eef0;min-height:380px}
+.portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s}
+.panel:hover .portrait img{transform:scale(1.04)}
+.chip{position:absolute;left:18px;bottom:18px;background:rgba(0,44,49,.86);color:var(--paper);font-size:14px;padding:8px 14px;border-radius:999px}
+.chip b{color:var(--lime)}
+.why{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,5vw,72px);color:#fff;padding-top:clamp(48px,6vw,88px)}
+.why h2{color:#fff}
+.why p{color:#dcecef;font-size:17.5px}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:clamp(36px,5vw,64px)}
+.stats div{background:rgba(0,44,49,.38);border:1px solid rgba(255,255,255,.14);border-radius:18px;padding:20px 22px}
+.stats b{display:block;font:500 clamp(30px,3.6vw,44px) "Space Grotesk",sans-serif;color:var(--lime)}
+.stats span{color:#dcecef;font-size:14.5px}
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.tile{position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-height:300px;border-radius:24px;overflow:hidden;text-decoration:none;color:#fff;background:var(--deep)}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55;transition:transform .8s,opacity .4s}
+.tile:hover img{transform:scale(1.06);opacity:.4}
+.tile div{position:relative;padding:24px}
+.tile h3{color:#fff;font-size:26px;font-weight:500}
+.tile span{color:var(--lime);font-size:15px}
+@media(max-width:860px){.panel{grid-template-columns:minmax(0,1fr)}.portrait{min-height:440px;order:-1}.why{grid-template-columns:minmax(0,1fr)}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.tiles{grid-template-columns:minmax(0,1fr)}}
+
+/* about */
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,96px)}
+.lead{font-size:clamp(18px,1.7vw,21px);color:var(--petrol);font-weight:400}
+.kracht{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0 30px}
+.kracht span{border:2px solid var(--aqua);background:#fff;border-radius:999px;padding:7px 16px;font-size:15px;font-weight:400;color:var(--deep);transition:background .2s,border-color .2s}
+.kracht span:hover{background:var(--lime);border-color:var(--lime)}
+.tl{list-style:none;margin:0;padding:0}
+.tl li{display:grid;grid-template-columns:118px minmax(0,1fr);gap:18px;padding:20px 0;border-top:1px solid #d7e5e8}
+.tl li:last-child{border-bottom:1px solid #d7e5e8}
+.tl .yr{font:500 15px "Space Grotesk",sans-serif;color:var(--sea)}
+.tl b{display:block;font:700 18px "Space Grotesk",sans-serif;color:var(--petrol)}
+.tl span{color:var(--soft);font-size:15px}
+.tl li.edu .yr{color:var(--petrol)}
+@media(max-width:860px){.about{grid-template-columns:minmax(0,1fr)}.tl li{grid-template-columns:minmax(0,1fr);gap:2px}}
+
+/* grids & cards */
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px;margin-bottom:36px}
+.tabs{display:flex;flex-wrap:wrap;gap:6px;background:#fff;border-radius:16px;padding:6px;box-shadow:0 4px 18px rgba(3,87,114,.08)}
+.tabs button{min-height:44px;padding:0 16px;border:0;border-radius:12px;background:transparent;color:var(--deep)}
+.tabs button.on{background:var(--petrol);color:#fff}
+.tabs em{font-style:normal;margin-left:6px;font-size:13px;opacity:.7}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:22px}
+.card{display:flex;flex-direction:column;background:#fff;border-radius:22px;overflow:hidden;text-decoration:none;box-shadow:0 2px 0 #dfeaec;transition:transform .3s,box-shadow .3s}
+.card:hover{transform:translateY(-6px);box-shadow:0 26px 46px rgba(3,87,114,.18)}
+.card .img{aspect-ratio:16/10;background:var(--sky);position:relative;overflow:hidden;display:grid;place-items:center}
+.card .img img{width:100%;height:100%;object-fit:cover;transition:transform .7s}
+.card:hover .img img{transform:scale(1.06)}
+.card .img i{position:absolute;top:14px;left:14px;font-style:normal;font-size:13px;background:var(--lime);color:var(--abyss);padding:4px 10px;border-radius:999px;font-weight:500}
+.card .img b{font:500 30px "Space Grotesk",sans-serif;color:#fff;text-align:center;padding:0 20px;line-height:1.05}
+.card .body{padding:20px 22px 24px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card .d{font:500 14px "Space Grotesk",sans-serif;color:var(--sea)}
+.card p{color:var(--soft);font-size:15px;margin:0}
+.card .more{margin-top:auto;padding-top:10px;color:var(--petrol);font-weight:500}
+.card.empty{background:transparent;border:2px dashed #bcd5da;box-shadow:none;pointer-events:none}
+.card.empty .img{background:transparent}
+.card.empty .img b{color:var(--sea);font-size:46px}
+.card.hide{display:none}
+
+/* article */
+.art{padding-block:clamp(40px,6vw,80px);padding-inline:max(5vw,16px)}
+.art h2{font-size:clamp(24px,2.6vw,32px);margin:44px 0 14px}
+.art p{font-size:17.5px;max-width:none}
+.art ul{margin:0 0 1.2em;padding:0;list-style:none;display:grid;gap:8px}
+.art li{position:relative;padding:12px 16px 12px 44px;background:#fff;border-radius:14px;border:1px solid #e0ecee}
+.art li:before{content:"";position:absolute;left:18px;top:21px;width:10px;height:10px;border-radius:50%;background:var(--lime);box-shadow:0 0 0 3px var(--petrol)}
+.art figure{margin:28px 0;cursor:zoom-in}
+.art figure img{width:100%;border-radius:20px;box-shadow:0 18px 40px rgba(0,44,49,.15)}
+.art figcaption{font-size:14px;color:var(--soft);margin-top:8px;text-align:center}
+.art .row{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px;margin:28px 0}
+.art .row figure{margin:0}
+.art .row img{aspect-ratio:4/3;object-fit:cover}
+.cover{margin-top:-1px;background:var(--sky);padding:0 max(5vw,16px)}
+.cover img{max-width:1100px;width:100%;margin:0 auto;border-radius:24px;aspect-ratio:16/8;object-fit:cover;box-shadow:0 30px 60px rgba(0,44,49,.3);transform:translateY(40px)}
+.next{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:56px}
+.next a{display:flex;flex-direction:column;gap:6px;padding:20px 22px;border-radius:18px;background:#fff;border:1px solid #dfeaec;text-decoration:none;transition:border-color .2s}
+.next a:hover{border-color:var(--petrol)}
+.next span{font-size:14px;color:var(--sea)}
+.next b{font:500 17px "Space Grotesk",sans-serif;color:var(--petrol)}
+@media(max-width:700px){.next{grid-template-columns:minmax(0,1fr)}}
+
+/* project page */
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:12px;margin-top:-34px;position:relative}
+.facts div{background:#fff;border-radius:18px;padding:18px 20px;box-shadow:0 14px 30px rgba(0,44,49,.12)}
+.facts span{display:block;font-size:13.5px;color:var(--sea)}
+.facts b{font:500 17px "Space Grotesk",sans-serif;color:var(--petrol)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.two img{border-radius:22px;box-shadow:0 24px 50px rgba(0,44,49,.18);cursor:zoom-in}
+@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}
+.versus{background:var(--abyss);color:#fff;border-radius:28px;padding:clamp(24px,4vw,52px)}
+.versus h3,.versus h2{color:#fff}
+.switch{display:inline-flex;background:rgba(255,255,255,.08);border-radius:999px;padding:5px;margin:20px 0 26px}
+.switch button{min-height:44px;padding:0 22px;border:0;border-radius:999px;background:transparent;color:#cfe3e6;font-weight:400}
+.switch button.on{background:var(--lime);color:var(--abyss);font-weight:500}
+.vs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
+.vs article{border-radius:20px;padding:24px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);transition:opacity .35s,transform .35s,border-color .35s}
+.vs article.dim{opacity:.35;transform:scale(.97)}
+.vs article.hi{border-color:var(--lime)}
+.vs p{color:#cfe3e6}
+.vs ul{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:6px}
+.vs li{font-size:15px}
+.vs .p:before{content:"+ ";color:var(--lime);font-weight:500}
+.vs .m:before{content:"– ";color:#ff9b7a;font-weight:500}
+.meter{margin-top:26px;display:grid;gap:12px}
+.meter div{display:grid;grid-template-columns:120px minmax(0,1fr);gap:12px;align-items:center;font-size:14px;color:#cfe3e6}
+.meter i{display:block;height:12px;border-radius:99px;background:rgba(255,255,255,.1);overflow:hidden}
+.meter i:after{content:"";display:block;height:100%;width:var(--w);background:var(--lime);border-radius:99px;transition:width .6s}
+@media(max-width:700px){.vs{grid-template-columns:minmax(0,1fr)}}
+.mech{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.mech article{background:#fff;border-radius:20px;padding:24px;border:1px solid #dfeaec;transition:transform .25s,border-color .25s}
+.mech article:hover{transform:translateY(-4px);border-color:var(--petrol)}
+.mech b{display:grid;place-items:center;width:44px;height:44px;border-radius:14px;background:var(--lime);color:var(--abyss);font:700 18px "Space Grotesk",sans-serif;margin-bottom:14px}
+.mech h3{font-size:19px}
+.mech p{color:var(--soft);font-size:15px;margin:6px 0 0}
+@media(max-width:900px){.mech{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.mech{grid-template-columns:minmax(0,1fr)}}
+.gal{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px}
+.gal figure{flex:0 0 min(80%,440px);scroll-snap-align:start;margin:0;cursor:zoom-in}
+.gal img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:18px}
+.gal figcaption{font-size:14px;color:var(--soft);margin-top:6px}
+.arrows{display:flex;gap:8px}
+.arrows button{width:48px;height:48px;border-radius:50%;border:2px solid var(--petrol);background:#fff;color:var(--petrol);font-size:19px}
+.arrows button:hover{background:var(--petrol);color:#fff}
+.team{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+.team span{display:flex;align-items:center;gap:10px;background:#fff;border:1px solid #dfeaec;border-radius:999px;padding:6px 16px 6px 6px}
+.team i{width:36px;height:36px;border-radius:50%;background:var(--sky);display:grid;place-items:center;font-style:normal;color:#fff;font:700 15px "Space Grotesk",sans-serif}
+
+/* stage band */
+.stageband{background:var(--sky);border-radius:28px;padding:clamp(26px,4vw,52px);color:#fff;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;margin-top:56px}
+.stageband h3{color:#fff;font-size:clamp(28px,3.4vw,40px);font-weight:500}
+.stageband p{color:#e3f0f2}
+.steps{display:grid;gap:10px;list-style:none;padding:0;margin:0}
+.steps li{display:flex;gap:14px;align-items:center;background:rgba(0,44,49,.4);border-radius:14px;padding:14px 18px}
+.steps b{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--lime);color:var(--abyss);font:700 15px "Space Grotesk",sans-serif}
+@media(max-width:860px){.stageband{grid-template-columns:minmax(0,1fr)}}
+
+/* industry */
+.ind{background:var(--abyss);color:#fff;position:relative;overflow:hidden}
+.ind:before{content:"";position:absolute;inset:0;background:radial-gradient(60% 80% at 85% 10%,rgba(118,170,176,.35),transparent 70%)}
+.ind .wrap{position:relative}
+.ind h2,.ind h3{color:#fff}
+.ks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.k{border-radius:22px;padding:26px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);display:flex;flex-direction:column;gap:12px;text-decoration:none;min-height:230px;transition:background .25s,transform .25s}
+a.k:hover{background:rgba(255,255,255,.12);transform:translateY(-4px)}
+.k .n{font:500 56px/1 "Space Grotesk",sans-serif;color:var(--lime)}
+.k p{color:#bcd5da;margin:0;font-size:15px}
+.k .r{margin-top:auto;color:var(--lime);font-weight:500}
+.k.todo{border-style:dashed}
+.k.todo .n{color:rgba(255,255,255,.25)}
+@media(max-width:860px){.ks{grid-template-columns:minmax(0,1fr)}}
+.evs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:16px}
+.ev{position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-height:220px;border-radius:20px;overflow:hidden;text-decoration:none;background:var(--deep)}
+.ev img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.45;transition:transform .7s,opacity .3s}
+.ev:hover img{transform:scale(1.06);opacity:.3}
+.ev div{position:relative;padding:20px}
+.ev b{display:block;font:500 20px "Space Grotesk",sans-serif;color:#fff}
+.ev span{color:var(--lime);font-size:14px}
+
+/* contact */
+.contact{background:var(--sky);color:#fff}
+.contact .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:start}
+.contact h2{color:#fff;font-size:clamp(40px,5.6vw,68px)}
+.cl{list-style:none;padding:0;margin:30px 0 0}
+.cl li{display:grid;grid-template-columns:96px minmax(0,1fr);gap:12px;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.2)}
+.cl span{color:#d3e7ea;font-size:14px}
+.cl a{overflow-wrap:anywhere;text-decoration-color:var(--lime)}
+form{background:#fff;color:var(--ink);border-radius:26px;padding:clamp(22px,3vw,36px);display:grid;gap:14px;grid-template-columns:minmax(0,1fr) minmax(0,1fr);box-shadow:0 30px 60px rgba(0,44,49,.25)}
+form h3,form .full,#fmsg{grid-column:1/-1}
+form label{display:grid;gap:6px;font-size:14px;color:var(--soft);font-weight:400}
+form input,form textarea{font:16px Poppins,sans-serif;padding:12px 14px;border-radius:12px;border:2px solid #d7e5e8;background:var(--paper);color:var(--ink);min-height:48px}
+form input:focus,form textarea:focus{border-color:var(--petrol);outline:0;background:#fff}
+form .btn{background:var(--petrol);color:#fff;justify-self:start}
+#fmsg{margin:0;color:var(--petrol)}
+@media(max-width:860px){.contact .in{grid-template-columns:minmax(0,1fr)}form{grid-template-columns:minmax(0,1fr)}}
+footer{background:var(--abyss);color:#9fc0c6;padding:26px max(5vw,16px);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+
+/* lightbox */
+#lb{position:fixed;inset:0;z-index:100;background:rgba(0,30,34,.94);display:none;place-items:center;padding:20px}
+#lb.open{display:grid}
+#lb img{max-height:86vh;max-width:min(1200px,94vw);border-radius:14px}
+#lb p{color:#cfe3e6;text-align:center;margin:10px auto 0}
+#lb button{position:absolute;width:52px;height:52px;border-radius:50%;border:0;background:rgba(255,255,255,.12);color:#fff;font-size:22px}
+#lb button:hover{background:var(--lime);color:var(--abyss)}
+#lbx{top:18px;right:18px}#lbp{left:18px;top:50%}#lbn{right:18px;top:50%}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div id="prog"></div>
+<header>
+  <div class="bar">
+    <a class="logo" href="#home">PORTFOLIO</a>
+    <nav id="nav" aria-label="Hoofdmenu">
+      <a href="#home" data-r="home">Home</a>
+      <a href="#over-mij" data-r="over-mij">Over mij</a>
+      <a href="#portfolio" data-r="portfolio">Portfolio</a>
+      <a href="#blog" data-r="blog">Blog</a>
+      <a href="#meet-the-industry" data-r="meet-the-industry">Meet the industry</a>
+      <a href="#contact" data-r="contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<!-- HOME -->
+<section class="view" id="v-home">
+  <div class="hero band">
+    <div class="wrap">
+      <div class="panel">
+        <div class="txt">
+          <h1>Victor Van Wonterghem</h1>
+          <p class="welcome">Welkom! Ik ben Victor.</p>
+          <p>Ik volg de boeiende richting <b>Idea &amp; Innovation Management</b>, met een passie voor duurzaam ondernemen en toekomstgerichte innovatie. Ik geloof dat creativiteit en ondernemerschap de sleutel zijn tot positieve verandering.</p>
+          <p>Met een open blik zoek ik naar vernieuwende ideeën die niet alleen impact maken op de markt, maar ook bijdragen aan een duurzamere wereld.</p>
+          <span class="motto">Samen bouwen aan een betere toekomst!</span>
+          <div class="cta"><a class="btn" href="#portfolio">Bekijk mijn portfolio</a><a class="btn" href="http://www.linkedin.com/in/victor-van-wonterghem-39a175387" target="_blank" rel="noopener">LinkedIn</a></div>
+        </div>
+        <div class="portrait">
+          <img src="https://static.wixstatic.com/media/3e3147_3dc1bfe852e9477a8c0da87bc2797ad4~mv2.jpg/v1/fill/w_760,h_1000,al_c,q_85,enc_auto/3e3147_3dc1bfe852e9477a8c0da87bc2797ad4~mv2.jpg" alt="Portret van Victor Van Wonterghem">
+          <span class="chip">Student <b>IIM</b> · Howest</span>
+        </div>
+      </div>
+      <div class="why">
+        <div><span class="eyebrow" style="color:var(--lime)">Waarom deze website</span><h2>Van idee tot impact</h2></div>
+        <div>
+          <p>Als student Idea &amp; Innovation Management gebruik ik deze plek om mijn ontwikkeling, projecten en passies te delen. Hier krijg je een beeld van wie ik ben, wat mij drijft en welke richting ik op wil.</p>
+          <p>Ontdek wie ik ben en wat ik doe, in het kader van de interessante richting IIM.</p>
+        </div>
+      </div>
+      <div class="stats">
+        <div><b>2025</b><span>start bachelor IIM aan Howest</span></div>
+        <div><b>6</b><span>events en bedrijfsbezoeken</span></div>
+        <div><b>4</b><span>studentenjobs naast mijn studie</span></div>
+        <div><b>1</b><span>stage bij Normec Praxis</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="band">
+    <div class="wrap">
+      <div class="head"><div><span class="eyebrow">Ontdek</span><h2>Waar wil je beginnen?</h2></div></div>
+      <div class="tiles" id="tiles"></div>
+    </div>
+  </div>
+</section>
+
+<!-- OVER MIJ -->
+<section class="view" id="v-over-mij">
+  <div class="phead"><div class="wrap"><span class="eyebrow" style="color:var(--lime)">Over mij</span><h1>Gedreven door nieuwsgierigheid en samenwerking</h1></div></div>
+  <div class="band"><div class="wrap about">
+    <div>
+      <p class="lead">Ik ben Victor, student Idea &amp; Innovation Management. Ik zoek steeds naar manieren om te vernieuwen en te verbeteren.</p>
+      <p>Mijn opleiding leert me creatief denken te koppelen aan ondernemerschap en innovatie, precies wat me motiveert om oplossingen te creëren met echte impact.</p>
+      <p>In mijn vrije tijd sport ik graag en werk ik in de horeca, wat me actief, sociaal en flexibel houdt. Mijn doel is om uit te groeien tot een toekomstgerichte denker die kansen ziet én benut.</p>
+      <h3 style="margin:30px 0 12px">Mijn kracht</h3>
+      <div class="kracht"><span>Creatief denken</span><span>Ideeën genereren</span><span>Concepten uitwerken</span><span>Samenwerken</span><span>Nieuwsgierigheid</span></div>
+      <div class="cta"><a class="btn lime" href="https://1f439d1b-6f40-4bdc-8ffd-6c1a09bc5a58.filesusr.com/ugd/3e3147_11999146c4464f70bd16758dc915225b.pdf" target="_blank" rel="noopener">Bekijk mijn cv</a><a class="btn" href="http://www.linkedin.com/in/victor-van-wonterghem-39a175387" target="_blank" rel="noopener">LinkedIn</a></div>
+    </div>
+    <div><h3 style="margin-bottom:18px">School en ervaring</h3><ol class="tl" id="tl"></ol></div>
+  </div></div>
+</section>
+
+<!-- PORTFOLIO -->
+<section class="view" id="v-portfolio">
+  <div class="phead"><div class="wrap"><span class="eyebrow" style="color:var(--lime)">Mijn portfolio</span><h1>Projecten</h1><p>Een verzameling van projecten die mijn ontwikkeling laten zien als student Idea &amp; Innovation Management. Het gaat niet alleen om het eindresultaat, maar vooral om het proces van idee tot impact.</p></div></div>
+  <div class="band"><div class="wrap">
+    <div class="head"><h2>Alle projecten</h2><div class="tabs" id="tabs" role="tablist" aria-label="Soort project"></div></div>
+    <div class="grid" id="grid"></div>
+    <div class="stageband">
+      <div><span class="eyebrow" style="color:var(--lime)">Stage</span><h3>Mijn stage bij Normec Praxis</h3><p style="margin-top:14px">Het bedrijf, mijn opdracht, wat ik deed en wat ik leerde.</p><a class="btn lime" href="#project/stage-normec-praxis">Open de stagepagina</a></div>
+      <ol class="steps"><li><b>1</b>Het bedrijf</li><li><b>2</b>Mijn rol en opdracht</li><li><b>3</b>Wat ik deed</li><li><b>4</b>Wat ik leerde</li></ol>
+    </div>
+  </div></div>
+</section>
+
+<!-- PROJECT DETAIL -->
+<section class="view" id="v-project"></section>
+
+<!-- BLOG -->
+<section class="view" id="v-blog">
+  <div class="phead"><div class="wrap"><span class="eyebrow" style="color:var(--lime)">Blog</span><h1>Wat ik meemaakte en leerde</h1><p>Bedrijfsbezoeken, netwerkevents, keynotes en projecten, telkens met wat ik meeneem.</p></div></div>
+  <div class="band"><div class="wrap"><div class="grid" id="bloggrid"></div></div></div>
+</section>
+
+<!-- BLOG POST -->
+<section class="view" id="v-post"></section>
+
+<!-- INDUSTRY -->
+<section class="view" id="v-meet-the-industry">
+  <div class="phead"><div class="wrap"><span class="eyebrow" style="color:var(--lime)">Meet the industry</span><h1>Kijkstages, bedrijfsbezoeken en netwerkevents</h1><p>Waar ik bedrijven en ondernemers van dichtbij leerde kennen.</p></div></div>
+  <div class="band ind"><div class="wrap">
+    <h2 style="margin-bottom:24px">Kijkstages</h2>
+    <div class="ks" id="ks"></div>
+    <h2 style="margin:64px 0 24px">Bedrijfsbezoeken en events</h2>
+    <div class="evs" id="evs"></div>
+  </div></div>
+</section>
+
+<!-- CONTACT -->
+<section class="view" id="v-contact">
+  <div class="band contact" style="min-height:70vh"><div class="wrap in">
+    <div>
+      <span class="eyebrow" style="color:var(--lime)">Contact</span>
+      <h2>Contacteer mij</h2>
+      <ul class="cl">
+        <li><span>E-mail</span><a href="mailto:vanwonterghemvictor@gmail.com">vanwonterghemvictor@gmail.com</a></li>
+        <li><span>School</span><a href="mailto:victor.van.wonterghem@student.howest.be">victor.van.wonterghem@student.howest.be</a></li>
+        <li><span>Telefoon</span><a href="tel:+32467035669">+32 467 03 56 69</a></li>
+        <li><span>Adres</span>Krekelmotestraat 100, Izegem</li>
+        <li><span>LinkedIn</span><a href="http://www.linkedin.com/in/victor-van-wonterghem-39a175387" target="_blank" rel="noopener">Victor Van Wonterghem</a></li>
+      </ul>
+    </div>
+    <form id="form">
+      <h3>Stuur me een bericht</h3>
+      <label>Voornaam<input id="fn" autocomplete="given-name" required></label>
+      <label>Achternaam<input id="ln" autocomplete="family-name"></label>
+      <label class="full">E-mail<input id="em" type="email" autocomplete="email" required></label>
+      <label class="full">Bericht<textarea id="msg" rows="5" required></textarea></label>
+      <button class="btn" type="submit">Open in mijn mailprogramma</button>
+      <p id="fmsg" aria-live="polite"></p>
+    </form>
+  </div></div>
+</section>
+</main>
+
+<footer><div class="wrap"><span>© 2026 Victor Van Wonterghem</span><span>Dankjewel om me te contacteren!</span></div></footer>
+
+<div id="lb" role="dialog" aria-modal="true" aria-label="Foto"><button id="lbx" aria-label="Sluiten">×</button><button id="lbp" aria-label="Vorige foto">←</button><div><img id="lbi" alt=""><p id="lbc"></p></div><button id="lbn" aria-label="Volgende foto">→</button></div>
+
+<script src="projects.js"></script>
+<script src="blog.js"></script>
+<script>
+{
+const P=window.PROJECTEN||[],B=(window.BLOG||[]).slice().sort((a,b)=>b.date.localeCompare(a.date)),K=window.KIJKSTAGES||[];
+const SOORT={project:"Project",school:"Schoolproject",stage:"Stage"};
+const PLAATS={"je-moet-er-gewoon-voor-gaan":"Start@K Kortrijk","netwerken-hoeft-niet-spannend-te-zijn-weet-jij-hoe":"Lean Coffee bij Cronos","op-zoek-naar-kansen-in-kortrijk-xpo":"Jobhappening Kortrijk Xpo","hetty-helsmoortel-bij-howest-een-blik-op-de-technologie-van-morgen":"Keynote Hetty Helsmoortel","van-snelheid-tot-duurzaamheid-hoe-ardo-inzet-op-kwaliteit-in-elke-stap":"Bedrijfsbezoek Ardo","van-vragen-stellen-tot-waarde-creëren-wat-conxion-mij-leerde-over-technologie":"Bedrijfsbezoek ConXioN"};
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const img=(id,w=1400)=>`https://static.wixstatic.com/media/${id}/v1/fit/w_${w},h_${w},q_85,enc_auto/${id}`;
+const fill=(id,w=800,h=500)=>`https://static.wixstatic.com/media/${id}/v1/fill/w_${w},h_${h},al_c,q_80,enc_auto/${id}`;
+const datum=d=>new Date(d).toLocaleDateString('nl-BE',{day:'numeric',month:'long',year:'numeric'});
+const $=id=>document.getElementById(id);
+
+/* static lists */
+$('tl').innerHTML=[["2025 – nu","Hogeschool Howest","Bachelor Idea & Innovation Management",1],["2023 – nu","Café Lungo","Bediening en klantvriendelijke service, drankjes en gerechten, kassawerk en betalingen"],["2024 – 2025","Bekafun bv","Assistentie in boekhouding, documentatie en facturen verwerken"],["2024 – 2025","JobFixers bv","Administratieve ondersteuning, bedrijven opbellen en kandidaten opvolgen"],["2022 – 2023","Carrefour","Klantenservice en kassawerk, voorraadbeheer, winkelpresentatie"],["2019 – 2025","Prizma IDP Izegem","Bedrijf en organisatie",1]].map(r=>`<li class="${r[3]?'edu':''}"><span class="yr">${r[0]}</span><div><b>${esc(r[1])}</b><span>${esc(r[2])}</span></div></li>`).join('');
+
+const pcard=p=>`<a class="card" data-s="${p.soort}" href="#project/${p.id}"><div class="img"><i>${SOORT[p.soort]||''}</i>${p.cover?`<img loading="lazy" src="${fill(p.cover)}" alt="">`:`<b>${esc(p.titel)}</b>`}</div><div class="body">${p.jaar?`<span class="d">${p.jaar}</span>`:''}<h3>${esc(p.titel)}</h3><p>${esc(p.kort)}</p><span class="more">Bekijk project →</span></div></a>`;
+const bcard=b=>`<a class="card" href="#blog/${encodeURIComponent(b.slug)}"><div class="img">${b.cover?`<img loading="lazy" src="${fill(b.cover)}" alt="">`:''}</div><div class="body"><span class="d">${datum(b.date)}</span><h3>${esc(b.title)}</h3><p>${esc(b.excerpt||'')}</p><span class="more">Lees meer →</span></div></a>`;
+const leeg=[["project","Volgend project"],["school","Volgend schoolproject"]];
+$('grid').innerHTML=P.filter(p=>p.soort!='stage').map(pcard).join('')+leeg.map(l=>`<div class="card empty" data-s="${l[0]}"><div class="img"><b>+</b></div><div class="body"><h3>${l[1]}</h3><p class="soon">Komt binnenkort</p></div></div>`).join('');
+const F=[["alle","Alles"],["project","Projecten"],["school","Schoolprojecten"]];
+$('tabs').innerHTML=F.map((f,i)=>`<button role="tab" class="${i?'':'on'}" data-f="${f[0]}">${f[1]}<em>${P.filter(p=>p.soort!='stage'&&(f[0]=='alle'||p.soort==f[0])).length}</em></button>`).join('');
+$('tabs').onclick=e=>{const b=e.target.closest('button');if(!b)return;$('tabs').querySelectorAll('button').forEach(x=>x.classList.toggle('on',x==b));$('grid').querySelectorAll('.card').forEach(c=>c.classList.toggle('hide',b.dataset.f!='alle'&&c.dataset.s!=b.dataset.f));};
+$('bloggrid').innerHTML=B.map(bcard).join('');
+$('ks').innerHTML=K.map(k=>k.pdf?`<a class="k" href="${k.pdf}" target="_blank" rel="noopener"><span class="n">${k.n}</span><h3>${esc(k.titel)}</h3><p>${esc(k.tekst)}</p><span class="r">Open het verslag →</span></a>`:`<div class="k todo"><span class="n">${k.n}</span><h3>${esc(k.titel)}</h3><p>${esc(k.tekst)}</p></div>`).join('');
+$('evs').innerHTML=B.filter(b=>PLAATS[b.slug]).map(b=>`<a class="ev" href="#blog/${encodeURIComponent(b.slug)}">${b.cover?`<img loading="lazy" src="${fill(b.cover,700,500)}" alt="">`:''}<div><span>${datum(b.date)}</span><b>${esc(PLAATS[b.slug])}</b></div></a>`).join('');
+const circ=P[0];
+$('tiles').innerHTML=[[circ?`#project/${circ.id}`:'#portfolio',circ?.cover,'Portfolio','Bekijk mijn projecten'],['#blog',B[0]?.cover,'Blog','Lees mijn verhalen'],['#meet-the-industry',(B.find(b=>b.slug.startsWith('van-snelheid'))||B[1])?.cover,'Meet the industry','Kijkstages en bezoeken']].map(t=>`<a class="tile" href="${t[0]}">${t[1]?`<img loading="lazy" src="${fill(t[1],800,600)}" alt="">`:''}<div><h3>${t[2]}</h3><span>${t[3]} →</span></div></a>`).join('');
+
+/* blog post body */
+const body=lines=>{let h='',list=[],imgs=[];
+ const flushL=()=>{if(list.length){h+=`<ul>${list.map(l=>`<li>${esc(l)}</li>`).join('')}</ul>`;list=[];}};
+ const flushI=()=>{if(imgs.length==1)h+=fig(imgs[0]);else if(imgs.length)h+=`<div class="row">${imgs.map(fig).join('')}</div>`;imgs=[];};
+ const fig=i=>`<figure data-lb="${esc(i[0])}" data-cap="${esc(i[1])}"><img loading="lazy" src="${img(i[0],1400)}" alt="${esc(i[1])}">${i[1]?`<figcaption>${esc(i[1])}</figcaption>`:''}</figure>`;
+ for(const l of lines){
+  if(/^\[.*foto.*\]$/i.test(l))continue;
+  if(l.startsWith('IMG: ')){flushL();const [id,cap]=l.slice(5).split(' | ');if(id)imgs.push([id.trim(),(cap||'').trim()]);continue;}
+  flushI();
+  if(l.startsWith('- ')){list.push(l.slice(2));continue;}
+  flushL();
+  if(l.startsWith('H: '))h+=`<h2>${esc(l.slice(3))}</h2>`;else h+=`<p>${esc(l)}</p>`;
+ }
+ flushL();flushI();return h;};
+
+/* views */
+const show=v=>{document.querySelectorAll('.view').forEach(x=>x.classList.toggle('show',x.id=='v-'+v));};
+const project=id=>{const p=P.find(x=>x.id==id);if(!p)return go('portfolio');
+ const fotos=p.fotos||[];
+ let h=`<div class="phead"><div class="wrap"><a class="crumb" href="#portfolio">← Terug naar portfolio</a><span class="eyebrow" style="color:var(--lime);display:flex">${esc(p.ondertitel||SOORT[p.soort])}</span><h1>${esc(p.titel)}</h1><p>${esc(p.kort)}</p><div class="tags"><span>${SOORT[p.soort]}</span>${p.jaar?`<span>${p.jaar}</span>`:''}</div></div></div>`;
+ h+=`<div class="band" style="padding-top:0"><div class="wrap"><div class="facts">${p.feiten.map(f=>`<div><span>${esc(f[0])}</span><b>${esc(f[1])}</b></div>`).join('')}</div>`;
+ h+=`<div class="two" style="margin-top:64px"><div><span class="eyebrow">Over het project</span>${p.intro.map(t=>`<p>${esc(t)}</p>`).join('')}${p.doel?`<p><b>${esc(p.doel)}</b></p>`:''}</div>${fotos[0]?`<img data-lb="${fotos[0][0]}" data-cap="${esc(fotos[0][1])}" src="${img(fotos[0][0],1200)}" alt="${esc(fotos[0][1])}">`:'<div></div>'}</div>`;
+ if(p.systemen){const s=p.systemen;
+  h+=`<div class="versus" style="margin-top:72px"><span class="eyebrow" style="color:var(--lime)">Het concept</span><h2>Twee economieën, één keuze</h2><p style="color:#cfe3e6;margin-top:14px">Spelers moeten voortdurend strategische keuzes maken: gaan ze voor kortetermijnwinst, of investeren ze in circulaire oplossingen die op lange termijn beter zijn? Probeer het zelf:</p>
+  <div class="switch" role="tablist"><button class="on" data-k="lineair">Ik kies snelle winst</button><button data-k="circulair">Ik kies circulair</button></div>
+  <div class="vs">${['lineair','circulair'].map(k=>`<article data-k="${k}"><h3>${esc(s[k].titel)}</h3><p>${esc(s[k].tekst)}</p><ul>${s[k].plus.map(x=>`<li class="p">${esc(x)}</li>`).join('')}${s[k].min.map(x=>`<li class="m">${esc(x)}</li>`).join('')}</ul></article>`).join('')}</div>
+  <div class="meter" id="meter"></div><p style="color:#8fb3b9;font-size:13.5px;margin-top:10px">Illustratie van de afweging in het spel, geen spelscores.</p></div>`;}
+ if(p.mechanieken)h+=`<div style="margin-top:72px"><span class="eyebrow">Spelmechanieken</span><h2 style="margin-bottom:28px">Strategie, interactie en een tikje geluk</h2><div class="mech">${p.mechanieken.map((m,i)=>`<article><b>${i+1}</b><h3>${esc(m[0])}</h3><p>${esc(m[1])}</p></article>`).join('')}</div><p style="margin-top:22px">Door deze elementen ontstaat een dynamisch spel waarin spelers niet alleen geluk nodig hebben, maar vooral strategisch moeten nadenken over duurzame keuzes.</p></div>`;
+ if(p.secties)h+=`<div class="narrow art" style="padding-inline:0">${p.secties.map(s=>`<h2>${esc(s[0])}</h2><p class="soon">${esc(s[1])}</p>`).join('')}</div>`;
+ if(fotos.length>1)h+=`<div style="margin-top:72px"><div class="head"><div><span class="eyebrow">Fotoreeks</span><h2>Het spel in beeld</h2></div><div class="arrows"><button data-g="-1" aria-label="Vorige">←</button><button data-g="1" aria-label="Volgende">→</button></div></div><div class="gal" id="gal">${fotos.map(f=>`<figure data-lb="${f[0]}" data-cap="${esc(f[1])}"><img loading="lazy" src="${img(f[0],1000)}" alt="${esc(f[1])}"><figcaption>${esc(f[1])}</figcaption></figure>`).join('')}</div></div>`;
+ if(p.waarde)h+=`<div class="two" style="margin-top:72px"><div><span class="eyebrow">Educatieve waarde</span><h2>Leren door te doen</h2></div><div><p>${esc(p.waarde)}</p>${p.feiten.find(f=>f[0]=='Team')?`<div class="team">${p.feiten.find(f=>f[0]=='Team')[1].split(/, | en /).map(n=>`<span><i>${esc(n[0])}</i>${esc(n)}</span>`).join('')}</div>`:''}${p.blog?`<div class="cta"><a class="btn" href="#blog/${p.blog}">Lees mijn blogpost erover</a></div>`:''}</div></div>`;
+ h+=`<div class="cta" style="margin-top:64px"><a class="btn" href="#portfolio">← Alle projecten</a><a class="btn lime" href="#contact">Vragen over dit project?</a></div></div></div>`;
+ $('v-project').innerHTML=h;show('project');
+ const sw=$('v-project').querySelector('.switch');
+ if(sw){const set=k=>{sw.querySelectorAll('button').forEach(b=>b.classList.toggle('on',b.dataset.k==k));$('v-project').querySelectorAll('.vs article').forEach(a=>{a.classList.toggle('dim',a.dataset.k!=k);a.classList.toggle('hi',a.dataset.k==k);});
+   const v=k=='lineair'?[["Winst",90],["Snelheid",85],["Afval",80],["Impact",20]]:[["Winst",55],["Snelheid",40],["Afval",15],["Impact",90]];
+   $('meter').innerHTML=v.map(x=>`<div><span>${x[0]}</span><i style="--w:${x[1]}%"></i></div>`).join('');};
+  sw.onclick=e=>{const b=e.target.closest('button');if(b)set(b.dataset.k);};set('lineair');}
+ const g=$('gal');$('v-project').querySelectorAll('[data-g]').forEach(b=>b.onclick=()=>g.scrollBy({left:b.dataset.g*g.clientWidth*.8,behavior:'smooth'}));
+};
+const post=slug=>{const i=B.findIndex(b=>b.slug==slug);if(i<0)return go('blog');const b=B[i],prev=B[i+1],next=B[i-1];
+ $('v-post').innerHTML=`<div class="phead"><div class="narrow"><a class="crumb" href="#blog">← Alle blogposts</a><div class="tags" style="margin:0 0 18px"><span>${datum(b.date)}</span>${PLAATS[b.slug]?`<span>${esc(PLAATS[b.slug])}</span>`:''}</div><h1 style="font-size:clamp(34px,4.6vw,58px)">${esc(b.title)}</h1></div></div>
+ ${b.cover?`<div class="cover"><img src="${fill(b.cover,1400,700)}" alt="" data-lb="${b.cover}" style="cursor:zoom-in"></div>`:''}
+ <article class="art"><div class="narrow" style="${b.cover?'padding-top:40px':''}">${body(b.body)}
+ <div class="next">${prev?`<a href="#blog/${encodeURIComponent(prev.slug)}"><span>← Vorige</span><b>${esc(prev.title)}</b></a>`:'<span></span>'}${next?`<a href="#blog/${encodeURIComponent(next.slug)}" style="text-align:right"><span>Volgende →</span><b>${esc(next.title)}</b></a>`:''}</div></div></article>`;
+ show('post');};
+
+const go=r=>{location.hash=r;};
+const route=()=>{const h=decodeURIComponent(location.hash.slice(1))||'home';const [v,arg]=h.split(/\/(.*)/s);
+ if(v=='project')project(arg);else if(v=='blog'&&arg)post(arg);else if(document.getElementById('v-'+v))show(v);else show('home');
+ const top=v=='project'?'portfolio':v;document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('on',a.dataset.r==top));
+ scrollTo(0,0);document.title=(document.querySelector('.view.show h1')?.textContent||'Portfolio')+' | Victor Van Wonterghem';};
+addEventListener('hashchange',route);route();
+
+/* lightbox */
+let set=[],at=0;const lb=$('lb');
+const open=(list,i)=>{set=list;at=i;$('lbi').src=img(set[at][0],1800);$('lbi').alt=set[at][1]||'';$('lbc').textContent=set[at][1]||'';lb.classList.add('open');$('lbx').focus();};
+document.addEventListener('click',e=>{const f=e.target.closest('[data-lb]');if(!f)return;const v=f.closest('.view');const all=[...v.querySelectorAll('[data-lb]')];const list=all.map(x=>[x.dataset.lb,x.dataset.cap||'']);open(list,all.indexOf(f));});
+const mv=d=>{at=(at+d+set.length)%set.length;open(set,at);};
+$('lbx').onclick=()=>lb.classList.remove('open');$('lbp').onclick=()=>mv(-1);$('lbn').onclick=()=>mv(1);
+lb.onclick=e=>{if(e.target==lb)lb.classList.remove('open');};
+addEventListener('keydown',e=>{if(!lb.classList.contains('open'))return;if(e.key=='Escape')lb.classList.remove('open');if(e.key=='ArrowLeft')mv(-1);if(e.key=='ArrowRight')mv(1);});
+
+/* progress bar */
+addEventListener('scroll',()=>{const h=document.documentElement;$('prog').style.width=(h.scrollTop/Math.max(1,h.scrollHeight-h.clientHeight)*100)+'%';},{passive:true});
+
+/* contact: opens mail app with the message */
+$('form').onsubmit=e=>{e.preventDefault();const s=encodeURIComponent('Bericht via portfolio van '+$('fn').value+' '+$('ln').value);const t=encodeURIComponent($('msg').value+'\n\n'+$('em').value);location.href=`mailto:vanwonterghemvictor@gmail.com?subject=${s}&body=${t}`;$('fmsg').textContent='Je mailprogramma opent met je bericht. Lukt dat niet? Mail naar vanwonterghemvictor@gmail.com.';};
+}
+</script>
+</body>
+</html>
