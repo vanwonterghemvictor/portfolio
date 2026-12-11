@@ -457,6 +457,12 @@ footer{margin:clamp(48px,6vw,88px) max(1vw,8px) max(1vw,8px);border-radius:36px;
 @keyframes rvin{from{opacity:0;transform:translateY(28px)}}
 @media(prefers-reduced-motion:reduce){.rv{opacity:1}.rv.in{animation:none}html{scroll-behavior:auto}}
 @media(max-width:860px){.view>:first-child{border-radius:28px}header .bar{border-radius:24px}.phead .covimg{margin-bottom:-90px}}
+.phead .narrow h1{max-width:none}
+header{transition:transform .35s ease}
+header.hide{transform:translateY(-120%)}
+footer .low button{display:none}
+@media(max-width:860px){header{--hh:120px;padding:8px 10px}header .bar{padding:8px;gap:6px}.logo{font-size:13px;padding:5px 16px;border-width:2px}nav a{font-size:14px;padding:7px 13px}.view>:first-child{border-top-width:120px}}
+@media(max-width:860px){.tabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;max-width:100%}.tabs button{flex:none}}
 </style>
 </head>
 <body>
@@ -717,6 +723,7 @@ new MutationObserver(()=>reveal()).observe(document.querySelector('main')||docum
 const tt=document.createElement('button');tt.id='totop';tt.setAttribute('aria-label','Naar boven');tt.textContent='↑';tt.onclick=()=>scrollTo({top:0,behavior:'smooth'});document.body.appendChild(tt);
 addEventListener('scroll',()=>tt.classList.toggle('on',scrollY>700),{passive:true});
 reveal();
+let lastY=0;addEventListener('scroll',()=>{const y=scrollY,h=document.querySelector('header');h.classList.toggle('hide',y>240&&y>lastY+4);if(y<lastY-4||y<240)h.classList.remove('hide');lastY=y;},{passive:true});
 </script>
 </body>
 </html>
