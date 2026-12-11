@@ -321,7 +321,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 .st-time a:hover b{background:var(--lime);transform:scale(1.08)}
 @media(max-width:760px){.st-time{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:22px}.st-time:before{display:none}}
 .st-book{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,64px);align-items:center}
-.st-book figure{margin:0;cursor:zoom-in}
+.st-book figure{margin:0 auto;cursor:zoom-in;max-width:340px;width:100%}
 .st-book img{width:100%;border-radius:22px;box-shadow:0 24px 50px rgba(0,44,49,.22);transform:rotate(-3deg);transition:transform .3s}
 .st-book figure:hover img{transform:rotate(0)}
 @media(max-width:860px){.st-book{grid-template-columns:minmax(0,1fr)}.st-book figure{max-width:360px}}
