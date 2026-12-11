@@ -74,10 +74,22 @@ window.STAGE = {
 
   nieuwsbrief: {
     tekst: [
-      "Naast koude leads zijn er de bestaande klanten van Normec Praxis: bedrijven die hun mensen al bij ons laten opleiden. Voor hen werkte ik nieuwsbrieven uit.",
-      "Hun voordeel: de attesten die hun medewerkers bij Normec Praxis behaalden, staan al automatisch in CertProof. De nieuwsbrief laat hen dat ontdekken en nodigt hen uit om ook de attesten van andere opleiders toe te voegen."
+      "Naast koude leads zijn er de contacten die Normec Praxis al kent: klanten, en mensen die zich inschreven voor het CertProof-webinar. Voor hen werkte ik de nieuwsbriefcampagne van januari 2027 uit: drie nieuwsbrieven, elk voor een andere doelgroep.",
+      "Elke nieuwsbrief vertelt hetzelfde verhaal in de taal van de lezer: wie mag wat doen op de werkvloer, en hoe CertProof dat in één overzicht toont. De knop is telkens dezelfde: plan een demo van 15 minuten met je eigen gegevens."
     ],
-    beeld: ""
+    brieven: [
+      ["img/stage/nb-Bedrijfsleiders.jpg", "Bedrijfsleiders", "Is uw team in orde met zijn attesten? Probeer CertProof 3 maanden gratis", "451"],
+      ["img/stage/nb-Ploegchefs_werfleiders.jpg", "Ploegchefs en werfleiders", "Wie mag wat op de werkvloer? Probeer CertProof 3 maanden gratis", "131"],
+      ["img/stage/nb-Webinar.jpg", "Webinardeelnemers", "Hoe ziet CertProof eruit voor uw bedrijf?", "42"]
+    ],
+    werkwijze: [
+      ["Lijsten verzamelen", "Contacten uit het klantenbestand en de webinarinschrijvingen samenbrengen in Excel."],
+      ["Filteren en opkuisen", "Filteren op functie, branche en bron. Dubbels, lege en foute e-mailadressen eruit, en nagaan dat niemand twee nieuwsbrieven krijgt."],
+      ["Klaarzetten als CSV", "Per doelgroep een importbestand voor Copernica, met e-mailadres, opt-in, voornaam voor een persoonlijke aanhef, taal en bron."],
+      ["Nieuwsbrief bouwen", "De nieuwsbrief zelf in HTML, met onderwerp en preheader per doelgroep, in de huisstijl van Normec Praxis."],
+      ["Testen en versturen", "Eerst een testmail om aanhef en knoppen na te kijken. Daarna versturen op dinsdag of donderdag rond 9 uur."]
+    ],
+    school: "Contactlijsten via Excel en CSV filteren en segmenteren leerde ik in Idea & Innovation Management. Hier paste ik het toe op echte lijsten, voor een echte campagne."
   },
 
   posts: [
@@ -96,9 +108,36 @@ window.STAGE = {
 
   tiktok: {
     tekst: "Voor school maakte ik een korte TikTok-video over hoe een dag op mijn stage eruitziet: van de eerste koffie tot de laatste demo.",
-    video: "",
+    video: "img/stage/stagedag.mp4",
+    poster: "img/stage/stagedag-poster.jpg",
     link: ""
   },
+
+  links: [
+    ["Normec Praxis", "https://normecgroup.com/companies/normec-praxis"],
+    ["Normec Praxis op LinkedIn", "https://www.linkedin.com/company/normecpraxis"],
+    ["CertProof", "https://www.certproof.be/nl/"],
+    ["CertProof voor bedrijven", "https://company.certproof.be/nl"]
+  ],
+  /* Stagementoren: ["Naam", "Functie", "https://www.linkedin.com/in/..."] (alleen als het bedrijf dat toestaat) */
+  mentoren: [],
+
+  /* Unieke ervaring: vul titel en tekst in, dan verschijnt het blok op de pagina */
+  ervaring: { titel: "", tekst: [] },
+
+  motivatie: [
+    "Ik koos voor Normec Praxis omdat ik wilde leren hoe je een nieuw product bij bedrijven op de kaart zet. In de les hoor je veel over marketing en sales, maar ik wilde zelf ervaren hoe dat in de praktijk loopt: van de eerste mail tot een demo bij een klant.",
+    "CertProof was nieuw en moest nog zijn weg vinden naar klanten. Dat gaf me de kans om zelf mee te bouwen aan de aanpak, en niet alleen een bestaand proces te volgen."
+  ],
+  reflectie: [
+    "Terugkijkend heeft de stage die motivatie meer dan waargemaakt. Ik ging van een boek over prospecteren naar een volledige aanpak: persona's, een lemlist-campagne, nieuwsbrieven met gefilterde contactlijsten, LinkedIn-posts en demo's.",
+    "Ik leerde vooral dat goede communicatie begint bij de lezer: wie is het, waar ligt die van wakker, en welke ene vraag wil je dat hij beantwoordt? Die manier van denken neem ik mee naar elk volgend project."
+  ],
+
+  /* Eindstagerapport of presentatie: pad naar het bestand (bv. "img/stage/eindstagerapport.pdf"). Leeg = nog niet beschikbaar. */
+  rapport: "",
+  /* Formulier: inzendingen komen per mail binnen op dit adres */
+  formulierMail: "vanwonterghemvictor@gmail.com",
 
   leerde: [
     ["Sales is een vak", "Dankzij Slim Prospecteren weet ik dat prospecteren geen geluk is, maar een systeem dat je kunt leren en verbeteren."],
@@ -148,10 +187,16 @@ window.renderStage = function (el, H) {
     <h3 style="color:#fff;margin:34px 0 14px">Mijn spelregels</h3><div class="st-chips">${C.regels.map(r => `<span>${esc(r)}</span>`).join('')}</div></div>`;
 
   /* 3 nieuwsbrief */
-  const N = S.nieuwsbrief;
-  h += `<div id="st-nieuwsbrief" class="st-chap two"><div>${kop('nieuwsbrief')}${N.tekst.map(t => `<p>${esc(t)}</p>`).join('')}</div>
-    ${N.beeld ? `<figure data-lb="${N.beeld}" data-cap="Nieuwsbrief" style="margin:0;cursor:zoom-in"><img loading="lazy" src="${img(N.beeld, 1000)}" alt="Nieuwsbrief" style="border-radius:20px"></figure>`
-      : `<div class="st-mailmock"><div class="bar"><i></i><i></i><i></i></div><span>Van: Normec Praxis</span><b>Uw Normec-attesten staan al klaar in CertProof</b><p>De attesten die uw medewerkers bij ons behaalden, staan automatisch in uw overzicht. Voeg ook die van andere opleiders toe, kosteloos tot 31 december.</p><em>Bekijk uw overzicht →</em></div>`}</div>`;
+  const N = S.nieuwsbrief, tot = N.brieven.reduce((x, y) => x + (+y[3] || 0), 0);
+  h += `<div id="st-nieuwsbrief" class="st-chap">${kop('nieuwsbrief')}<div class="two" style="align-items:start;margin-top:8px"><div>${N.tekst.map(t => `<p>${esc(t)}</p>`).join('')}
+    <div class="st-num st-num3"><div><b>${N.brieven.length}</b><span>nieuwsbrieven</span></div><div><b>${tot}</b><span>contacten, gefilterd</span></div><div><b>0</b><span>dubbels</span></div></div>
+    <div class="tabs st-nbtabs" role="tablist" style="margin-top:26px">${N.brieven.map((n, i) => `<button class="${i ? '' : 'on'}" data-i="${i}">${esc(n[1])}</button>`).join('')}</div>
+    <div class="st-nbinfo" id="st-nbinfo"></div></div>
+    <figure class="st-nbshot" id="st-nbshot"></figure></div>
+    <h3 style="margin:48px 0 18px">Hoe ik een nieuwsbrief opstelde</h3>
+    <ol class="st-proc">${N.werkwijze.map((w, i) => `<li><b>${i + 1}</b><h4>${esc(w[0])}</h4><p>${esc(w[1])}</p></li>`).join('')}</ol>
+    <p class="st-schoolnote"><span class="st-school">Geleerd in Idea &amp; Innovation Management</span> ${esc(N.school)}</p>
+    <p style="font-size:13.5px;color:var(--soft)">Om privacyredenen staan er geen contactgegevens op deze pagina. De voorbeelden gebruiken een fictieve aanhef.</p></div>`;
 
   /* 4 posts */
   const groepen = ['Alle', ...new Set(S.posts.map(p => p[2]))];
@@ -164,13 +209,24 @@ window.renderStage = function (el, H) {
 
   /* 6 tiktok */
   const T = S.tiktok, vid = tt(T.link);
-  const speler = T.video ? `<video src="${T.video}" controls playsinline preload="metadata"></video>`
+  const speler = T.video ? `<video src="${T.video}" ${T.poster ? `poster="${T.poster}"` : ''} controls playsinline preload="none"></video>`
     : vid ? `<iframe src="https://www.tiktok.com/embed/v2/${vid}" title="TikTok-video" loading="lazy" allow="encrypted-media; fullscreen" allowfullscreen></iframe>`
     : `<div class="st-ttph"><b>▶</b><span>Een dag op stage</span><em>Video komt binnenkort</em></div>`;
   h += `<div id="st-tiktok" class="st-chap st-ttwrap"><div class="st-phone">${speler}</div><div>${kop('tiktok')}<p>${esc(T.tekst)}</p><span class="st-school">Schoolopdracht</span></div></div>`;
 
+  /* unieke ervaring, motivatie en reflectie */
+  if (S.ervaring && S.ervaring.titel) h += `<div class="st-chap st-exp"><span class="eyebrow" style="color:var(--lime)">Een unieke ervaring</span><h2>${esc(S.ervaring.titel)}</h2>${S.ervaring.tekst.map(t => `<p>${esc(t)}</p>`).join('')}</div>`;
+  h += `<div class="st-chap"><div class="st-mr"><article><span class="eyebrow">Vooraf</span><h2>Mijn motivatie</h2>${S.motivatie.map(t => `<p>${esc(t)}</p>`).join('')}</article>
+    <article><span class="eyebrow">Achteraf</span><h2>Terugblik</h2>${S.reflectie.map(t => `<p>${esc(t)}</p>`).join('')}</article></div></div>`;
   h += `<div class="st-chap"><span class="eyebrow">Wat ik leerde</span><h2 style="margin-bottom:28px">Wat ik meeneem uit deze stage</h2>
     <div class="mech">${S.leerde.map((l, i) => `<article><b>${i + 1}</b><h3>${esc(l[0])}</h3><p>${esc(l[1])}</p></article>`).join('')}</div></div>`;
+  h += `<div class="st-chap"><span class="eyebrow">Meer weten</span><h2 style="margin-bottom:22px">Het bedrijf${S.mentoren.length ? ' en mijn mentoren' : ''}</h2><div class="st-links">${S.links.map(l => `<a href="${l[1]}" target="_blank" rel="noopener">${esc(l[0])} <span>↗</span></a>`).join('')}${S.mentoren.map(m => `<a class="mentor" href="${m[2]}" target="_blank" rel="noopener"><i>in</i><b>${esc(m[0])}</b><em>${esc(m[1])}</em></a>`).join('')}</div></div>`;
+
+  /* CTA: rapport achter formulier */
+  h += `<div class="st-chap st-cta" id="st-cta"><div><span class="eyebrow" style="color:var(--lime)">Eindstagerapport</span><h2>Wil je het hele verhaal lezen?</h2><p>Download mijn eindstagerapport en presentatie. Laat even weten wie je bent, dan krijg je meteen toegang.</p></div>
+    <form id="st-form" novalidate><label>Naam<input name="naam" required autocomplete="name"></label><label>E-mail<input name="email" type="email" required autocomplete="email"></label>
+    <label>Bedrijf of school<input name="organisatie" autocomplete="organization"></label><label class="chk"><input type="checkbox" name="toestemming" required> Victor mag mij contacteren over dit rapport.</label>
+    <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off"><button class="btn lime" type="submit">Download het rapport</button><p class="st-msg" id="st-msg" role="status"></p></form></div>`;
   h += `<div class="cta" style="margin-top:64px"><a class="btn" href="#portfolio">← Alle projecten</a><a class="btn lime" href="#contact">Vragen over mijn stage?</a></div></div></div>`;
   el.innerHTML = h;
 
@@ -183,6 +239,21 @@ window.renderStage = function (el, H) {
     const t = (v == 'b' && s.b) ? s.b : s.a; mail.innerHTML = `<span>${esc(s.dag)} · ${esc(s.kanaal)}${s.b ? ` · versie ${v.toUpperCase()}` : ''}</span><h3>${esc(s.titel)}</h3><p>${esc(t)}</p>`; };
   flow.onclick = e => { const b = e.target.closest('button'); if (b) { cur = +b.dataset.i; setM(); } };
   vs.forEach(b => b.onclick = () => { v = b.dataset.v; setM(); }); setM();
+
+  const nbI = el.querySelector('#st-nbinfo'), nbS = el.querySelector('#st-nbshot'), setN = i => { const n = N.brieven[i];
+    el.querySelectorAll('.st-nbtabs button').forEach(b => b.classList.toggle('on', +b.dataset.i == i));
+    nbI.innerHTML = `<span>Onderwerp</span><b>${esc(n[2])}</b><em>${esc(n[3])} contacten</em>`;
+    nbS.innerHTML = `<div class="bar"><i></i><i></i><i></i><span>${esc(n[1])}</span></div><img src="${n[0]}" alt="Nieuwsbrief voor ${esc(n[1])}" data-lb="${n[0]}" data-cap="Nieuwsbrief: ${esc(n[1])}">`; };
+  el.querySelector('.st-nbtabs').onclick = e => { const b = e.target.closest('button'); if (b) setN(+b.dataset.i); }; setN(0);
+
+  const form = el.querySelector('#st-form'), msg = el.querySelector('#st-msg');
+  form.onsubmit = async e => { e.preventDefault(); const d = Object.fromEntries(new FormData(form));
+    if (!d.naam || !/^\S+@\S+\.\S+$/.test(d.email || '') || !d.toestemming) { msg.textContent = 'Vul je naam en een geldig e-mailadres in, en vink het vakje aan.'; return; }
+    const btn = form.querySelector('button'); btn.disabled = true; msg.textContent = 'Even geduld…';
+    try { await fetch('https://formsubmit.co/ajax/' + S.formulierMail, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify({ naam: d.naam, email: d.email, organisatie: d.organisatie || '', _subject: 'Interesse in je eindstagerapport', _template: 'table', _honey: d._honey || '' }) }); } catch (_) {}
+    form.innerHTML = S.rapport ? `<h3>Bedankt, ${esc(d.naam)}!</h3><p>Je download staat klaar.</p><a class="btn lime" href="${S.rapport}" download>Download het rapport</a>`
+      : `<h3>Bedankt, ${esc(d.naam)}!</h3><p>Mijn eindstagerapport wordt nog afgewerkt. Je staat op de lijst en krijgt het van mij zodra het klaar is.</p>`; };
 
   el.querySelector('.st-filter').onclick = e => { const b = e.target.closest('button'); if (!b) return; el.querySelectorAll('.st-filter button').forEach(x => x.classList.toggle('on', x == b));
     el.querySelectorAll('.st-posts figure').forEach(f => f.hidden = !(b.dataset.f == 'Alle' || f.dataset.grp == b.dataset.f)); };
