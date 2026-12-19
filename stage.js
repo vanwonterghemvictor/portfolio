@@ -11,7 +11,7 @@ window.STAGE = {
   hero: "img/stage/victor-bureau.jpg",
   titel: "Mijn stage in beeld",
   ondertitel: "Eindstagerapport · activiteit, impact en groei",
-  kort: "Zes weken bij Normec Praxis in Izegem. Ik begon met een salesboek en eindigde met demo's die klanten opleverden, nieuwsbrieven die afspraken binnenbrachten en twee AI-skills die mijn collega's nu zelf gebruiken.",
+  kort: "Zes weken bij Normec Praxis in Izegem, rond het nieuwe certificatenportaal CertProof: een lemlist-campagne, nieuwsbrieven, LinkedIn-posts, demo's bij bedrijven en twee AI-skills voor het team.",
   auteur: "Victor Van Wonterghem · Idea & Innovation Management, Howest",
   datum: "December 2026",
 
@@ -45,17 +45,17 @@ window.STAGE = {
   team: [
     ["Niek Marijsse", "Stagebegeleider, mijn vast aanspreekpunt en de persoon die mijn werk goedkeurde"],
     ["Jan", "Mijn mentor in de eerste weken, tot hij het bedrijf verliet op 26/11"],
-    ["Sales", "Collega's met wie ik demo's opvolgde en offertes maakte"],
+    ["Phaedra", "Collega met wie ik demo's opvolgde, HKS belde en een offerte maakte"],
     ["IT", "Jorne, voor de mailbox, de warmup en technische vragen bij demo's"],
     ["Marketing", "Brit en Jill, die mijn nieuwsbrieven en posts nalazen en verstuurden"],
-    ["Planning en administratie", "Jolien en Isabel, voor wie ik de MyPraxis-controles automatiseerde"]
+    ["Jolien en Isabel", "Collega's voor wie ik inschrijvingen in MyPraxis controleerde. Jolien is beheerder van het Claude-account"]
   ],
 
   /* ---------- A. ACTIVITEIT ---------- */
-  rol: "Ik kwam binnen voor marketing en nieuwsbrieven. Na een week werd ik junior sales en marketing voor CertProof, en in de laatste weken ook de collega die repetitief werk automatiseert met AI.",
+  rol: "Mijn takenpakket ging over nieuwsbrieven, social media, een draaidag en prospectie. Vanaf week 2 werkte ik vooral aan het verkoopproject CertProof, in overleg met Niek en Jan. In week 4 tot 6 kwam daar automatiseren met AI bij.",
   wiedeedwat: [
-    ["Lemlist-campagne", "Persona's uitgewerkt, alle mails in een A- en B-versie geschreven, contactlijsten opgekuist, een automatische belstap via Aircall toegevoegd.", "Jorne regelde het eigen maildomein en de warmup. Niek gaf feedback en keurde goed. Collega's lanceren na de kerstvakantie."],
-    ["Nieuwsbrieven", "Vijf nieuwsbrieven en een Q&A-mail geschreven, contactlijsten per doelgroep gemaakt, testmails nagekeken, een stappenplan voor verzending.", "Marketing (Brit en Jill) controleerde en verstuurde via Copernica. Jorne voegt demovideo's toe."],
+    ["Lemlist-campagne", "Persona's uitgewerkt, alle mails in een A- en B-versie geschreven, contactlijsten opgekuist, een automatische belstap via Aircall toegevoegd.", "Jorne regelde het eigen maildomein en de warmup. Niek gaf feedback en keurde goed. De lancering gebeurt na mijn stage."],
+    ["Nieuwsbrieven", "Nieuwsbrieven en een Q&A-mail geschreven, contactlijsten per doelgroep gemaakt, testmails nagekeken, een stappenplan voor verzending.", "Marketing (Brit en Jill) controleerde en verstuurde via Copernica. Jorne voegt demovideo's toe."],
     ["LinkedIn-posts", "Posts ontworpen in Canva, teksten geschreven, als beheerder ingepland op de pagina van Normec Praxis.", "Marketing deed de laatste aanpassingen voor de eerste post."],
     ["Demo's", "Een demo-gids gemaakt, 6 demo's gegeven, bedrijven in het portaal gezet, beheerders aangemaakt en verslagen geschreven.", "Collega's van sales en IT beantwoordden technische vragen in opvolgmeetings."],
     ["AI-skills", "Het idee, het bouwen, testen en verbeteren, de handleidingen en het organisatieaccount voor het team.", "Niek gaf toestemming. Jolien is beheerder en legt het verder uit aan de collega's."]
@@ -98,17 +98,17 @@ window.STAGE = {
       deed: ["Eerste dag op vrijdag 13/11, kennismaking met het team en Niek.", "Uitleg over het nieuwe certificatenportaal CertProof.", "Het boek Slim Prospecteren volledig gelezen (6 uur)."],
       anders: "Door een storing bij Microsoft was starten op maandag makkelijker. Ik was er al en bleef. Zo werd mijn eerste dag een dag van inlezen in plaats van nieuwsbrieven." },
     { w: 2, d: "20/11", s: "Aandacht nodig", t: "Alles draait om CertProof",
-      deed: ["Lemlist-campagne voor drie persona's met A/B-versies per mail.", "Zes LinkedIn-posts in Canva, als beheerder ingepland.", "Infosessies en demo's van collega's meegevolgd.", "Feedbackmeeting met Frank Billen van School of Sales."],
+      deed: ["Lemlist-campagne opgesteld voor drie persona's met A/B-versies per mail.", "Zes LinkedIn-posts in Canva, als beheerder ingepland.", "Infosessies en demo's van collega's meegevolgd.", "Feedbackmeeting met Frank Billen van School of Sales over onze campagne."],
       anders: "Mijn takenpakket veranderde bijna volledig: 33 van de 40 uur gingen naar CertProof. Nieuwsbrief, open trainingen en social media-overleg vielen weg." },
     { w: 3, d: "27/11", s: "Aandacht nodig", t: "Herschrijven en zelf demo's geven",
-      deed: ["Alle mails herschreven volgens probleem en oplossing, met één duidelijke oproep.", "Webinar-inschrijvers gebeld met eigen belscripts, demo's ingepland.", "Een demo-gids gemaakt en mijn eerste eigen demo gegeven.", "Een Excel met het volledige opleidingsaanbod 2027 voor een grote klant, met AI."],
+      deed: ["Mails van de campagne herschreven volgens probleem en oplossing, met een duidelijke oproep.", "Webinar-inschrijvers gebeld met eigen belscripts, demo's ingepland.", "Een demo-gids gemaakt en mijn eerste eigen demo gegeven.", "Met AI een Excel met alle opleidingsmogelijkheden in 2027 voor een klant."],
       anders: "Mijn mentor Jan vertrok op 26/11. De nieuwsbrief kwam terug, nu voor CertProof. De mailcampagne kon nog niet starten: de mailbox moest eerst opwarmen." },
     { w: 4, d: "04/12", s: "Aandacht nodig", t: "Van handwerk naar automatisatie",
-      deed: ["De betaalstatus van ongeveer 600 inschrijvingen gecontroleerd.", "Een AI-automatisatie gebouwd die die controle overneemt, met handleiding.", "Eerste offerte in Teamleader Focus en een eigen demo.", "Spamprobleem van de campagne opgelost met een eigen domein."],
+      deed: ["De betaalstatus van ongeveer 600 inschrijvingen gecontroleerd.", "Een automatisatie met AI gebouwd die die controle overneemt, met een promptbestand voor collega's.", "Eerste offerte in Teamleader Focus en een eigen demo.", "Spamprobleem van de campagne opgelost met een eigen domein."],
       anders: "Een nieuwe taak, niet gepland: de betaalstatus. Dat was zoveel handwerk dat ik het idee kreeg om het te automatiseren. De draaidag ging niet door: de klant wou geen filmploeg." },
     { w: 5, d: "11/12", s: "Aandacht nodig", t: "Demo's die klanten opleveren",
       deed: ["Drie demo's, waarvan twee volledig alleen. Beide klanten kopen het portaal aan.", "Twee extra nieuwsbrieven voor nieuwe doelgroepen, omdat de eerste twee 7 demo-afspraken opleverden.", "Een Q&A-mail voor alle inschrijvers van de webinar.", "Start van de overdracht met een mappenstructuur."],
-      anders: "Nieuwe taken bleven komen, en de stage telde meer uren dan het takenpakket. Ik voelde me wel zeker genoeg om demo's alleen te doen." },
+      anders: "Er kwamen opnieuw nieuwe taken bij. Zelf demo's geven liep goed: ik voelde me zeker genoeg om ze alleen te doen." },
     { w: 6, d: "18/12", s: "Op schema", t: "Afronden en overdragen",
       deed: ["Een Claude-organisatieaccount opgezet voor het team, met Jolien als beheerder.", "Twee AI-skills overgedragen met demonstratie en handleidingen.", "Lemlist-campagne, nieuwsbrieven, posts en het demo-overzicht overgedragen.", "Een demo aan een groot logistiek bedrijf.", "Afsluiting met het team: Niek was tevreden."],
       anders: "Het bedrijf besliste dat elke klant vanaf 1 januari drie maanden CertProof gratis krijgt. Ik maakte daarom nog een algemene nieuwsbrief. Een stroomonderbreking kostte me een voormiddag, dus werkte ik langer op donderdag en vrijdag." }
@@ -121,46 +121,39 @@ window.STAGE = {
     auteur: "Jorik Van den Bosch",
     tekst: [
       "Mijn stage begon niet achter een computer, maar met een boek. Op mijn eerste dag las ik Slim Prospecteren van Jorik Van den Bosch volledig uit: een no-nonsense gids om structureel nieuwe B2B-klanten te vinden.",
-      "Het stond niet in mijn takenpakket, maar het werd het fundament van alles wat volgde: de aanpak per persona, de mails in lemlist, de belscripts en hoe ik demo's aanpak."
+      "Het stond niet in mijn takenpakket, maar het werd de basis voor de CertProof-campagne: de aanpak per persona en de mails komen uit dit boek."
     ],
-    lessen: [
-      ["Persoonlijk, geen reclame", "Korte mails in platte tekst, zonder logo of banner. Ze moeten aanvoelen als een bericht van een mens."],
-      ["Eén vraag per mail", "Elke mail eindigt met één vraag die je in één zin kunt beantwoorden."],
-      ["Meerdere kanalen", "Mail, LinkedIn en telefoon wisselen elkaar af, in een vast ritme."],
-      ["Eerst testen, dan opschalen", "Begin met een kleine groep, kijk wat werkt en schaal pas daarna op."]
-    ]
+    lessen: []
   },
 
   campagne: {
-    intro: "Met de lessen uit het boek bouwde ik in lemlist een campagne om bedrijven te benaderen die CertProof nog niet kennen. Elke doelgroep kreeg een eigen boodschap, want een HR-verantwoordelijke ligt van andere dingen wakker dan een preventieadviseur.",
-    cijfers: [["3", "persona's"], ["5", "stappen per lead"], ["A/B", "versies per mail"], ["25,5 u", "werk, inclusief feedbackrondes"]],
+    intro: "Met de aanpak uit het boek stelde ik in lemlist een campagne op om bedrijven te benaderen die CertProof nog niet kennen, met een eigen aanpak per persona. De campagne is volledig opgesteld en overgedragen, maar werd tijdens mijn stage nog niet gelanceerd: de mailbox moest eerst opwarmen. Collega's lanceren ze na de kerstvakantie.",
+    cijfers: [["3", "persona's"], ["A/B", "versies per mail"], ["1", "automatische belstap via Aircall"], ["25,5 u", "werk aan de campagne"]],
     personas: [
-      ["Preventieadviseur", "Audits, inspecties en veiligheid op de vloer", "inspectie bij {{bedrijf}}"],
-      ["HR", "Tijd: attesten opvragen bij aanwerving en vertrek", "attesten bijhouden bij {{bedrijf}}"],
-      ["Bedrijfsleider", "Risico en aansprakelijkheid: wie mag wat?", "wie mag wat bij {{bedrijf}}"]
+      ["Preventieadviseur", "Uitgewerkt op 16 en 17/11"],
+      ["HR", "Uitgewerkt op 16 tot 19/11"],
+      ["Bedrijfsleider", "Uitgewerkt op 19/11"]
     ],
     stappen: [
-      { dag: "Dag 0", kanaal: "LinkedIn", titel: "Connectieverzoek", a: "Een connectieverzoek zonder nota: eerst kennismaken, nog niets verkopen.", b: "" },
-      { dag: "Dag 1", kanaal: "E-mail", titel: "Mail 1: het probleem", a: "“Inspectie bij uw bedrijf”: als een inspecteur morgen een attest vraagt, heb je het dan binnen de minuut? Oproep: boek via Lemcal een Teams-gesprek van 15 minuten.", b: "“Audit bij uw bedrijf”: hoe snel kun je aantonen dat iedereen een geldig certificaat heeft? Oproep: bekijk hoe het werkt op de website." },
-      { dag: "Dag 8", kanaal: "E-mail", titel: "Mail 2: de klantcase", a: "Per sector: hoe een vergelijkbaar bedrijf zijn attesten bijhoudt, van verspreide Excel-lijsten naar één overzicht. Deze versie gaat uit zodra de klantcases goedgekeurd zijn.", b: "Dezelfde boodschap zonder klantnaam, zolang de klantcases nog niet goedgekeurd zijn." },
-      { dag: "Dag 15", kanaal: "Telefoon", titel: "Belstap via Aircall", a: "Een automatische belstap: lemlist zet de oproep klaar in het callcenter, zodat een collega persoonlijk opvolgt.", b: "" },
-      { dag: "Dag 23", kanaal: "E-mail", titel: "Mail 3: vijf vragen", a: "Een laatste mail met vijf vragen die ook zonder ons van pas komen, en een kosteloze proefperiode.", b: "Vijf vragen om te weten of je klaar bent voor de volgende audit." }
+      { dag: "Mail 1", kanaal: "E-mail", titel: "Probleem en oplossing", a: "Herschreven volgens probleem en oplossing, met een duidelijke oproep: via Lemcal een Teams-gesprek van 15 minuten boeken.", b: "Dezelfde opbouw, met als oproep: de website bezoeken." },
+      { dag: "Mail 2", kanaal: "E-mail", titel: "Per sector", a: "Per sector in twee versies. Deze versie bevat use cases van klanten, zodra die goedgekeurd zijn.", b: "De algemene versie, zolang de use cases niet goedgekeurd zijn." },
+      { dag: "Belstap", kanaal: "Telefoon", titel: "Aircall", a: "Aircall gekoppeld aan lemlist: een automatische belstap via het callcenter in de campagne.", b: "" }
     ],
     verloop: [
-      ["16 tot 19/11", "Eerste versie", "Drie persona's met eigen mails en een A/B-versie per mail."],
-      ["20/11", "Feedback van School of Sales", "Frank Billen gaf verbeterpunten voor de mails en de doelgroep."],
-      ["24/11", "Feedback van Niek", "De mails lokten te weinig reactie uit. Ik herschreef ze volgens probleem en oplossing, met één oproep."],
-      ["25/11", "Belstap toegevoegd", "Aircall gekoppeld aan lemlist voor een automatische belstap."],
-      ["1 tot 4/12", "Mails in de spam", "Met Jorne overgestapt naar een eigen betalend domein en alle foutmeldingen opgelost."],
-      ["8/12", "Mailbox opwarmen", "De warmup-score stond op 67/100: te laag om voor de kerstvakantie te starten."],
-      ["18/12", "Overgedragen", "Klaar voor lancering na de kerstvakantie, door Niek en Jorne."]
+      ["16 tot 19/11", "Opgesteld", "Drie persona's in lemlist, met een A- en B-versie per mail. Contacten geïmporteerd op basis van zoekwoorden."],
+      ["20/11", "Gesprek met School of Sales", "Frank Billen gaf feedback op onze campagne: verbeterpunten in de mails en in de doelgroep. Die verwerkte ik meteen."],
+      ["24/11", "Mails herschreven", "Na feedback van Niek herschreef ik de mails volgens probleem en oplossing, met een duidelijke oproep."],
+      ["25/11", "Belstap toegevoegd", "Aircall gekoppeld aan lemlist."],
+      ["1 tot 4/12", "Mails kwamen in de spam", "Met Jorne overgestapt naar een eigen betalend domein en de foutmeldingen opgelost."],
+      ["8/12", "Mailbox opwarmen", "Warmup-score 67/100: de campagne kan pas na de kerstvakantie starten."],
+      ["18/12", "Overgedragen", "Afgewerkt en overgedragen aan Niek en Jorne, voor lancering na de kerstvakantie."]
     ]
   },
 
   nieuwsbrief: {
     tekst: [
       "Naast koude leads zijn er de contacten die Normec Praxis al kent: klanten en mensen die zich inschreven voor het CertProof-webinar. Voor hen schreef ik nieuwsbrieven, elk in de taal van één doelgroep, met telkens dezelfde knop: plan een demo van 15 minuten.",
-      "De eerste twee, voor HR en preventieadviseurs, leverden **7 demo-afspraken** op. Omdat de lemlist-campagne pas na de kerstvakantie kon starten, stelde ik voor om ook de nieuwe doelgroepen via nieuwsbrieven te bereiken."
+      "De eerste twee, voor HR en preventieadviseurs, leverden **7 demo-afspraken** op. Omdat de lemlist-campagne pas na de kerstvakantie kan starten, maakte ik ook nieuwsbrieven voor nieuwe doelgroepen: zaakvoerders, en ploegchefs en werfleiders."
     ],
     reeks: [
       ["HR en preventieadviseurs", "Verstuurd", "7 demo-afspraken"],
@@ -195,7 +188,7 @@ window.STAGE = {
   postsTekst: "Eerst maakte ik zes algemene posts over de functies van CertProof, daarna reeksen per persona in de huisstijl van Normec Praxis. Op LinkedIn bleek de beeldkwaliteit tegen te vallen, dus herwerkte ik alles. Ik werd beheerder van de bedrijfspagina en plande de posts zelf in, met een stappenplan voor mijn collega's. Bij de overdracht kreeg marketing een gedeelde Canva-map met alle posts en teksten voor de campagne van 2027.",
 
   demo: {
-    intro: "Een demo is waar alles samenkomt. Eerst keek ik mee bij collega's. Daarna schreef ik een demo-gids met aanpak, script, prijzen en veelgestelde vragen. Op 26/11 gaf ik mijn eerste eigen demo, aan een zusterbedrijf in Nederland. Drie weken later deed ik demo's volledig alleen, inclusief de opvolging.",
+    intro: "Een demo is waar alles samenkomt. Eerst keek ik mee bij collega's. Daarna schreef ik een demo-gids met aanpak, script, prijzen en veelgestelde vragen. Op 26/11 gaf ik mijn eerste eigen demo, aan een zusterbedrijf in Nederland. Op 10/12 gaf ik twee demo's volledig zelfstandig, inclusief de opvolging.",
     ladder: [
       ["16/11", "Meekijken", "Infosessies en verkoopgesprekken van collega's beluisterd."],
       ["25/11", "Demo-gids", "Aanpak, demoscript, prijzen en vragen op papier."],
@@ -204,11 +197,11 @@ window.STAGE = {
       ["10/12", "Volledig zelfstandig", "Twee demo's van een halfuur, met opvolging en verslag. Beide klanten kopen het portaal aan."],
       ["14/12", "Een groot logistiek bedrijf", "Concrete vragen, ze zien de meerwaarde en wachten op budget."]
     ],
-    stappen: [["Kort gesprek", "15 minuten, online via Microsoft Teams."], ["Wij zetten alles klaar", "Een demo met hun eigen medewerkers en attesten."], ["Opvolging", "Bedrijf in het portaal, beheerders aanmaken, terugkoppeling inplannen, verslag."]]
+    stappen: [["Afspraak", "Via de nieuwsbrief, Lemcal of na een telefoontje naar webinar-inschrijvers."], ["Demo", "Online in Teams, ongeveer 15 minuten tot een halfuur."], ["Opvolging", "Bedrijf toevoegen aan het portaal, beheerders aanmaken, terugkoppeling inplannen, verslag schrijven."]]
   },
 
   ai: {
-    intro: "Op 30/11 vroeg Jolien me om de betaalstatus van inschrijvingen in MyPraxis, het interne portaal, te controleren aan de hand van de facturen in Teamleader Focus. Het ging om ongeveer 600 inschrijvingen. Na een paar uur klikken tussen twee systemen dacht ik: dit kan slimmer.",
+    intro: "Op 30/11 vroeg Jolien me om de betaalstatus van inschrijvingen in MyPraxis, het interne portaal, te controleren aan de hand van de facturen in Teamleader Focus. Het ging om ongeveer 600 inschrijvingen. Dat bleek veel handwerk, en daardoor kreeg ik het idee om het te automatiseren.",
     voor: ["Twee systemen naast elkaar open", "Elke inschrijving apart opzoeken in Teamleader", "Status met de hand aanpassen in MyPraxis", "Ongeveer 6 uur voor 600 inschrijvingen", "Eén vergissing en iemand staat op betaald zonder te betalen"],
     na: ["Twee exports opladen en de skill starten", "Claude in Chrome werkt de drie lijsten na elkaar af", "Alleen aanpassen als het 100% zeker is", "Twijfelgevallen komen met de reden in een Excel", "Een handleiding, zodat elke collega het kan"],
     skills: [
@@ -226,9 +219,9 @@ window.STAGE = {
   },
 
   extra: [
-    ["Opleidingsaanbod 2027 voor een grote klant", "Een Excel met alle opleidingen op de eigen locaties, in het Nederlands, Frans en Engels. Alleen voor heftruck al 116 mogelijkheden. Met AI las ik de webshop uit in een halve dag."],
+    ["Opleidingsaanbod 2027 voor een klant", "Een Excel met alle opleidingsmogelijkheden in 2027 op de eigen locaties, in het Nederlands, Frans en Engels. Alleen voor heftruck al 116 mogelijkheden. Met AI las ik de webshop uit. Het nam meer dan een halve dag in, zonder AI veel langer."],
     ["Jaarplanning voor een retailklant", "Trainingen per locatie verdeeld over periodes en trainers, met AI."],
-    ["Een prijsvraag van een klant", "Een klant vond concurrenten goedkoper. Ik legde het verschil uit: kwaliteit en één partner voor opleidingen en portaal. Er volgde een nieuwe meeting."],
+    ["Een prijsvraag van een klant", "Een klant vond concurrenten goedkoper. Ik legde het verschil uit: kwaliteit en één partner voor opleidingen en portaal. De collega stuurde het door om een vervolgmeeting te plannen."],
     ["Een offerte in Teamleader", "Een offerte met meerdere opleidingen opgemaakt, samen nagekeken en verstuurd."]
   ],
 
@@ -250,82 +243,80 @@ window.STAGE = {
   ervaring: {
     titel: "Mijn takenpakket gooide om in week 2",
     tekst: [
-      "Ik startte met een takenpakket van 192 uur: wekelijkse nieuwsbrieven over open trainingen, social media, een draaidag met een filmploeg bij een klant en bedrijven in de logistiek opbellen. Na één week lag dat plan grotendeels in de prullenbak. Het bedrijf lanceerde CertProof en dat werd de prioriteit.",
-      "Daarna bleef het schuiven. Mijn mentor Jan vertrok in week 3. De draaidag ging niet door omdat de klant geen filmploeg wou. Er kwamen taken bij die niemand had voorzien, zoals de betaalstatus, die uiteindelijk leidde tot twee AI-skills voor het hele team.",
-      "Ik leerde dat een plan geen belofte is, maar een vertrekpunt. Elke vrijdag stuurde ik bij in mijn logboek, met een eerlijke schatting van wat nog kwam."
+      "Ik startte met een takenpakket van 192 uur: wekelijkse nieuwsbrieven over open trainingen, social media via Canva, een draaidag bij een klant en bedrijven in de logistiek opbellen. In week 2 gaven Niek en Jan mij taken rond CertProof, omdat het nieuwe portaal de prioriteit van het bedrijf werd. Die week ging 33 van de 40 uur naar CertProof.",
+      "Daarna bleef het schuiven. Mijn mentor Jan vertrok op 26/11. De draaidag viel weg: de klant in Lichtervelde wou geen filmploeg op de EHBO-training, en de andere draaidagen waren voor mij niet haalbaar. Er kwamen taken bij die niet gepland waren, zoals de betaalstatus, die leidde tot twee AI-skills voor het team.",
+      "Uit mijn logboek van week 6: “Mijn startinschatting klopte slecht, omdat CertProof en AI-automatisatie pas tijdens de stage mijn hoofdtaken werden.”"
     ],
     cijfer: "70%",
-    cijferTekst: "van mijn uren ging naar taken die bij de start nog niet bestonden"
+    cijferTekst: "van mijn uren ging naar taken die niet in mijn oorspronkelijke takenpakket stonden"
   },
 
   /* ---------- B. IMPACT ---------- */
   impact: [
-    { t: "Demo's die klanten opleveren", r: "6 demo's zelf gegeven, waarvan 3 volledig alleen met opvolging en verslag. **Twee klanten kopen het portaal aan.** Een groot logistiek bedrijf ziet de meerwaarde en wacht op budget.", b: "Verslagen, bedrijven toegevoegd in CertProof, beheerders aangemaakt", s: "Gerealiseerd" },
-    { t: "Nieuwsbrieven die afspraken binnenbrengen", r: "De nieuwsbrieven voor HR en preventieadviseurs leverden **7 demo-afspraken** op. Dat resultaat was de reden om ook voor zaakvoerders en ploegchefs nieuwsbrieven te maken.", b: "Demo-afspraken via de nieuwsbrief, door mij opgevolgd vanaf 3/12", s: "Gerealiseerd" },
-    { t: "Een controle die nu vanzelf gaat", r: "De betaalstatus van **±600 inschrijvingen** controleerde ik eerst met de hand, in ongeveer 6 uur. Nu laadt een collega twee exports op en start één skill. Twijfelgevallen komen in een Excel.", b: "Skill en handleiding overgedragen, geïnstalleerd bij collega's", s: "Gerealiseerd" },
-    { t: "AI blijft na mijn stage", r: "Een Claude-organisatieaccount voor **1 beheerder en 4 medewerkers**, met context over het bedrijf en twee skills die iedereen kan gebruiken.", b: "Account opgezet, demonstratie en handleidingen van A tot Z", s: "Gerealiseerd" },
-    { t: "Een campagne klaar voor lancering", r: "Een volledige lemlist-campagne voor drie persona's, met een eigen maildomein tegen spam en een automatische belstap.", b: "Overgedragen aan Niek en Jorne op 18/12", s: "Verwacht effect" },
-    { t: "Content voor 2027", r: "LinkedIn-posts per persona, nieuwsbrieven en een plan voor 2027, gebundeld in een mappenstructuur met stappenplannen.", b: "Gedeelde Canva-map en mappenstructuur bij marketing", s: "Verwacht effect" }
+    { t: "Demo's die klanten opleveren", r: "In totaal gaf ik 6 demo's zelf, waarvan drie volledig zelfstandig met opvolging en verslag. **Twee klanten kopen het portaal aan.** Een groot logistiek bedrijf ziet de meerwaarde, maar wacht op een nieuwe aanwerving en budget.", b: "Bedrijven toegevoegd aan het portaal, beheerders aangemaakt, verslag geschreven (10/12)", s: "Gerealiseerd" },
+    { t: "Nieuwsbrieven die afspraken opleveren", r: "De nieuwsbrieven voor HR en preventieadviseurs leverden **7 demo-afspraken** op. Daarom startte ik nieuwsbrieven voor nieuwe persona's: ploegchefs en werfleiders, en zaakvoerders.", b: "Eerste demo-afspraken via de nieuwsbrief opgevolgd (3/12)", s: "Gerealiseerd" },
+    { t: "Een controle met AI", r: "Ik controleerde de betaalstatus van **ongeveer 600 inschrijvingen** in MyPraxis aan de hand van Teamleader. Daarna bouwde ik een automatisatie die dit overneemt, met een handleiding zodat collega's het ook kunnen.", b: "Geïnstalleerd bij collega's (3/12), overgedragen met handleiding (15 tot 18/12)", s: "Gerealiseerd" },
+    { t: "Een Claude-account voor het team", r: "Een organisatieaccount met Jolien als beheerder en **4 medewerkers**, met context over Normec Praxis. Twee skills overgezet, gedemonstreerd en gedocumenteerd.", b: "Tweede skill geïnstalleerd op de computer van Jolien (18/12)", s: "Gerealiseerd" },
+    { t: "Een campagne klaar voor lancering", r: "Een lemlist-campagne voor drie persona's, met een eigen maildomein tegen spam en een automatische belstap. Ze is nog niet gelanceerd.", b: "Overgedragen aan Niek en Jorne (18/12)", s: "Verwacht effect" },
+    { t: "Alles klaar voor 2027", r: "LinkedIn-posts, nieuwsbrieven, een plan voor 2027 en een overzicht van de demo's, gebundeld in een mappenstructuur met stappenplannen.", b: "Canva-map gedeeld en overgedragen aan marketing (17 en 18/12)", s: "Verwacht effect" }
   ],
   drie: {
-    gerealiseerd: ["2 klanten kopen CertProof aan", "7 demo-afspraken uit nieuwsbrieven", "6 demo's gegeven", "2 AI-skills in gebruik bij het team", "±600 inschrijvingen gecontroleerd", "1 offerte in Teamleader", "LinkedIn-posts online"],
-    verwacht: ["Lemlist-campagne start na de kerstvakantie", "Vier nieuwsbrieven en een Q&A vertrekken in januari", "Elke klant krijgt vanaf 1 januari drie maanden CertProof: de algemene nieuwsbrief legt uit hoe ze inloggen", "Een klantcase in mail 2 zodra die goedgekeurd is"],
-    aanbevolen: ["De demo voor het importeren van een eigen Excel afwerken (70% klaar): dat verlaagt de drempel voor nieuwe klanten", "Na 4 tot 6 weken de A/B-resultaten van lemlist bekijken en de winnende versie houden", "Ook andere repetitieve controles in MyPraxis omzetten naar een skill", "Ploegchefs als vierde persona toevoegen aan lemlist"]
+    gerealiseerd: ["6 demo's zelf gegeven", "2 klanten kopen CertProof aan", "7 demo-afspraken uit de nieuwsbrieven voor HR en preventie", "Betaalstatus van ongeveer 600 inschrijvingen gecontroleerd", "2 skills overgedragen aan het team", "1 offerte in Teamleader", "LinkedIn-posts online en ingepland"],
+    verwacht: ["De lemlist-campagne wordt na de kerstvakantie gelanceerd door collega's", "De nieuwsbrieven staan klaar voor na de kerstvakantie; marketing beslist welke nieuwsbrieven per persona nog vertrekken", "Vanaf 1 januari krijgt elke klant drie maanden CertProof; de algemene nieuwsbrief legt uit hoe ze inloggen", "Jolien legt de skills verder uit aan de collega's"],
+    aanbevolen: ["De demo voor het importeren van externe certificaten vanuit een eigen Excel afwerken (70% klaar)", "Mail 2 met use cases versturen zodra die goedgekeurd zijn", "De demovideo's en de contactlijst van Jorne toevoegen aan de nieuwsbrieven"]
   },
-  waarde: "CertProof was nieuw en het team had weinig tijd om het product bij bedrijven te brengen. Ik bracht een aanpak uit het boek binnen, zette ze om in campagnes, en gaf zelf demo's die klanten opleverden. En het werk dat het langst blijft, is het werk dat ik niet meer zelf moet doen: de skills draaien verder zonder mij.",
+  waarde: "CertProof was nieuw en werd tijdens mijn stage de prioriteit van het bedrijf. Ik werkte mee aan elk deel van de verkoop: een campagne, nieuwsbrieven, posts en demo's. Met de automatisatie en het Claude-account kan het team ook na mijn stage verder.",
 
   /* ---------- C. GROEI ---------- */
-  motivatie: [
-    "Ik koos voor Normec Praxis omdat ik wilde leren hoe je een product bij bedrijven op de kaart zet. In de les hoor je veel over marketing en sales, maar ik wilde zelf ervaren hoe dat in de praktijk loopt: van de eerste mail tot een demo bij een klant.",
-    "CertProof was nieuw en moest nog zijn weg vinden naar klanten. Dat gaf me de kans om mee te bouwen aan de aanpak, en niet alleen een bestaand proces te volgen."
-  ],
+  motivatie: [],
   reflectie: [
-    "Die motivatie is meer dan waargemaakt. Ik ging van meekijken naar zelf demo's geven, en twee klanten kochten het portaal na mijn demo. Dat had ik op dag één niet verwacht.",
-    "Wat ik niet had zien aankomen, is hoeveel ik zou bijleren over automatiseren. Een saaie controle werd mijn meest blijvende bijdrage. Ik merk dat ik het graag doe: een probleem zien, een oplossing bouwen en die overdragen zodat anderen er beter van worden."
+    "“Zelf demo's geven loopt nu goed: ik voel me zeker genoeg om ze alleen te doen.” (logboek week 5)",
+    "“Ik merk dat AI mij veel tijd bespaart bij planningen.” (logboek week 4)",
+    "“Wat ik leerde over plannen: ik schatte telkens te weinig tijd voor het afwerken na feedback (mails, posts, nieuwsbrieven), en in een bedrijf verschuiven prioriteiten snel. Wekelijks bijsturen met een eerlijke schatting werkte beter dan vasthouden aan mijn eerste planning.” (logboek week 6)"
   ],
   groei: [
-    ["Kennis", "B2B-prospectie volgens Slim Prospecteren, en hoe een mailcampagne technisch werkt: eigen domein, warmup, spamfilters. Daarnaast leerde ik zes tools: lemlist, Lemcal, Aircall, Copernica, Teamleader Focus en MyPraxis.", "De spam opgelost met een eigen domein (1/12)"],
-    ["Vaardigheden", "Schrijven voor één lezer, een demo geven en vragen live beantwoorden, contactlijsten segmenteren, en een AI-skill bouwen met duidelijke regels.", "Twee skills die collega's zonder mij gebruiken"],
-    ["Samenwerking", "Werken met marketing in België en Nederland, IT en sales. Feedback van iedereen verwerken zonder het overzicht te verliezen.", "Nieuwsbrieven aangepast na feedback van marketing in Nederland"],
-    ["Initiatief", "Zelf voorstellen doen in plaats van wachten: de controle automatiseren, extra nieuwsbrieven toen lemlist moest wachten, een klant vragen als use case.", "Het idee voor de betaalstatus-skill (1/12)"],
-    ["Zelfstandigheid", "Van meekijken in week 2 naar demo's die ik volledig alleen gaf en opvolgde in week 5.", "Twee zelfstandige demo's met verslag (10/12)"],
-    ["Professioneel handelen", "Elke week een eerlijk logboek, toestemming vragen voor ik automatiseer, veilige regels in de skills, privacy van contactgegevens en een overdracht met handleidingen.", "Een overdracht zodat iedereen na de vakantie verder kan"]
+    ["Kennis", "B2B-prospectie uit Slim Prospecteren, het portaal CertProof, en wat er nodig is om een mailcampagne te lanceren: een eigen domein en een warmup. Tools: lemlist, Lemcal, Aircall, Copernica, Teamleader Focus, MyPraxis en Canva.", "Spamprobleem opgelost met een eigen domein (1 tot 4/12)"],
+    ["Vaardigheden", "Mails en nieuwsbrieven per persona schrijven, contactlijsten opkuisen, zelf demo's geven en opvolgen, en controles automatiseren met AI.", "Twee demo's volledig zelfstandig, met verslag (10/12)"],
+    ["Samenwerking", "Werken met marketing in België en Nederland, IT, sales en planning, en hun feedback verwerken.", "Feedback van marketing in Nederland op de nieuwsbrieven (27/11)"],
+    ["Initiatief", "Zelf het idee om de controle van de betaalstatus met AI te automatiseren, toestemming gevraagd en gekregen. Een extra persona voorgesteld aan Niek.", "Idee en eerste test (1/12)"],
+    ["Zelfstandigheid", "Van meekijken bij demo's in week 2 naar demo's die ik volledig zelfstandig gaf en opvolgde in week 5.", "Eerste eigen demo (26/11)"],
+    ["Professioneel handelen", "Elke week een logboek met status en bijsturing, toestemming vragen voor ik automatiseer, en een overdracht met stappenplannen en handleidingen.", "Overdracht afgerond (14 tot 18/12)"]
   ],
   starr: [
-    { t: "Mails die niet werkten",
-      S: "Na week 2 vond ik mijn lemlist-mails klaar. Ze volgden de lessen uit het boek en hadden een A- en B-versie.",
-      T: "De mails moesten bedrijven die CertProof niet kennen tot een gesprek brengen.",
-      A: "Frank Billen van School of Sales en Niek gaven feedback: de mails lokten te weinig reactie uit. Ik herschreef alles volgens probleem en oplossing, met één duidelijke oproep: een Teams-gesprek van 15 minuten boeken of de website bezoeken.",
-      R: "De campagne werd goedgekeurd en overgedragen, klaar voor lancering na de kerstvakantie. Dezelfde structuur gebruikte ik in de nieuwsbrieven, die 7 demo-afspraken opleverden.",
-      Rf: "Een eerste versie is zelden de beste. Ik vraag nu vroeger feedback, en ik plan er tijd voor." },
-    { t: "Van 600 keer klikken naar één skill",
-      S: "In week 4 moest ik de betaalstatus van ongeveer 600 inschrijvingen controleren, met MyPraxis en Teamleader naast elkaar.",
-      T: "Elke inschrijving juist zetten, zonder fouten: wie op betaald staat zonder te betalen, kost het bedrijf geld.",
-      A: "Ik deed het eerst met de hand, zodat ik elke regel begreep. Daarna vroeg ik toestemming om het te automatiseren, bouwde en testte een skill, en woog met IT af of een API-koppeling beter was. Ik schreef strikte regels: alleen wijzigen bij 100% zekerheid, anders melden.",
-      R: "De skill is overgedragen en geïnstalleerd bij collega's, samen met een tweede skill voor aanwezigheid en resultaat. Het team heeft nu een eigen organisatieaccount.",
-      Rf: "Automatiseren begint met het proces zelf begrijpen. En bij administratie gaat betrouwbaarheid voor snelheid." },
-    { t: "Een kanaal dat moest wachten",
-      S: "Begin december kwamen de campagnemails in de spam. Na de overstap naar een eigen domein moest de mailbox opwarmen: 67/100 op 8/12.",
-      T: "Toch demo-afspraken binnenhalen voor de kerstvakantie.",
-      A: "Ik keek naar wat wel werkte: de eerste twee nieuwsbrieven brachten 7 afspraken op. Dus maakte ik nieuwsbrieven voor de nieuwe doelgroepen, en later een algemene toen het bedrijf drie gratis maanden aankondigde.",
-      R: "Vier nieuwsbrieven en een Q&A staan klaar voor januari. De campagne kan rustig opwarmen.",
-      Rf: "Hou vast aan het doel, niet aan het kanaal." }
+    { t: "Mails scherper maken voor de lancering",
+      S: "In week 2 stelde ik de lemlist-campagne op voor drie persona's, met een A- en B-versie per mail. Ze was nog niet verstuurd.",
+      T: "De mails moesten zo sterk mogelijk zijn voor de campagne zou starten.",
+      A: "In een gesprek met Frank Billen van School of Sales kregen we verbeterpunten voor de mails en de doelgroep. Ik verwerkte die feedback. Daarna herschreef ik de mails na feedback van Niek volgens probleem en oplossing, met een duidelijke oproep: via Lemcal een Teams-gesprek van 15 minuten boeken (A) of de website bezoeken (B).",
+      R: "De campagne is afgewerkt en overgedragen aan Niek en Jorne, met mail 2 per sector in twee versies. Ze wordt na de kerstvakantie gelanceerd.",
+      Rf: "De campagne vroeg meer tijd dan gepland (25,5 uur), door meerdere feedbackrondes." },
+    { t: "Van handwerk naar een skill",
+      S: "Op 30/11 vroeg Jolien mij om de betaalstatus van inschrijvingen in MyPraxis te controleren aan de hand van Teamleader: ongeveer 600 contacten.",
+      T: "Elke inschrijving juist zetten. Een fout betekent dat iemand op betaald staat die niet betaald heeft.",
+      A: "Ik deed de controle eerst met de hand. Daarna vroeg ik toestemming om het met AI te automatiseren, bouwde een automatisatie met een promptbestand, en besprak met Jorne of een koppeling via de API beter was: die was duurder en trager.",
+      R: "De automatisatie is overgedragen met handleiding. Samen met Niek zette ik een Claude-organisatieaccount op voor het team, en ik droeg twee skills over aan Jolien.",
+      Rf: "Uit mijn logboek: het moet heel betrouwbaar zijn, want een fout betekent dat iemand op betaald staat die niet betaald heeft." },
+    { t: "Nieuwsbrieven terwijl de campagne wacht",
+      S: "Begin december kwamen de mails van de campagne in de spam. Na de overstap naar een eigen domein stond de warmup op 67/100 (8/12).",
+      T: "De lemlist-campagne kon pas na de kerstvakantie starten.",
+      A: "De eerste twee nieuwsbrieven, voor HR en preventie, leverden 7 demo-afspraken op. Daarom startte ik twee nieuwe nieuwsbrieven voor ploegchefs en werfleiders, en zaakvoerders. Toen het bedrijf besliste dat elke klant drie maanden CertProof krijgt, maakte ik ook een algemene nieuwsbrief.",
+      R: "Alle nieuwsbrieven zijn overgedragen aan Jill, Brit, Niek en Jorne.",
+      Rf: "Ik pakte de nieuwe persona's aan via nieuwsbrieven in plaats van via lemlist (logboek week 5)." }
   ],
   feedback: [
-    ["Frank Billen, School of Sales", "De mails en de doelgroep moeten scherper.", "Doelgroep en mails herwerkt.", "Een duidelijkere focus per persona."],
-    ["Niek, stagebegeleider", "De mails lokken te weinig reactie uit.", "Herschreven volgens probleem en oplossing, met één oproep.", "Een structuur die ik nu overal gebruik."],
-    ["Marketing, Nederland", "Laat alle knoppen en iconen naar de demo-afspraak leiden.", "Nieuwsbrieven en afzender aangepast.", "De eerste nieuwsbrieven leverden 7 afspraken op."],
-    ["Marketing, België", "Kleine aanpassingen aan de eerste post.", "Aangepast en online gezet.", "Posts die passen in de huisstijl."],
-    ["Niek, bij de afsluiting", "Tevreden over mijn stage.", "Alles overgedragen voor de vakantie.", "Het team kan verder zonder mij."]
+    ["Frank Billen, School of Sales (20/11)", "Verbeterpunten in de mails en in de doelgroep van de campagne.", "Feedback verwerkt in de mails en de doelgroep."],
+    ["Niek (24/11)", "De mails moesten meer reactie uitlokken.", "Herschreven volgens probleem en oplossing, met een duidelijke oproep."],
+    ["Brit, marketing (24/11)", "Kleine aanpassingen aan de eerste geplande LinkedIn-post.", "Aangepast en online gezet."],
+    ["Marketing in Nederland (27/11)", "Feedback op de nieuwsbrieven.", "Contactlijsten bezorgd, afzender afgestemd met Niek, alle knoppen en iconen naar de demo-afspraak."],
+    ["Niek, afsluiting (18/12)", "Tevreden over mijn stage.", "Alles afgerond en overgedragen."]
   ],
   fout: {
-    titel: "Mijn grootste valkuil: te weinig tijd voor de laatste 20%",
-    tekst: "Elke week schatte ik te weinig tijd voor het afwerken na feedback. De lemlist-campagne kostte 25,5 uur, de posts 18 uur en de nieuwsbrieven 34 uur in plaats van 24. Telkens kwam er nog een ronde bij.",
-    les: "Nu plan ik standaard een extra feedbackronde in, en ik vraag feedback vroeger, op een ruwe versie. Wekelijks bijsturen met een eerlijke schatting werkte beter dan vasthouden aan mijn eerste planning."
+    titel: "Mijn valkuil: te weinig tijd voor het afwerken",
+    tekst: "Ik schatte telkens te weinig tijd voor het afwerken na feedback. De nieuwsbrieven vroegen 34 uur in plaats van 24. De lemlist-campagne (25,5 uur) en de posts (18 uur) waren complexer door meerdere feedbackrondes. De Excel-demo raakte niet af (70%), omdat de overdracht en de skills voorgingen.",
+    les: "Wekelijks bijsturen met een eerlijke schatting werkte beter dan vasthouden aan mijn eerste planning. (logboek week 6)"
   },
-  sterk: ["Snel nieuwe tools leren en er meteen iets mee bouwen", "Schrijven voor een specifieke doelgroep", "Zelf initiatief nemen en voorstellen doen", "Werk overdragen zodat het blijft draaien"],
-  werkpunt: ["Realistischer plannen, met tijd voor feedback", "Lopende taken afwerken voor ik nieuwe start (de Excel-demo bleef op 70%)", "Vroeger feedback vragen op een ruwe versie"],
-  meenemen: ["Denken vanuit één lezer en één vraag", "AI inzetten als collega voor repetitief werk", "Elke week bijsturen met eerlijke cijfers"],
+  sterk: [],
+  werkpunt: [],
+  meenemen: [],
 
   /* ---------- afsluiting ---------- */
   links: [
@@ -346,7 +337,7 @@ window.STAGE = {
 };
 
 /* ---------- weergave van de stagepagina ---------- */
-window.renderStage = function (el, H) {
+window.renderRapport = function (el, H) {
   const S = window.STAGE, esc = H.esc, img = H.img, C = S.campagne;
   const md = s => esc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
   const P = a => a.map(t => `<p>${md(t)}</p>`).join('');
@@ -408,12 +399,12 @@ window.renderStage = function (el, H) {
   const Bk = S.boek;
   h += `<div id="st-boek" class="st-chap"><div class="st-book"><figure data-lb="${Bk.foto}" data-cap="${esc(Bk.titel)} – ${esc(Bk.auteur)}"><img loading="lazy" src="${img(Bk.foto, 900)}" alt="Het boek ${esc(Bk.titel)}"></figure>
     <div>${kop('Voorbeeld 1', 'Het begon met een boek', 'Dag 1')}${P(Bk.tekst)}</div></div>
-    <h3 style="margin:40px 0 18px">Wat ik uit het boek toepaste</h3><div class="mech">${Bk.lessen.map((l, i) => `<article><b>${i + 1}</b><h3>${esc(l[0])}</h3><p>${esc(l[1])}</p></article>`).join('')}</div></div>`;
+    ${Bk.lessen.length ? `<h3 style="margin:40px 0 18px">Wat ik uit het boek toepaste</h3><div class="mech">${Bk.lessen.map((l, i) => `<article><b>${i + 1}</b><h3>${esc(l[0])}</h3><p>${esc(l[1])}</p></article>`).join('')}</div>` : ''}</div>`;
 
   h += `<div id="st-lemlist" class="versus st-chap">${kop('Voorbeeld 2', 'Koude leadgeneratie met lemlist', 'Week 2 tot 6', 1)}<p style="color:#cfe3e6;margin-top:14px;max-width:760px">${esc(C.intro)}</p>
     <div class="st-num">${C.cijfers.map(c => `<div><b>${esc(c[0])}</b><span>${esc(c[1])}</span></div>`).join('')}</div>
     <h3 style="color:#fff;margin:34px 0 14px">Drie persona's, drie boodschappen</h3>
-    <div class="st-pers">${C.personas.map(p => `<article><b>${esc(p[0])}</b><p>${esc(p[1])}</p><span>Onderwerp: “${esc(p[2])}”</span></article>`).join('')}</div>
+    <div class="st-pers">${C.personas.map(p => `<article><b>${esc(p[0])}</b><p>${esc(p[1])}</p></article>`).join('')}</div>
     <h3 style="color:#fff;margin:34px 0 0">De reeks, stap voor stap</h3>
     <div class="switch" role="tablist" id="st-ab" style="margin-top:16px"><button class="on" data-v="a">Versie A</button><button data-v="b">Versie B</button></div>
     <ol class="st-flow">${C.stappen.map((s, i) => `<li><button class="${i ? '' : 'on'}" data-i="${i}"><span>${esc(s.dag)} · ${esc(s.kanaal)}</span><b>${esc(s.titel)}</b></button></li>`).join('')}</ol>
@@ -475,13 +466,13 @@ window.renderStage = function (el, H) {
 
   /* ===== C. GROEI ===== */
   h += deel('C', 'Groei', 'Wat heb ik geleerd?');
-  h += `<div class="st-chap"><div class="st-mr"><article><span class="eyebrow">C1 · Vooraf</span><h2>Mijn motivatie</h2>${P(S.motivatie)}</article>
-    <article><span class="eyebrow">Achteraf</span><h2>Heb ik die waargemaakt?</h2>${P(S.reflectie)}</article></div></div>`;
+  h += S.motivatie.length ? `<div class="st-chap"><div class="st-mr"><article><span class="eyebrow">C1 · Vooraf</span><h2>Mijn motivatie</h2>${P(S.motivatie)}</article>
+    <article><span class="eyebrow">Achteraf</span><h2>Mijn reflectie</h2>${P(S.reflectie)}</article></div></div>` : `<div class="st-chap"><div class="st-mr" style="grid-template-columns:1fr"><article><span class="eyebrow">C1 · Reflectie uit mijn logboeken</span><h2>Wat ik zelf noteerde</h2>${P(S.reflectie)}</article></div></div>`;
   h += `<div class="st-chap">${kop('C2', 'Mijn groei, per competentie')}<div class="sr-groei">${S.groei.map((g, i) => `<article><b>${i + 1}</b><h3>${esc(g[0])}</h3><p>${esc(g[1])}</p><span>Voorbeeld: ${esc(g[2])}</span></article>`).join('')}</div></div>`;
   h += `<div class="st-chap">${kop('C3', 'Drie situaties, in STARR')}<div class="sr-starr">${S.starr.map((s, i) => `<details${i ? '' : ' open'}><summary><b>${i + 1}</b>${esc(s.t)}<i>+</i></summary><dl>${[['S', 'Situatie', s.S], ['T', 'Taak', s.T], ['A', 'Actie', s.A], ['R', 'Resultaat', s.R], ['R', 'Reflectie', s.Rf]].map(x => `<div><dt><b>${x[0]}</b>${x[1]}</dt><dd>${esc(x[2])}</dd></div>`).join('')}</dl></details>`).join('')}</div></div>`;
-  h += `<div class="st-chap">${kop('C4', 'Feedback die ik kreeg en wat ik ermee deed')}<div class="sr-fb"><div class="sr-fbh"><span>Van wie</span><span>Feedback</span><span>Wat ik deed</span><span>Wat veranderde</span></div>${S.feedback.map(f => `<div class="sr-fbr">${f.map((x, j) => `<p${j ? '' : ' class="w"'}>${esc(x)}</p>`).join('')}</div>`).join('')}</div></div>`;
+  h += `<div class="st-chap">${kop('C4', 'Feedback die ik kreeg en wat ik ermee deed')}<div class="sr-fb"><div class="sr-fbh sr-fb3"><span>Van wie</span><span>Feedback</span><span>Wat ik deed</span></div>${S.feedback.map(f => `<div class="sr-fbr sr-fb3">${f.map((x, j) => `<p${j ? '' : ' class="w"'}>${esc(x)}</p>`).join('')}</div>`).join('')}</div></div>`;
   h += `<div class="st-chap sr-fout"><span class="eyebrow">C5 · Een uitdaging</span><h2>${esc(S.fout.titel)}</h2><div class="two" style="align-items:start"><p>${esc(S.fout.tekst)}</p><p class="sr-les"><b>Wat ik nu anders doe</b>${esc(S.fout.les)}</p></div></div>`;
-  h += `<div class="st-chap">${kop('C6', 'Wat ik meeneem')}<div class="sr-three sr-take">
+  if (S.sterk.length) h += `<div class="st-chap">${kop('C6', 'Wat ik meeneem')}<div class="sr-three sr-take">
     <article><h3>Mijn sterktes</h3><ul>${S.sterk.map(x => `<li>${esc(x)}</li>`).join('')}</ul></article>
     <article><h3>Mijn werkpunten</h3><ul>${S.werkpunt.map(x => `<li>${esc(x)}</li>`).join('')}</ul></article>
     <article><h3>Naar volgende projecten</h3><ul>${S.meenemen.map(x => `<li>${esc(x)}</li>`).join('')}</ul></article></div></div>`;
@@ -554,4 +545,67 @@ window.renderStage = function (el, H) {
 
   /* print/PDF: alle weken en STARR-situaties open */
   addEventListener('beforeprint', () => { $$('.sr-starr details').forEach(d => d.open = true); });
+};
+
+/* ---------- website: overzichtelijke stagepagina; volledig rapport = PDF (of ?rapport=1) ---------- */
+window.STAGE.werk = [
+  ["Het boek", "Dag 1", "Op mijn eerste dag las ik Slim Prospecteren van Jorik Van den Bosch. De aanpak per persona en de mails van de campagne komen uit dit boek."],
+  ["Lemlist-campagne", "Week 2 tot 6", "Een campagne opgesteld voor drie persona's, met A/B-versies per mail en een belstap via Aircall. Overgedragen aan Niek en Jorne, lancering na de kerstvakantie."],
+  ["Nieuwsbrieven", "Week 3 tot 6", "De nieuwsbrieven voor HR en preventie leverden 7 demo-afspraken op. Daarna volgden nieuwsbrieven voor zaakvoerders, ploegchefs en werfleiders, een algemene en een Q&A."],
+  ["LinkedIn-posts", "Week 2 tot 6", "Posts in Canva, algemeen en per persona, in de huisstijl van Normec Praxis. Als beheerder ingepland op de bedrijfspagina."],
+  ["Demo's", "Week 2 tot 6", "Eerst meegekeken, dan een demo-gids gemaakt. Ik gaf 6 demo's zelf, waarvan drie volledig zelfstandig. Twee klanten kopen het portaal aan."],
+  ["AI-skills voor MyPraxis", "Week 4 tot 6", "De betaalstatus van ongeveer 600 inschrijvingen gecontroleerd en daarna geautomatiseerd. Twee skills en een Claude-account voor het team opgezet en overgedragen."],
+  ["Overdracht", "Week 5 en 6", "Campagne, nieuwsbrieven, posts, een plan voor 2027 en een overzicht van de demo's gebundeld in een mappenstructuur met stappenplannen."]
+];
+window.renderStage = function (el, H) {
+  if (/[?&]rapport=1/.test(location.search)) return window.renderRapport(el, H);
+  const S = window.STAGE, esc = H.esc, img = H.img, N = S.nieuwsbrief, A = S.ai;
+  const md = t => esc(t).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
+  let h = `<div class="phead st-hero"><div class="wrap st-herogrid">
+    <div><a class="crumb" href="#portfolio">← Terug naar portfolio</a><span class="eyebrow" style="color:var(--lime);display:flex">Stage · 13 november tot 18 december 2026</span><h1>Stage bij Normec Praxis</h1><p>${esc(S.kort)}</p>
+    <div class="tags"><span>Stage</span><span>CertProof</span><span>Sales en marketing</span><span>AI</span></div>
+    <div class="sr-jump"><a href="#" data-jump="st-cta"><b>↓</b>Download het volledige stagerapport</a></div></div>
+    <div class="st-photo">${S.hero ? `<img src="${img(S.hero, 1000)}" alt="Victor aan het werk bij Normec Praxis" data-lb="${S.hero}" data-cap="Aan het werk bij Normec Praxis">` : ''}<div class="st-logo"><img src="${S.logo}" alt="Normec"><b>Praxis</b></div></div>
+  </div></div>`;
+  h += `<div class="band" style="padding-top:0"><div class="wrap"><div class="facts">${S.feiten.map(f => `<div><span>${esc(f[0])}</span><b>${esc(f[1])}</b></div>`).join('')}</div>`;
+  h += `<div class="st-chap sr-kern"><span class="eyebrow">In het kort</span><h2>Wat mijn stage opleverde</h2><div class="sr-kgrid">${S.kern.map(k => `<div><b>${esc(k[0])}</b><span>${esc(k[1])}</span></div>`).join('')}</div></div>`;
+  h += `<div class="two st-chap"><div><span class="eyebrow">Het bedrijf</span><h2>Veiligheid in de praktijk</h2>${S.bedrijf.map(t => `<p>${md(t)}</p>`).join('')}</div>
+    <div class="st-quote"><span>De vraag waar CertProof om draait</span><p>${esc(S.probleem.vraag)}</p></div></div>`;
+  h += `<div class="versus" style="margin-top:56px"><span class="eyebrow" style="color:var(--lime)">CertProof</span><h2>${esc(S.probleem.titel)}</h2>
+    <div class="switch" id="st-sw"><button class="on" data-k="zonder">Zonder CertProof</button><button data-k="met">Met CertProof</button></div><ul class="st-list" id="st-list"></ul></div>`;
+  h += `<div class="st-chap"><span class="eyebrow">Wat ik deed</span><h2 style="margin-bottom:24px">Mijn stage in zeven onderdelen</h2>
+    <div class="sw-grid">${S.werk.map((w, i) => `<article><b>${i + 1}</b><em>${esc(w[1])}</em><h3>${esc(w[0])}</h3><p>${esc(w[2])}</p></article>`).join('')}</div></div>`;
+  h += `<div class="st-chap"><span class="eyebrow">In beeld</span><h2>Nieuwsbrieven</h2><div class="two" style="align-items:start;margin-top:8px"><div><p>${md(N.tekst[1])}</p>
+    <div class="tabs st-nbtabs" role="tablist" style="margin-top:20px">${N.brieven.map((n, i) => `<button class="${i ? '' : 'on'}" data-i="${i}">${esc(n[1])}</button>`).join('')}</div>
+    <div class="st-nbinfo" id="st-nbinfo"></div></div><figure class="st-nbshot" id="st-nbshot"></figure></div></div>`;
+  h += `<div class="st-chap"><div class="head"><div><span class="eyebrow">In beeld</span><h2>LinkedIn-posts in Canva</h2></div></div>
+    <div class="st-posts">${S.posts.map(p => `<figure data-lb="${p[0]}" data-cap="${esc(p[1])}"><img loading="lazy" src="${img(p[0], 900)}" alt="${esc(p[1])}"><figcaption><i>${esc(p[2])}</i>${esc(p[1])}</figcaption></figure>`).join('')}</div></div>`;
+  h += `<div class="st-chap sr-ai"><span class="eyebrow" style="color:var(--lime)">Automatiseren met AI</span><h2>Twee skills voor MyPraxis</h2><p class="sr-lead2">${esc(A.intro)}</p>
+    <div class="sr-skills" style="margin-top:24px">${A.skills.map(k => `<article><code>${esc(k.naam)}</code><h3>${esc(k.titel)}</h3><p>${esc(k.tekst)}</p><ul>${k.regels.map(r => `<li>${esc(r)}</li>`).join('')}</ul></article>`).join('')}</div>
+    <p class="sr-lead2" style="margin-top:22px">Samen met Niek zette ik een Claude-organisatieaccount op voor het team, met Jolien als beheerder en 4 medewerkers. Op mijn laatste dag droeg ik beide skills over, met een demonstratie en handleidingen.</p></div>`;
+  const T = S.tiktok;
+  h += `<div class="st-chap st-ttwrap"><div class="st-phone"><video src="${T.video}" poster="${T.poster}" controls playsinline preload="none"></video></div><div><span class="eyebrow">In beeld</span><h2>Een dag op stage, in één video</h2><p>${esc(T.tekst)}</p><span class="st-school">Schoolopdracht</span></div></div>`;
+  h += `<div class="st-chap"><span class="eyebrow">Wat ik leerde</span><h2 style="margin-bottom:22px">Uit mijn logboeken</h2><div class="sw-quotes">${S.reflectie.map(t => `<blockquote>${esc(t)}</blockquote>`).join('')}</div></div>`;
+  h += `<div class="st-chap"><span class="eyebrow">Meer weten</span><h2 style="margin-bottom:22px">Het bedrijf en mijn begeleiders</h2><div class="st-links">${S.links.map(l => `<a href="${l[1]}" target="_blank" rel="noopener">${esc(l[0])} <span>↗</span></a>`).join('')}${S.mentoren.map(m => m[2] ? `<a class="mentor" href="${m[2]}" target="_blank" rel="noopener"><i>in</i><b>${esc(m[0])}</b><em>${esc(m[1])}</em></a>` : `<div class="mentor"><i>${esc(m[0][0])}</i><b>${esc(m[0])}</b><em>${esc(m[1])}</em></div>`).join('')}</div></div>`;
+  h += `<div class="st-chap st-cta" id="st-cta"><div><span class="eyebrow" style="color:var(--lime)">Eindstagerapport</span><h2>Lees het volledige rapport</h2><p>Mijn uitgebreide stagerapport: activiteit, impact en groei, met planning, uren, voorbeelden en reflectie. Laat even weten wie je bent, dan krijg je meteen de PDF.</p></div>
+    <form id="st-form" novalidate><label>Naam<input name="naam" required autocomplete="name"></label><label>E-mail<input name="email" type="email" required autocomplete="email"></label>
+    <label>Bedrijf of school<input name="organisatie" autocomplete="organization"></label><label class="chk"><input type="checkbox" name="toestemming" required> Victor mag mij contacteren over dit rapport.</label>
+    <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off"><button class="btn lime" type="submit">Download het rapport</button><p class="st-msg" id="st-msg" role="status"></p></form></div>`;
+  h += `<div class="cta" style="margin-top:56px"><a class="btn" href="#portfolio">← Alle projecten</a><a class="btn lime" href="#contact">Vragen over mijn stage?</a></div></div></div>`;
+  el.innerHTML = h;
+  const $$ = s => [...el.querySelectorAll(s)];
+  const sw = el.querySelector('#st-sw'), list = el.querySelector('#st-list'), setP = k => { $$('#st-sw button').forEach(b => b.classList.toggle('on', b.dataset.k == k)); list.className = 'st-list ' + k; list.innerHTML = S.probleem[k].map(x => `<li>${esc(x)}</li>`).join(''); };
+  sw.onclick = e => { const b = e.target.closest('button'); if (b) setP(b.dataset.k); }; setP('zonder');
+  const nbI = el.querySelector('#st-nbinfo'), nbS = el.querySelector('#st-nbshot'), setN = i => { const n = N.brieven[i]; $$('.st-nbtabs button').forEach(b => b.classList.toggle('on', +b.dataset.i == i));
+    nbI.innerHTML = `<span>Onderwerp</span><b>${esc(n[2])}</b><em>${esc(n[3])} contacten</em>`;
+    nbS.innerHTML = `<div class="bar"><i></i><i></i><i></i><span>${esc(n[1])}</span></div><img src="${n[0]}" alt="Nieuwsbrief voor ${esc(n[1])}" data-lb="${n[0]}" data-cap="Nieuwsbrief: ${esc(n[1])}">`; };
+  el.querySelector('.st-nbtabs').onclick = e => { const b = e.target.closest('button'); if (b) setN(+b.dataset.i); }; setN(0);
+  $$('[data-jump]').forEach(a => a.onclick = e => { e.preventDefault(); const t = el.querySelector('#' + a.dataset.jump); if (t) scrollTo({ top: t.getBoundingClientRect().top + scrollY - 90, behavior: 'smooth' }); });
+  const form = el.querySelector('#st-form'), msg = el.querySelector('#st-msg');
+  form.onsubmit = async e => { e.preventDefault(); const d = Object.fromEntries(new FormData(form));
+    if (!d.naam || !/^\S+@\S+\.\S+$/.test(d.email || '') || !d.toestemming) { msg.textContent = 'Vul je naam en een geldig e-mailadres in, en vink het vakje aan.'; return; }
+    form.querySelector('button').disabled = true; msg.textContent = 'Even geduld…';
+    try { await fetch('https://formsubmit.co/ajax/' + S.formulierMail, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify({ naam: d.naam, email: d.email, organisatie: d.organisatie || '', _subject: 'Interesse in je eindstagerapport', _template: 'table', _honey: d._honey || '' }) }); } catch (_) {}
+    form.innerHTML = `<h3>Bedankt, ${esc(d.naam)}!</h3><p>Je download staat klaar.</p><a class="btn lime" href="${S.rapport}" download target="_blank" rel="noopener">Download het rapport (PDF)</a>`; };
+  if (window._srScroll) { removeEventListener('scroll', window._srScroll); window._srScroll = null; }
 };
