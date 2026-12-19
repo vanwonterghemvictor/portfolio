@@ -52,7 +52,7 @@ window.PROJECTEN = [
   soort: "stage",
   titel: "Stage bij Normec Praxis",
   ondertitel: "Mijn stage",
-  kort: "Het bedrijf, mijn opdracht, wat ik deed en wat ik leerde.",
+  kort: "Mijn eindstagerapport: activiteit, impact en groei bij Normec Praxis.",
   jaar: "",
   cover: "",
   feiten: [["Bedrijf", "Normec Praxis"], ["Periode", "Wordt aangevuld"], ["Functie", "Wordt aangevuld"]],
