@@ -42,7 +42,6 @@ window.PROJECTEN = [
     ["3e3147_970882d565444e83924007ca0a2a5fd5~mv2.jpeg", "Het spel"],
     ["3e3147_3a52cc706f054fe9bc6e61f80ead0260~mv2.png", "Spelbord en spelconcept"],
     ["3e3147_94db8749124141e7bceddeb18225c21f~mv2.png", "Het concept"],
-    ["3e3147_879ac143e6074b64b008f14253cb9a42~mv2.png", "Spelmechanieken"],
     ["3e3147_fd4b4358d6ec481ebfe9dba6b691dc30~mv2.png", "De kaft"]
   ],
   blog: "the-race-to-circular-leadership"

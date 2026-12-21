@@ -667,15 +667,6 @@ window.renderStage = function (el, H) {
     <div><span class="eyebrow">Een dag op stage</span><h2>Mijn stagedag op TikTok</h2><p>${esc(T.tekst)}</p>
     ${T.momenten ? `<p class="sj-tthint">Klik op een moment om ernaartoe te springen.</p><ol class="sj-ttm">${T.momenten.map(m => `<li><button data-t="${m[0]}">${m[1] ? `<b>${esc(m[1])}</b>` : ''}${esc(m[2])}</button></li>`).join('')}</ol>` : ''}<span class="st-school">Schoolopdracht</span></div></div>`;
 
-  /* ANDERS DAN GEPLAND */
-  const E = S.ervaring, pl = S.plan.filter(p => /CertProof|AI-|Prospectie|Social|Draaidag/.test(p[0])), pmax = Math.max(...pl.map(p => Math.max(p[1], p[2])));
-  h += `<div class="st-chap sj-exp"><div><span class="eyebrow">Een unieke ervaring</span><h2>Een stage die anders liep dan gepland</h2>
-    <p>Ik startte met een takenpakket van nieuwsbrieven, social media, een draaidag bij een klant en bedrijven opbellen. Vanaf week 2 werd CertProof de prioriteit van het bedrijf, en mijn planning schoof mee. Mijn mentor Jan vertrok op 26/11, en er kwamen taken bij die niet gepland waren, zoals de betaalstatus die leidde tot de AI-skills.</p>
-    <div class="sj-big"><b data-n="${esc(E.cijfer)}">${esc(E.cijfer)}</b><span>${esc(E.cijferTekst)}</span></div></div>
-    <div class="sj-plan"><div class="sr-legend"><span><i style="background:#9db8bd"></i>Gepland in mijn takenpakket</span><span><i style="background:var(--petrol)"></i>Echt gepresteerd</span></div>
-    ${pl.map(p => `<div class="sj-prow"><b>${esc(p[0].replace(/ \(.*\)/, ''))}</b><div><i class="g" style="--w:${p[1] / pmax * 100}%"></i><em>${String(p[1]).replace('.', ',')} u</em></div><div><i class="r" style="--w:${p[2] / pmax * 100}%"></i><em>${String(p[2]).replace('.', ',')} u</em></div></div>`).join('')}
-    <p class="sj-src">Bron: nacalculatie in mijn logboek, uren per hoofdtaak.</p></div></div>`;
-
   /* CITATEN */
   h += `<div class="st-chap"><span class="eyebrow">Uit mijn logboeken</span><h2 style="margin-bottom:22px">Wat ik zelf noteerde</h2><div class="sw-quotes">${S.reflectie.map(q => `<blockquote>${esc(q)}</blockquote>`).join('')}</div></div>`;
 

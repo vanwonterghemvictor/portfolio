@@ -194,9 +194,11 @@ nav a.on{color:var(--lime)}
 .mech p{color:var(--soft);font-size:15px;margin:6px 0 0}
 @media(max-width:900px){.mech{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:520px){.mech{grid-template-columns:minmax(0,1fr)}}
-.gal{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px}
-.gal figure{flex:0 0 min(80%,440px);scroll-snap-align:start;margin:0;cursor:zoom-in}
-.gal img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:18px}
+.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px;padding-bottom:12px}
+.gal figure{margin:0;cursor:zoom-in}
+.gal img{width:100%;aspect-ratio:4/3;object-fit:contain;background:#eef3f2;border-radius:18px;padding:8px;transition:transform .3s}
+.gal figure:hover img{transform:scale(1.02)}
+.head:has(+.gal) .arrows{display:none}
 .gal figcaption{font-size:14px;color:var(--soft);margin-top:6px}
 .arrows{display:flex;gap:8px}
 .arrows button{width:48px;height:48px;border-radius:50%;border:2px solid var(--petrol);background:#fff;color:var(--petrol);font-size:19px}
@@ -636,9 +638,9 @@ footer .low button{display:none}
 
 <div id="lb" role="dialog" aria-modal="true" aria-label="Foto"><button id="lbx" aria-label="Sluiten">×</button><button id="lbp" aria-label="Vorige foto">←</button><div><img id="lbi" alt=""><p id="lbc"></p></div><button id="lbn" aria-label="Volgende foto">→</button></div>
 
-<script src="projects.js?v=20261219"></script>
+<script src="projects.js?v=20261222"></script>
 <script src="blog.js?v=20261219"></script>
-<script src="stage.js?v=20261221e"></script>
+<script src="stage.js?v=20261222"></script>
 <script>
 {
 const P=window.PROJECTEN||[],B=(window.BLOG||[]).slice().sort((a,b)=>b.date.localeCompare(a.date)),K=window.KIJKSTAGES||[];
