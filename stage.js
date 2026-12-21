@@ -221,9 +221,9 @@ window.STAGE = {
     voor: ["Twee systemen naast elkaar open", "Elke inschrijving apart opzoeken in Teamleader", "Status met de hand aanpassen in MyPraxis", "5 uur handwerk op 30/11 en 1/12", "Eén vergissing en iemand staat op betaald zonder te betalen"],
     na: ["Twee exports opladen en de skill starten", "Claude in Chrome werkt de drie lijsten na elkaar af", "Alleen aanpassen als het 100% zeker is", "Twijfelgevallen komen met de reden in een Excel", "Een handleiding, zodat elke collega het kan"],
     skills: [
-      { naam: "/mypraxis-betaalstatus", titel: "Betaalstatus controleren", tekst: "Zet de betaalstatus van inschrijvingen juist aan de hand van de facturen in Teamleader. Werkt drie lijsten af: niet gekend, niet betaald en een extra controle van betaald.", regels: ["Wijzigt alleen bij 100% zekerheid", "In de lijst Betaald wordt nooit iets gewijzigd, alleen gemeld", "Na elke lijst een Excel"],
+      { naam: "/mypraxis-betaalstatus", titel: "Betaalstatus controleren", kort: "Zet de betaalstatus in MyPraxis juist aan de hand van de facturen in Teamleader.", flow: [["⤓", "Twee exports opladen"], ["⇄", "Factuur en inschrijving koppelen"], ["▦", "Excel met wijzigingen en twijfels"]], tekst: "Zet de betaalstatus van inschrijvingen juist aan de hand van de facturen in Teamleader. Werkt drie lijsten af: niet gekend, niet betaald en een extra controle van betaald.", regels: ["Wijzigt alleen bij 100% zekerheid", "In de lijst Betaald wordt nooit iets gewijzigd, alleen gemeld", "Na elke lijst een Excel"],
         werking: [["Start", "De collega typt /mypraxis-betaalstatus en laadt twee exports op: de facturen uit Teamleader en de lopende inschrijvingen uit MyPraxis."], ["Koppelen", "Claude koppelt elke inschrijving aan een factuur op naam, lesdatum en bedrijf."], ["Live nakijken", "Vlak voor elke wijziging kijkt Claude de factuur live na in Teamleader, en na de wijziging leest het de inschrijving opnieuw."], ["Rapport", "Na elke lijst een Excel met wat gewijzigd is, de twijfelgevallen met de reden en de inschrijvingen zonder factuur."]] },
-      { naam: "/mypraxis-resultaten-open-aanbod", titel: "Aanwezigheid en resultaat", tekst: "Neemt over wat de trainer in de training invulde (aanwezig, geslaagd) naar de individuele inschrijvingen in het open aanbod, en controleert wat al ingevuld is.", regels: ["Raakt nooit verplaatste, on hold of geannuleerde inschrijvingen aan", "Overschrijft nooit een status die al ingevuld is", "Kan ook alleen een voorstel maken"],
+      { naam: "/mypraxis-resultaten-open-aanbod", titel: "Aanwezigheid en resultaat", kort: "Neemt aanwezig en geslaagd over van de training naar de inschrijvingen in het open aanbod.", flow: [["☰", "Lijst lezen in MyPraxis"], ["⌕", "Training en deelnemer zoeken"], ["▦", "Excel met aanpassingen en twijfels"]], tekst: "Neemt over wat de trainer in de training invulde (aanwezig, geslaagd) naar de individuele inschrijvingen in het open aanbod, en controleert wat al ingevuld is.", regels: ["Raakt nooit verplaatste, on hold of geannuleerde inschrijvingen aan", "Overschrijft nooit een status die al ingevuld is", "Kan ook alleen een voorstel maken"],
         werking: [["Start", "De collega typt /mypraxis-resultaten-open-aanbod. Er zijn geen exports nodig: Claude leest alles in MyPraxis."], ["Training zoeken", "Per inschrijving zoekt Claude de training met dezelfde discipline en datum, en daarin de deelnemer."], ["Beslissen", "Een vaste beslistabel: alle dagen aanwezig en geslaagd wordt Aanwezig en Geslaagd. Alles wat niet duidelijk is, blijft staan."], ["Rapport", "Eén Excel met wat aangepast is, wat overgeslagen is, de twijfelgevallen met een voorstel en de verschillen."]] }
     ],
     stappen: [
@@ -654,12 +654,12 @@ window.renderStage = function (el, H) {
 
   /* 4. AI-SKILLS */
   h += `<section class="st-chap sk sk-dark" id="st-ai">${kopT(4, 'Week 4 tot 6', 'Twee AI-skills voor het team')}
-    <div class="sk-two"><div><p>Op 30/11 vroeg Jolien me de betaalstatus van ongeveer 600 inschrijvingen in MyPraxis te controleren aan de hand van de facturen in Teamleader. Dat was veel handwerk, dus vroeg ik toestemming om het met AI te automatiseren.</p>
-    <p>Zo maakte ik twee skills voor Claude in Chrome. Na overleg met Niek zette ik een Claude-account op voor het team, met Jolien als beheerder en 4 medewerkers, en droeg ik <b>beide skills over met handleidingen</b>.</p>
-    ${res([["±600", "inschrijvingen gecontroleerd"], ["2", "AI-skills overgedragen"], ["1 + 4", "beheerder en medewerkers op het Claude-account"]])}
-    <div class="switch" id="sj-vn"><button class="on" data-k="voor">Vroeger, met de hand</button><button data-k="na">Nu, met de skill</button></div><ul class="st-list" id="sj-vnl"></ul></div>
-    <div class="sj-ai"><div class="sj-sk">${A.skills.map((s, i) => `<button class="${i ? '' : 'on'}" data-i="${i}"><code>${esc(s.naam)}</code><b>${esc(s.titel)}</b></button>`).join('')}</div>
-      <div class="sj-skd" id="sj-skd"></div><p class="sj-src">Om veiligheidsredenen toon ik geen schermen van het interne portaal of klantgegevens.</p></div></div></section>`;
+    <div class="ai2-top"><p>De betaalstatus van ongeveer 600 inschrijvingen controleren was veel handwerk. Ik kreeg toestemming om dat met AI te automatiseren, en maakte <b>twee skills voor Claude in Chrome</b>. Ik droeg ze over aan het team, met handleidingen en een eigen Claude-account.</p>
+    ${res([["±600", "inschrijvingen gecontroleerd"], ["2", "AI-skills overgedragen"], ["1 + 4", "beheerder en medewerkers"]])}</div>
+    <div class="ai2">${A.skills.map((s, i) => `<article><span class="ai2-n">Skill ${i + 1}</span><h3>${esc(s.titel)}</h3><code>${esc(s.naam)}</code><p>${esc(s.kort)}</p>
+      <ol class="ai2-flow">${s.flow.map(f => `<li><i>${f[0]}</i><span>${esc(f[1])}</span></li>`).join('')}</ol></article>`).join('')}</div>
+    <p class="ai2-note"><b>✓</b> Beide skills wijzigen alleen iets als het 100% zeker is. Twijfelgevallen komen met de reden in een Excel voor een collega.</p>
+    <p class="sj-src">Om veiligheidsredenen toon ik geen schermen van het interne portaal of klantgegevens.</p></section>`;
 
   /* TIKTOK */
   h += `<div class="st-chap sj-tt"><div class="st-phone"><video src="${T.video}" poster="${T.poster}" controls playsinline preload="none"></video></div>
@@ -700,7 +700,6 @@ window.renderStage = function (el, H) {
   /* zonder / met, vroeger / nu */
   const tog = (sw, list, data) => { const set = k => { $$('button', sw).forEach(b => b.classList.toggle('on', b.dataset.k == k)); list.className = 'st-list ' + (k == 'na' || k == 'met' ? 'met' : 'zonder'); list.innerHTML = data[k].map(x => `<li>${esc(x)}</li>`).join(''); }; sw.onclick = e => { const b = e.target.closest('button'); if (b) set(b.dataset.k); }; set(sw.querySelector('button').dataset.k); };
   tog(el.querySelector('#sj-sw'), el.querySelector('#sj-list'), S.probleem);
-  tog(el.querySelector('#sj-vn'), el.querySelector('#sj-vnl'), A);
 
   /* lemlist: stappenplan */
   let pc = 0; const pd = el.querySelector('#sk-pd'), plan = el.querySelector('#sk-plan');
@@ -729,12 +728,6 @@ window.renderStage = function (el, H) {
     nbS.innerHTML = `<div class="bar"><i></i><i></i><i></i><span>Nieuwsbrief · ${esc(n[1])}</span></div><img src="${n[0]}" alt="Nieuwsbrief voor ${esc(n[1])}" data-lb="${n[0]}" data-cap="Nieuwsbrief: ${esc(n[1])}">`; nbS.scrollTop = 0;
     nbI.innerHTML = `<span>Onderwerp</span><b>${esc(n[2])}</b>${n[4] ? `<span>Preheader</span><p>${esc(n[4])}</p>` : ''}<div class="sj-nbmeta">${n[3] ? `<em><strong>${esc(n[3])}</strong> contacten</em>` : `<em>Alle klanten met CertProof</em>`}</div><p class="sj-nbst">${esc(n[5] || '')}</p>`; };
   el.querySelector('.sj-nbt').onclick = e => { const b = e.target.closest('button'); if (b) setN(+b.dataset.i); }; setN(0);
-
-  /* AI-skills */
-  const skd = el.querySelector('#sj-skd');
-  const setS = i => { const s = A.skills[i]; $$('.sj-sk button').forEach(b => b.classList.toggle('on', +b.dataset.i == i));
-    skd.innerHTML = `<p>${esc(s.tekst)}</p><ol>${(s.werking || []).map(w => `<li><b>${esc(w[0])}</b><span>${esc(w[1])}</span></li>`).join('')}</ol><ul>${s.regels.map(r => `<li>${esc(r)}</li>`).join('')}</ul>`; };
-  el.querySelector('.sj-sk').onclick = e => { const b = e.target.closest('button'); if (b) setS(+b.dataset.i); }; setS(0);
 
   /* TikTok: spring naar een moment */
   const vid = el.querySelector('.sj-tt video'), ttm = el.querySelector('.sj-ttm');

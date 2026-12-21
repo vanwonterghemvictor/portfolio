@@ -213,6 +213,23 @@ nav a.on{color:var(--lime)}
 .steps li{display:flex;gap:14px;align-items:center;background:rgba(0,44,49,.4);border-radius:14px;padding:14px 18px}
 .steps b{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--lime);color:var(--abyss);font:700 15px "Space Grotesk",sans-serif}
 @media(max-width:860px){.stageband{grid-template-columns:minmax(0,1fr)}}
+.sb2{text-decoration:none;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);overflow:hidden;position:relative;transition:transform .3s,box-shadow .3s}
+.sb2:hover{transform:translateY(-4px);box-shadow:0 30px 60px rgba(0,44,49,.25)}
+.sb2 .btn{margin-top:22px}
+.sb-txt p{margin-top:14px}
+.sb-taken{list-style:none;padding:0;margin:22px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.sb-taken li{display:flex;align-items:center;gap:10px;background:rgba(0,44,49,.35);border-radius:14px;padding:10px 14px;font:500 15.5px "Space Grotesk",sans-serif;color:#fff}
+.sb-taken b{color:var(--lime);font-size:14px}
+.sb-vis{position:relative;justify-self:center;width:min(340px,80%);padding:20px 0 30px}
+.sb-foto{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:26px;transform:rotate(2.5deg);box-shadow:0 26px 50px rgba(0,44,49,.35);border:6px solid #fff;transition:transform .4s}
+.sb2:hover .sb-foto{transform:rotate(0)}
+.sb-logo{position:absolute;left:-28px;bottom:8px;background:#fff;border-radius:18px;padding:12px 16px;box-shadow:0 14px 30px rgba(0,44,49,.25);transform:rotate(-3deg)}
+.sb-logo img{width:130px;height:auto}
+.sb-tag{position:absolute;right:-16px;top:4px;background:var(--lime);color:var(--abyss);border-radius:999px;padding:8px 16px;font-size:14px;box-shadow:0 10px 24px rgba(0,44,49,.25)}
+.sb-tag b{font:600 16px "Space Grotesk",sans-serif}
+@media(max-width:860px){.sb-vis{width:min(300px,78%)}.sb-logo{left:-14px}.sb-tag{right:-8px}}
+@media(max-width:480px){.sb-taken{grid-template-columns:1fr}}
+
 
 /* industry */
 .ind{background:var(--abyss);color:#fff;position:relative;overflow:hidden}
@@ -464,7 +481,7 @@ footer .low button{display:none}
 @media(max-width:860px){header{--hh:120px;padding:8px 10px}header .bar{padding:8px;gap:6px}.logo{font-size:13px;padding:5px 16px;border-width:2px}nav a{font-size:14px;padding:7px 13px}.view>:first-child{border-top-width:120px}}
 @media(max-width:860px){.tabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;max-width:100%}.tabs button{flex:none}}
 </style>
-<link rel="stylesheet" href="stage.css?v=20261221c">
+<link rel="stylesheet" href="stage.css?v=20261221d">
 </head>
 <body>
 <div id="prog"></div>
@@ -546,10 +563,13 @@ footer .low button{display:none}
   <div class="band"><div class="wrap">
     <div class="head"><h2>Alle projecten</h2><div class="tabs" id="tabs" role="tablist" aria-label="Soort project"></div></div>
     <div class="grid" id="grid"></div>
-    <div class="stageband">
-      <div><span class="eyebrow" style="color:var(--lime)">Stage</span><h3>Mijn stage bij Normec Praxis</h3><p style="margin-top:14px">Mijn eindstagerapport als webpagina: wat ik deed, wat het opleverde en wat ik leerde. Van een lemlist-campagne en nieuwsbrieven tot demo's en AI-skills voor het team.</p><a class="btn lime" href="#project/stage-normec-praxis">Lees mijn stagerapport</a></div>
-      <ol class="steps"><li><b>A</b>Activiteit: lemlist, nieuwsbrieven, posts en demo's</li><li><b>B</b>Impact: 2 klanten en 7 demo-afspraken</li><li><b>C</b>Groei: van meekijken tot zelfstandig</li><li><b>+</b>Twee AI-skills voor het team</li></ol>
-    </div>
+    <a class="stageband sb2" href="#project/stage-normec-praxis">
+      <div class="sb-txt"><span class="eyebrow" style="color:var(--lime)">Stage · 13/11 tot 18/12/2026</span><h3>Mijn stage bij Normec Praxis</h3>
+        <p>Zes weken sales en marketing voor CertProof, het nieuwe portaal waarin bedrijven de attesten van hun medewerkers opvolgen.</p>
+        <ol class="sb-taken"><li><b>01</b>Lemlist-campagne</li><li><b>02</b>LinkedIn-posts</li><li><b>03</b>Nieuwsbrieven</li><li><b>04</b>Twee AI-skills</li></ol>
+        <span class="btn lime">Bekijk mijn stage →</span></div>
+      <div class="sb-vis"><img class="sb-foto" src="img/stage/victor-bureau.jpg" alt="Victor aan het werk bij Normec Praxis" loading="lazy"><span class="sb-logo"><img src="img/stage/normec-praxis-logo.png" alt="Normec Praxis"></span><span class="sb-tag"><b>205,5</b> uur op 26 dagen</span></div>
+    </a>
   </div></div>
 </section>
 
@@ -618,7 +638,7 @@ footer .low button{display:none}
 
 <script src="projects.js?v=20261219"></script>
 <script src="blog.js?v=20261219"></script>
-<script src="stage.js?v=20261221c"></script>
+<script src="stage.js?v=20261221d"></script>
 <script>
 {
 const P=window.PROJECTEN||[],B=(window.BLOG||[]).slice().sort((a,b)=>b.date.localeCompare(a.date)),K=window.KIJKSTAGES||[];
