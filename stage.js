@@ -656,7 +656,8 @@ window.renderStage = function (el, H) {
   h += `<section class="st-chap sk sk-dark" id="st-ai">${kopT(4, 'Week 4 tot 6', 'Twee AI-skills voor het team')}
     <div class="ai2-top"><p>De betaalstatus van ongeveer 600 inschrijvingen controleren was veel handwerk. Ik kreeg toestemming om dat met AI te automatiseren, en maakte <b>twee skills voor Claude in Chrome</b>. Ik droeg ze over aan het team, met handleidingen en een eigen Claude-account.</p>
     ${res([["±600", "inschrijvingen gecontroleerd"], ["2", "AI-skills overgedragen"], ["1 + 4", "beheerder en medewerkers"]])}</div>
-    <div class="ai2">${A.skills.map((s, i) => `<article><span class="ai2-n">Skill ${i + 1}</span><h3>${esc(s.titel)}</h3><code>${esc(s.naam)}</code><p>${esc(s.kort)}</p>
+    <div class="ai2-tabs" role="tablist">${A.skills.map((s, i) => `<button role="tab" class="c${i}${i ? '' : ' on'}" data-i="${i}" aria-selected="${!i}"><span>Skill ${i + 1}</span>${esc(s.titel)}</button>`).join('')}</div>
+    <div class="ai2">${A.skills.map((s, i) => `<article class="c${i}${i ? '' : ' on'}" data-i="${i}" role="tabpanel"><code>${esc(s.naam)}</code><h3>${esc(s.titel)}</h3><p>${esc(s.kort)}</p>
       <ol class="ai2-flow">${s.flow.map(f => `<li><i>${f[0]}</i><span>${esc(f[1])}</span></li>`).join('')}</ol></article>`).join('')}</div>
     <p class="ai2-note"><b>✓</b> Beide skills wijzigen alleen iets als het 100% zeker is. Twijfelgevallen komen met de reden in een Excel voor een collega.</p>
     <p class="sj-src">Om veiligheidsredenen toon ik geen schermen van het interne portaal of klantgegevens.</p></section>`;
@@ -728,6 +729,10 @@ window.renderStage = function (el, H) {
     nbS.innerHTML = `<div class="bar"><i></i><i></i><i></i><span>Nieuwsbrief · ${esc(n[1])}</span></div><img src="${n[0]}" alt="Nieuwsbrief voor ${esc(n[1])}" data-lb="${n[0]}" data-cap="Nieuwsbrief: ${esc(n[1])}">`; nbS.scrollTop = 0;
     nbI.innerHTML = `<span>Onderwerp</span><b>${esc(n[2])}</b>${n[4] ? `<span>Preheader</span><p>${esc(n[4])}</p>` : ''}<div class="sj-nbmeta">${n[3] ? `<em><strong>${esc(n[3])}</strong> contacten</em>` : `<em>Alle klanten met CertProof</em>`}</div><p class="sj-nbst">${esc(n[5] || '')}</p>`; };
   el.querySelector('.sj-nbt').onclick = e => { const b = e.target.closest('button'); if (b) setN(+b.dataset.i); }; setN(0);
+
+  /* AI-skills: tabbladen */
+  el.querySelector('.ai2-tabs').onclick = e => { const b = e.target.closest('button'); if (!b) return;
+    $$('.ai2-tabs button').forEach(x => { x.classList.toggle('on', x == b); x.setAttribute('aria-selected', x == b); }); $$('.ai2 article').forEach(a => a.classList.toggle('on', a.dataset.i == b.dataset.i)); };
 
   /* TikTok: spring naar een moment */
   const vid = el.querySelector('.sj-tt video'), ttm = el.querySelector('.sj-ttm');
