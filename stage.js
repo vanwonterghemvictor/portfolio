@@ -106,7 +106,7 @@ window.STAGE = {
     { w: 4, d: "04/12", s: "Aandacht nodig", t: "Van handwerk naar automatisatie",
       deed: ["De betaalstatus van ongeveer 600 inschrijvingen gecontroleerd.", "Een automatisatie met AI gebouwd die die controle overneemt, met een promptbestand voor collega's.", "Eerste offerte in Teamleader Focus en een eigen demo.", "Spamprobleem van de campagne opgelost met een eigen domein."],
       anders: "Een nieuwe taak, niet gepland: de betaalstatus. Dat was zoveel handwerk dat ik het idee kreeg om het te automatiseren. De draaidag ging niet door: de klant wou geen filmploeg." },
-    { w: 5, d: "11/12", s: "Aandacht nodig", t: "Demo's die klanten opleveren",
+    { w: 5, d: "11/12", s: "Aandacht nodig", t: "Demo's",
       deed: ["Drie demo's, waarvan twee volledig alleen. Beide klanten kopen het portaal aan.", "Twee extra nieuwsbrieven voor nieuwe doelgroepen, omdat de eerste twee 7 demo-afspraken opleverden.", "Een Q&A-mail voor alle inschrijvers van de webinar.", "Start van de overdracht met een mappenstructuur."],
       anders: "Er kwamen opnieuw nieuwe taken bij. Zelf demo's geven liep goed: ik voelde me zeker genoeg om ze alleen te doen." },
     { w: 6, d: "18/12", s: "Op schema", t: "Afronden en overdragen",
@@ -241,7 +241,7 @@ window.STAGE = {
   },
 
   ervaring: {
-    titel: "Mijn takenpakket gooide om in week 2",
+    titel: "Een gewijzigd takenpakket",
     tekst: [
       "Ik startte met een takenpakket van 192 uur: wekelijkse nieuwsbrieven over open trainingen, social media via Canva, een draaidag bij een klant en bedrijven in de logistiek opbellen. In week 2 gaven Niek en Jan mij taken rond CertProof, omdat het nieuwe portaal de prioriteit van het bedrijf werd. Die week ging 33 van de 40 uur naar CertProof.",
       "Daarna bleef het schuiven. Mijn mentor Jan vertrok op 26/11. De draaidag viel weg: de klant in Lichtervelde wou geen filmploeg op de EHBO-training, en de andere draaidagen waren voor mij niet haalbaar. Er kwamen taken bij die niet gepland waren, zoals de betaalstatus, die leidde tot twee AI-skills voor het team.",
@@ -253,12 +253,12 @@ window.STAGE = {
 
   /* ---------- B. IMPACT ---------- */
   impact: [
-    { t: "Demo's die klanten opleveren", r: "In totaal gaf ik 6 demo's zelf, waarvan drie volledig zelfstandig met opvolging en verslag. **Twee klanten kopen het portaal aan.** Een groot logistiek bedrijf ziet de meerwaarde, maar wacht op een nieuwe aanwerving en budget.", b: "Bedrijven toegevoegd aan het portaal, beheerders aangemaakt, verslag geschreven (10/12)", s: "Gerealiseerd" },
-    { t: "Nieuwsbrieven die afspraken opleveren", r: "De nieuwsbrieven voor HR en preventieadviseurs leverden **7 demo-afspraken** op. Daarom startte ik nieuwsbrieven voor nieuwe persona's: ploegchefs en werfleiders, en zaakvoerders.", b: "Eerste demo-afspraken via de nieuwsbrief opgevolgd (3/12)", s: "Gerealiseerd" },
-    { t: "Een controle met AI", r: "Ik controleerde de betaalstatus van **ongeveer 600 inschrijvingen** in MyPraxis aan de hand van Teamleader. Daarna bouwde ik een automatisatie die dit overneemt, met een handleiding zodat collega's het ook kunnen.", b: "Geïnstalleerd bij collega's (3/12), overgedragen met handleiding (15 tot 18/12)", s: "Gerealiseerd" },
-    { t: "Een Claude-account voor het team", r: "Een organisatieaccount met Jolien als beheerder en **4 medewerkers**, met context over Normec Praxis. Twee skills overgezet, gedemonstreerd en gedocumenteerd.", b: "Tweede skill geïnstalleerd op de computer van Jolien (18/12)", s: "Gerealiseerd" },
-    { t: "Een campagne klaar voor lancering", r: "Een lemlist-campagne voor drie persona's, met een eigen maildomein tegen spam en een automatische belstap. Ze is nog niet gelanceerd.", b: "Overgedragen aan Niek en Jorne (18/12)", s: "Verwacht effect" },
-    { t: "Alles klaar voor 2027", r: "LinkedIn-posts, nieuwsbrieven, een plan voor 2027 en een overzicht van de demo's, gebundeld in een mappenstructuur met stappenplannen.", b: "Canva-map gedeeld en overgedragen aan marketing (17 en 18/12)", s: "Verwacht effect" }
+    { t: "Demo's", r: "In totaal gaf ik 6 demo's zelf, waarvan drie volledig zelfstandig met opvolging en verslag. **Twee klanten kopen het portaal aan.** Een groot logistiek bedrijf ziet de meerwaarde, maar wacht op een nieuwe aanwerving en budget.", b: "Bedrijven toegevoegd aan het portaal, beheerders aangemaakt, verslag geschreven (10/12)", s: "Gerealiseerd" },
+    { t: "Nieuwsbrieven", r: "De nieuwsbrieven voor HR en preventieadviseurs leverden **7 demo-afspraken** op. Daarom startte ik nieuwsbrieven voor nieuwe persona's: ploegchefs en werfleiders, en zaakvoerders.", b: "Eerste demo-afspraken via de nieuwsbrief opgevolgd (3/12)", s: "Gerealiseerd" },
+    { t: "Controle van de betaalstatus", r: "Ik controleerde de betaalstatus van **ongeveer 600 inschrijvingen** in MyPraxis aan de hand van Teamleader. Daarna bouwde ik een automatisatie die dit overneemt, met een handleiding zodat collega's het ook kunnen.", b: "Geïnstalleerd bij collega's (3/12), overgedragen met handleiding (15 tot 18/12)", s: "Gerealiseerd" },
+    { t: "Claude-account voor het team", r: "Een organisatieaccount met Jolien als beheerder en **4 medewerkers**, met context over Normec Praxis. Twee skills overgezet, gedemonstreerd en gedocumenteerd.", b: "Tweede skill geïnstalleerd op de computer van Jolien (18/12)", s: "Gerealiseerd" },
+    { t: "Lemlist-campagne", r: "Een lemlist-campagne voor drie persona's, met een eigen maildomein tegen spam en een automatische belstap. Ze is nog niet gelanceerd.", b: "Overgedragen aan Niek en Jorne (18/12)", s: "Verwacht effect" },
+    { t: "Overdracht", r: "LinkedIn-posts, nieuwsbrieven, een plan voor 2027 en een overzicht van de demo's, gebundeld in een mappenstructuur met stappenplannen.", b: "Canva-map gedeeld en overgedragen aan marketing (17 en 18/12)", s: "Verwacht effect" }
   ],
   drie: {
     gerealiseerd: ["6 demo's zelf gegeven", "2 klanten kopen CertProof aan", "7 demo-afspraken uit de nieuwsbrieven voor HR en preventie", "Betaalstatus van ongeveer 600 inschrijvingen gecontroleerd", "2 skills overgedragen aan het team", "1 offerte in Teamleader", "LinkedIn-posts online en ingepland"],
@@ -355,11 +355,11 @@ window.renderRapport = function (el, H) {
   h += `<div class="band" style="padding-top:0"><div class="wrap"><div class="facts">${S.feiten.map(f => `<div><span>${esc(f[0])}</span><b>${esc(f[1])}</b></div>`).join('')}</div>`;
 
   /* SAMENVATTING */
-  h += `<div class="st-chap sr-kern"><span class="eyebrow">In 30 seconden</span><h2>Wat zes weken stage opleverden</h2>
+  h += `<div class="st-chap sr-kern"><span class="eyebrow">Samenvatting</span><h2>Resultaten in cijfers</h2>
     <div class="sr-kgrid">${S.kern.map(k => `<div><b data-count="${esc(k[0])}">${esc(k[0])}</b><span>${esc(k[1])}</span></div>`).join('')}</div></div>`;
 
   /* BEDRIJF */
-  h += `<div class="two st-chap"><div><span class="eyebrow">De stageplaats</span><h2>Veiligheid in de praktijk</h2>${P(S.bedrijf)}</div>
+  h += `<div class="two st-chap"><div><span class="eyebrow">De stageplaats</span><h2>Normec Praxis</h2>${P(S.bedrijf)}</div>
     <div class="st-quote"><span>De vraag waar het om draait</span><p>${esc(S.probleem.vraag)}</p></div></div>`;
   h += `<div class="versus" style="margin-top:56px"><span class="eyebrow" style="color:var(--lime)">CertProof</span><h2>${esc(S.probleem.titel)}</h2>
     <div class="switch" role="tablist" id="st-sw"><button class="on" data-k="zonder">Zonder CertProof</button><button data-k="met">Met CertProof</button></div>
@@ -393,15 +393,15 @@ window.renderRapport = function (el, H) {
       <div class="sr-wbody"><div><h4>Wat ik realiseerde</h4><ul>${w.deed.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div><div class="sr-anders"><h4>Wat anders liep</h4><p>${esc(w.anders)}</p></div></div></article>`).join('')}</div></div>`;
 
   /* A4 werkvoorbeelden */
-  h += `<div class="st-chap" id="st-werk">${kop('A4', 'Mijn werk, met voorbeelden')}<p style="max-width:760px">Van het boek op mijn eerste dag tot de overdracht op mijn laatste. Klik door de voorbeelden.</p>
+  h += `<div class="st-chap" id="st-werk">${kop('A4', 'Werkvoorbeelden')}<p style="max-width:760px">Zeven voorbeelden van mijn werk, in de volgorde van de stage.</p>
     <ol class="st-time">${[['boek', 'Het boek'], ['lemlist', 'Lemlist'], ['nieuwsbrief', 'Nieuwsbrieven'], ['posts', 'LinkedIn'], ['demo', "Demo's"], ['ai', 'AI-skills'], ['overdracht', 'Overdracht']].map((k, i) => `<li><a href="#" data-jump="st-${k[0]}"><b>${i + 1}</b><span>${esc(k[1])}</span></a></li>`).join('')}</ol></div>`;
 
   const Bk = S.boek;
   h += `<div id="st-boek" class="st-chap"><div class="st-book"><figure data-lb="${Bk.foto}" data-cap="${esc(Bk.titel)} – ${esc(Bk.auteur)}"><img loading="lazy" src="${img(Bk.foto, 900)}" alt="Het boek ${esc(Bk.titel)}"></figure>
-    <div>${kop('Voorbeeld 1', 'Het begon met een boek', 'Dag 1')}${P(Bk.tekst)}</div></div>
+    <div>${kop('Voorbeeld 1', 'Slim Prospecteren', 'Dag 1')}${P(Bk.tekst)}</div></div>
     ${Bk.lessen.length ? `<h3 style="margin:40px 0 18px">Wat ik uit het boek toepaste</h3><div class="mech">${Bk.lessen.map((l, i) => `<article><b>${i + 1}</b><h3>${esc(l[0])}</h3><p>${esc(l[1])}</p></article>`).join('')}</div>` : ''}</div>`;
 
-  h += `<div id="st-lemlist" class="versus st-chap">${kop('Voorbeeld 2', 'Koude leadgeneratie met lemlist', 'Week 2 tot 6', 1)}<p style="color:#cfe3e6;margin-top:14px;max-width:760px">${esc(C.intro)}</p>
+  h += `<div id="st-lemlist" class="versus st-chap">${kop('Voorbeeld 2', 'Lemlist-campagne', 'Week 2 tot 6', 1)}<p style="color:#cfe3e6;margin-top:14px;max-width:760px">${esc(C.intro)}</p>
     <div class="st-num">${C.cijfers.map(c => `<div><b>${esc(c[0])}</b><span>${esc(c[1])}</span></div>`).join('')}</div>
     <h3 style="color:#fff;margin:34px 0 14px">Drie persona's, drie boodschappen</h3>
     <div class="st-pers">${C.personas.map(p => `<article><b>${esc(p[0])}</b><p>${esc(p[1])}</p></article>`).join('')}</div>
@@ -433,7 +433,7 @@ window.renderRapport = function (el, H) {
     <h3 style="margin:36px 0 16px">Zo verloopt een demo</h3><ol class="st-steps sr-steps3">${S.demo.stappen.map((s, i) => `<li><b>${i + 1}</b><div><h3>${esc(s[0])}</h3><p>${esc(s[1])}</p></div></li>`).join('')}</ol></div>`;
 
   const A = S.ai;
-  h += `<div id="st-ai" class="st-chap sr-ai">${kop('Voorbeeld 6', 'Van 600 keer klikken naar één opdracht', 'Week 4 tot 6', 1)}<p class="sr-lead2">${esc(A.intro)}</p>
+  h += `<div id="st-ai" class="st-chap sr-ai">${kop('Voorbeeld 6', 'AI-skills voor MyPraxis', 'Week 4 tot 6', 1)}<p class="sr-lead2">${esc(A.intro)}</p>
     <div class="switch" id="sr-vn"><button class="on" data-k="voor">Vroeger</button><button data-k="na">Nu, met de skill</button></div>
     <ul class="st-list" id="sr-vnl"></ul>
     <h3 style="color:#fff;margin:40px 0 16px">Twee skills voor MyPraxis, overgedragen aan het team</h3>
@@ -442,13 +442,13 @@ window.renderRapport = function (el, H) {
     <ol class="sr-evo">${A.stappen.map(v => `<li><span>${esc(v[0])}</span><b>${esc(v[1])}</b><p>${esc(v[2])}</p></li>`).join('')}</ol>
     <p class="sr-note">Om veiligheidsredenen toon ik hier geen schermen van het interne portaal of klantgegevens.</p></div>`;
 
-  h += `<div id="st-overdracht" class="st-chap two" style="align-items:start"><div>${kop('Voorbeeld 7', 'Alles overgedragen', 'Week 5 en 6')}<p>Het bedrijf ging na mijn laatste week in collectief verlof. Alles moest dus zo klaarstaan dat mijn collega's in januari zonder mij verder kunnen. Ik bundelde de campagne in een mappenstructuur, met stappenplannen, een plan voor 2027 en een overzicht van de demo's.</p>
+  h += `<div id="st-overdracht" class="st-chap two" style="align-items:start"><div>${kop('Voorbeeld 7', 'Overdracht', 'Week 5 en 6')}<p>Het bedrijf ging na mijn laatste week in collectief verlof. Alles moest dus zo klaarstaan dat mijn collega's in januari zonder mij verder kunnen. Ik bundelde de campagne in een mappenstructuur, met stappenplannen, een plan voor 2027 en een overzicht van de demo's.</p>
     <h3 style="margin:28px 0 14px">Ook gedaan, tussendoor</h3><div class="sr-extra">${S.extra.map(e => `<div><b>${esc(e[0])}</b><p>${esc(e[1])}</p></div>`).join('')}</div></div>
     <ul class="sr-hand">${S.overdracht.map(o => `<li><b>${esc(o[0])}</b><span>naar ${esc(o[1])}</span></li>`).join('')}</ul></div>`;
 
   const T = S.tiktok;
   const speler = T.video ? `<video src="${T.video}" ${T.poster ? `poster="${T.poster}"` : ''} controls playsinline preload="none"></video>` : `<div class="st-ttph"><b>▶</b><span>Een dag op stage</span></div>`;
-  h += `<div id="st-tiktok" class="st-chap st-ttwrap"><div class="st-phone">${speler}</div><div>${kop('In beeld', 'Een dag op stage, in één video')}<p>${esc(T.tekst)}</p><span class="st-school">Schoolopdracht</span></div></div>`;
+  h += `<div id="st-tiktok" class="st-chap st-ttwrap"><div class="st-phone">${speler}</div><div>${kop('Schoolopdracht', 'TikTok-video: een dag op stage')}<p>${esc(T.tekst)}</p><span class="st-school">Schoolopdracht</span></div></div>`;
 
   /* A5 unieke ervaring */
   const E = S.ervaring;
@@ -456,13 +456,13 @@ window.renderRapport = function (el, H) {
 
   /* ===== B. IMPACT ===== */
   h += deel('B', 'Impact', 'Wat heeft mijn werk opgeleverd?');
-  h += `<div class="st-chap">${kop('B1', 'Resultaat per bijdrage, met bewijs')}<div class="sr-impact">${S.impact.map(i => `<article><em class="${i.s == 'Gerealiseerd' ? 'ok' : ''}">${esc(i.s)}</em><h3>${esc(i.t)}</h3><p>${md(i.r)}</p><span><b>Bewijs:</b> ${esc(i.b)}</span></article>`).join('')}</div></div>`;
+  h += `<div class="st-chap">${kop('B1', 'Resultaat per bijdrage')}<div class="sr-impact">${S.impact.map(i => `<article><em class="${i.s == 'Gerealiseerd' ? 'ok' : ''}">${esc(i.s)}</em><h3>${esc(i.t)}</h3><p>${md(i.r)}</p><span><b>Bewijs:</b> ${esc(i.b)}</span></article>`).join('')}</div></div>`;
   const D = S.drie;
-  h += `<div class="st-chap">${kop('B2', 'Wat er al is, wat nog komt en wat ik aanraad')}<div class="sr-three">
+  h += `<div class="st-chap">${kop('B2', 'Gerealiseerd, verwacht en aanbevolen')}<div class="sr-three">
     <article><h3><i>✓</i>Gerealiseerd</h3><ul>${D.gerealiseerd.map(x => `<li>${esc(x)}</li>`).join('')}</ul></article>
     <article><h3><i>→</i>Verwacht effect</h3><ul>${D.verwacht.map(x => `<li>${esc(x)}</li>`).join('')}</ul></article>
     <article><h3><i>!</i>Aanbevelingen</h3><ul>${D.aanbevolen.map(x => `<li>${esc(x)}</li>`).join('')}</ul></article></div></div>`;
-  h += `<div class="st-chap st-quote sr-waarde"><span>B3 · Waarom mijn inzet waardevol was</span><p>${esc(S.waarde)}</p></div>`;
+  h += `<div class="st-chap st-quote sr-waarde"><span>B3 · Meerwaarde voor Normec Praxis</span><p>${esc(S.waarde)}</p></div>`;
 
   /* ===== C. GROEI ===== */
   h += deel('C', 'Groei', 'Wat heb ik geleerd?');
@@ -549,63 +549,48 @@ window.renderRapport = function (el, H) {
 
 /* ---------- website: overzichtelijke stagepagina; volledig rapport = PDF (of ?rapport=1) ---------- */
 window.STAGE.werk = [
-  ["Het boek", "Dag 1", "Op mijn eerste dag las ik Slim Prospecteren van Jorik Van den Bosch. De aanpak per persona en de mails van de campagne komen uit dit boek."],
-  ["Lemlist-campagne", "Week 2 tot 6", "Een campagne opgesteld voor drie persona's, met A/B-versies per mail en een belstap via Aircall. Overgedragen aan Niek en Jorne, lancering na de kerstvakantie."],
-  ["Nieuwsbrieven", "Week 3 tot 6", "De nieuwsbrieven voor HR en preventie leverden 7 demo-afspraken op. Daarna volgden nieuwsbrieven voor zaakvoerders, ploegchefs en werfleiders, een algemene en een Q&A."],
-  ["LinkedIn-posts", "Week 2 tot 6", "Posts in Canva, algemeen en per persona, in de huisstijl van Normec Praxis. Als beheerder ingepland op de bedrijfspagina."],
-  ["Demo's", "Week 2 tot 6", "Eerst meegekeken, dan een demo-gids gemaakt. Ik gaf 6 demo's zelf, waarvan drie volledig zelfstandig. Twee klanten kopen het portaal aan."],
-  ["AI-skills voor MyPraxis", "Week 4 tot 6", "De betaalstatus van ongeveer 600 inschrijvingen gecontroleerd en daarna geautomatiseerd. Twee skills en een Claude-account voor het team opgezet en overgedragen."],
-  ["Overdracht", "Week 5 en 6", "Campagne, nieuwsbrieven, posts, een plan voor 2027 en een overzicht van de demo's gebundeld in een mappenstructuur met stappenplannen."]
+  ["Lemlist-campagne", "Opgesteld voor drie persona's, met A/B-versies en een belstap via Aircall. Overgedragen voor lancering na de kerstvakantie."],
+  ["Nieuwsbrieven", "Voor HR en preventieadviseurs (7 demo-afspraken), zaakvoerders, ploegchefs en werfleiders, en een algemene nieuwsbrief."],
+  ["LinkedIn-posts", "Ontworpen in Canva, algemeen en per persona, en ingepland op de bedrijfspagina."],
+  ["Demo's", "6 demo's van CertProof gegeven, waarvan 3 volledig zelfstandig. Twee klanten kopen het portaal aan."],
+  ["AI-skills voor MyPraxis", "Controle van de betaalstatus en van aanwezigheid en resultaat geautomatiseerd, en overgedragen aan het team."],
+  ["Overdracht", "Campagne, nieuwsbrieven, posts en het overzicht van de demo's gebundeld met stappenplannen."]
 ];
 window.renderStage = function (el, H) {
   if (/[?&]rapport=1/.test(location.search)) return window.renderRapport(el, H);
-  const S = window.STAGE, esc = H.esc, img = H.img, N = S.nieuwsbrief, A = S.ai;
-  const md = t => esc(t).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
+  const S = window.STAGE, esc = H.esc, img = H.img;
+  const online = '?rapport=1#project/stage-normec-praxis';
   let h = `<div class="phead st-hero"><div class="wrap st-herogrid">
-    <div><a class="crumb" href="#portfolio">← Terug naar portfolio</a><span class="eyebrow" style="color:var(--lime);display:flex">Stage · 13 november tot 18 december 2026</span><h1>Stage bij Normec Praxis</h1><p>${esc(S.kort)}</p>
-    <div class="tags"><span>Stage</span><span>CertProof</span><span>Sales en marketing</span><span>AI</span></div>
-    <div class="sr-jump"><a href="#" data-jump="st-cta"><b>↓</b>Download het volledige stagerapport</a></div></div>
+    <div><a class="crumb" href="#portfolio">← Terug naar portfolio</a><span class="eyebrow" style="color:var(--lime);display:flex">Stage · 13 november tot 18 december 2026</span><h1>Stage bij Normec Praxis</h1>
+    <p>Sales en marketing voor CertProof, het nieuwe digitale portaal waarin bedrijven de attesten van hun medewerkers opvolgen.</p>
+    <div class="sr-jump"><a href="#" data-jump="st-cta"><b>↓</b>Volledig stagerapport</a></div></div>
     <div class="st-photo">${S.hero ? `<img src="${img(S.hero, 1000)}" alt="Victor aan het werk bij Normec Praxis" data-lb="${S.hero}" data-cap="Aan het werk bij Normec Praxis">` : ''}<div class="st-logo"><img src="${S.logo}" alt="Normec"><b>Praxis</b></div></div>
   </div></div>`;
   h += `<div class="band" style="padding-top:0"><div class="wrap"><div class="facts">${S.feiten.map(f => `<div><span>${esc(f[0])}</span><b>${esc(f[1])}</b></div>`).join('')}</div>`;
-  h += `<div class="st-chap sr-kern"><span class="eyebrow">In het kort</span><h2>Wat mijn stage opleverde</h2><div class="sr-kgrid">${S.kern.map(k => `<div><b>${esc(k[0])}</b><span>${esc(k[1])}</span></div>`).join('')}</div></div>`;
-  h += `<div class="two st-chap"><div><span class="eyebrow">Het bedrijf</span><h2>Veiligheid in de praktijk</h2>${S.bedrijf.map(t => `<p>${md(t)}</p>`).join('')}</div>
-    <div class="st-quote"><span>De vraag waar CertProof om draait</span><p>${esc(S.probleem.vraag)}</p></div></div>`;
-  h += `<div class="versus" style="margin-top:56px"><span class="eyebrow" style="color:var(--lime)">CertProof</span><h2>${esc(S.probleem.titel)}</h2>
-    <div class="switch" id="st-sw"><button class="on" data-k="zonder">Zonder CertProof</button><button data-k="met">Met CertProof</button></div><ul class="st-list" id="st-list"></ul></div>`;
-  h += `<div class="st-chap"><span class="eyebrow">Wat ik deed</span><h2 style="margin-bottom:24px">Mijn stage in zeven onderdelen</h2>
-    <div class="sw-grid">${S.werk.map((w, i) => `<article><b>${i + 1}</b><em>${esc(w[1])}</em><h3>${esc(w[0])}</h3><p>${esc(w[2])}</p></article>`).join('')}</div></div>`;
-  h += `<div class="st-chap"><span class="eyebrow">In beeld</span><h2>Nieuwsbrieven</h2><div class="two" style="align-items:start;margin-top:8px"><div><p>${md(N.tekst[1])}</p>
-    <div class="tabs st-nbtabs" role="tablist" style="margin-top:20px">${N.brieven.map((n, i) => `<button class="${i ? '' : 'on'}" data-i="${i}">${esc(n[1])}</button>`).join('')}</div>
-    <div class="st-nbinfo" id="st-nbinfo"></div></div><figure class="st-nbshot" id="st-nbshot"></figure></div></div>`;
-  h += `<div class="st-chap"><div class="head"><div><span class="eyebrow">In beeld</span><h2>LinkedIn-posts in Canva</h2></div></div>
-    <div class="st-posts">${S.posts.map(p => `<figure data-lb="${p[0]}" data-cap="${esc(p[1])}"><img loading="lazy" src="${img(p[0], 900)}" alt="${esc(p[1])}"><figcaption><i>${esc(p[2])}</i>${esc(p[1])}</figcaption></figure>`).join('')}</div></div>`;
-  h += `<div class="st-chap sr-ai"><span class="eyebrow" style="color:var(--lime)">Automatiseren met AI</span><h2>Twee skills voor MyPraxis</h2><p class="sr-lead2">${esc(A.intro)}</p>
-    <div class="sr-skills" style="margin-top:24px">${A.skills.map(k => `<article><code>${esc(k.naam)}</code><h3>${esc(k.titel)}</h3><p>${esc(k.tekst)}</p><ul>${k.regels.map(r => `<li>${esc(r)}</li>`).join('')}</ul></article>`).join('')}</div>
-    <p class="sr-lead2" style="margin-top:22px">Samen met Niek zette ik een Claude-organisatieaccount op voor het team, met Jolien als beheerder en 4 medewerkers. Op mijn laatste dag droeg ik beide skills over, met een demonstratie en handleidingen.</p></div>`;
+  h += `<div class="st-chap two sw-intro"><div><span class="eyebrow">Mijn stage</span><h2>In het kort</h2>
+    <p>Normec Praxis geeft veiligheidsopleidingen zoals heftruck, hoogwerker en VCA. Tijdens mijn stage lanceerde het bedrijf CertProof. Vanaf week 2 werkte ik vooral mee aan de verkoop van dat portaal: een lemlist-campagne, nieuwsbrieven, LinkedIn-posts en demo's bij bedrijven.</p>
+    <p>In de laatste weken automatiseerde ik twee controles in MyPraxis, het interne portaal, met AI. Die heb ik overgedragen aan het team.</p></div>
+    <div class="sr-kgrid sw-k">${S.kern.slice(0, 4).map(k => `<div><b>${esc(k[0])}</b><span>${esc(k[1])}</span></div>`).join('')}</div></div>`;
+  h += `<div class="st-chap"><span class="eyebrow">Wat ik deed</span><h2 style="margin-bottom:22px">Zes onderdelen</h2>
+    <div class="sw-grid">${S.werk.map((w, i) => `<article><b>${i + 1}</b><h3>${esc(w[0])}</h3><p>${esc(w[1])}</p></article>`).join('')}</div></div>`;
+  const shots = [[S.nieuwsbrief.brieven[0][0], 'Nieuwsbrief voor zaakvoerders'], ...S.posts.slice(0, 3).map(p => [p[0], 'LinkedIn-post: ' + p[1]])];
+  h += `<div class="st-chap"><span class="eyebrow">In beeld</span><h2 style="margin-bottom:22px">Nieuwsbrieven en posts</h2>
+    <div class="sw-shots">${shots.map(x => `<figure data-lb="${x[0]}" data-cap="${esc(x[1])}"><img loading="lazy" src="${img(x[0], 700)}" alt="${esc(x[1])}"></figure>`).join('')}</div></div>`;
   const T = S.tiktok;
-  h += `<div class="st-chap st-ttwrap"><div class="st-phone"><video src="${T.video}" poster="${T.poster}" controls playsinline preload="none"></video></div><div><span class="eyebrow">In beeld</span><h2>Een dag op stage, in één video</h2><p>${esc(T.tekst)}</p><span class="st-school">Schoolopdracht</span></div></div>`;
-  h += `<div class="st-chap"><span class="eyebrow">Wat ik leerde</span><h2 style="margin-bottom:22px">Uit mijn logboeken</h2><div class="sw-quotes">${S.reflectie.map(t => `<blockquote>${esc(t)}</blockquote>`).join('')}</div></div>`;
-  h += `<div class="st-chap"><span class="eyebrow">Meer weten</span><h2 style="margin-bottom:22px">Het bedrijf en mijn begeleiders</h2><div class="st-links">${S.links.map(l => `<a href="${l[1]}" target="_blank" rel="noopener">${esc(l[0])} <span>↗</span></a>`).join('')}${S.mentoren.map(m => m[2] ? `<a class="mentor" href="${m[2]}" target="_blank" rel="noopener"><i>in</i><b>${esc(m[0])}</b><em>${esc(m[1])}</em></a>` : `<div class="mentor"><i>${esc(m[0][0])}</i><b>${esc(m[0])}</b><em>${esc(m[1])}</em></div>`).join('')}</div></div>`;
-  h += `<div class="st-chap st-cta" id="st-cta"><div><span class="eyebrow" style="color:var(--lime)">Eindstagerapport</span><h2>Lees het volledige rapport</h2><p>Mijn uitgebreide stagerapport: activiteit, impact en groei, met planning, uren, voorbeelden en reflectie. Laat even weten wie je bent, dan krijg je meteen de PDF.</p></div>
+  h += `<div class="st-chap two" style="align-items:center"><div class="st-cta sw-rap" id="st-cta"><div><span class="eyebrow" style="color:var(--lime)">Eindstagerapport</span><h2>Het volledige rapport</h2><p>Activiteit, impact en groei: mijn taken, planning en uren, resultaten en reflectie. Vul je gegevens in om het rapport te openen.</p></div>
     <form id="st-form" novalidate><label>Naam<input name="naam" required autocomplete="name"></label><label>E-mail<input name="email" type="email" required autocomplete="email"></label>
-    <label>Bedrijf of school<input name="organisatie" autocomplete="organization"></label><label class="chk"><input type="checkbox" name="toestemming" required> Victor mag mij contacteren over dit rapport.</label>
-    <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off"><button class="btn lime" type="submit">Download het rapport</button><p class="st-msg" id="st-msg" role="status"></p></form></div>`;
-  h += `<div class="cta" style="margin-top:56px"><a class="btn" href="#portfolio">← Alle projecten</a><a class="btn lime" href="#contact">Vragen over mijn stage?</a></div></div></div>`;
+    <label class="chk"><input type="checkbox" name="toestemming" required> Victor mag mij contacteren over dit rapport.</label>
+    <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off"><button class="btn lime" type="submit">Open het rapport</button><p class="st-msg" id="st-msg" role="status"></p></form></div>
+    <div class="sw-tt"><div class="st-phone"><video src="${T.video}" poster="${T.poster}" controls playsinline preload="none"></video></div><p>Een dag op stage, in een TikTok-video (schoolopdracht).</p></div></div>`;
+  h += `<div class="st-chap"><span class="eyebrow">Links</span><div class="st-links" style="margin-top:12px">${S.links.map(l => `<a href="${l[1]}" target="_blank" rel="noopener">${esc(l[0])} <span>↗</span></a>`).join('')}${S.mentoren.map(m => m[2] ? `<a class="mentor" href="${m[2]}" target="_blank" rel="noopener"><i>in</i><b>${esc(m[0])}</b><em>${esc(m[1])}</em></a>` : `<div class="mentor"><i>${esc(m[0][0])}</i><b>${esc(m[0])}</b><em>${esc(m[1])}</em></div>`).join('')}</div></div>`;
+  h += `<div class="cta" style="margin-top:56px"><a class="btn" href="#portfolio">← Alle projecten</a><a class="btn lime" href="#contact">Contact</a></div></div></div>`;
   el.innerHTML = h;
-  const $$ = s => [...el.querySelectorAll(s)];
-  const sw = el.querySelector('#st-sw'), list = el.querySelector('#st-list'), setP = k => { $$('#st-sw button').forEach(b => b.classList.toggle('on', b.dataset.k == k)); list.className = 'st-list ' + k; list.innerHTML = S.probleem[k].map(x => `<li>${esc(x)}</li>`).join(''); };
-  sw.onclick = e => { const b = e.target.closest('button'); if (b) setP(b.dataset.k); }; setP('zonder');
-  const nbI = el.querySelector('#st-nbinfo'), nbS = el.querySelector('#st-nbshot'), setN = i => { const n = N.brieven[i]; $$('.st-nbtabs button').forEach(b => b.classList.toggle('on', +b.dataset.i == i));
-    nbI.innerHTML = `<span>Onderwerp</span><b>${esc(n[2])}</b><em>${esc(n[3])} contacten</em>`;
-    nbS.innerHTML = `<div class="bar"><i></i><i></i><i></i><span>${esc(n[1])}</span></div><img src="${n[0]}" alt="Nieuwsbrief voor ${esc(n[1])}" data-lb="${n[0]}" data-cap="Nieuwsbrief: ${esc(n[1])}">`; };
-  el.querySelector('.st-nbtabs').onclick = e => { const b = e.target.closest('button'); if (b) setN(+b.dataset.i); }; setN(0);
-  $$('[data-jump]').forEach(a => a.onclick = e => { e.preventDefault(); const t = el.querySelector('#' + a.dataset.jump); if (t) scrollTo({ top: t.getBoundingClientRect().top + scrollY - 90, behavior: 'smooth' }); });
+  el.querySelectorAll('[data-jump]').forEach(a => a.onclick = e => { e.preventDefault(); const t = el.querySelector('#' + a.dataset.jump); if (t) scrollTo({ top: t.getBoundingClientRect().top + scrollY - 90, behavior: 'smooth' }); });
   const form = el.querySelector('#st-form'), msg = el.querySelector('#st-msg');
   form.onsubmit = async e => { e.preventDefault(); const d = Object.fromEntries(new FormData(form));
     if (!d.naam || !/^\S+@\S+\.\S+$/.test(d.email || '') || !d.toestemming) { msg.textContent = 'Vul je naam en een geldig e-mailadres in, en vink het vakje aan.'; return; }
     form.querySelector('button').disabled = true; msg.textContent = 'Even geduld…';
-    try { await fetch('https://formsubmit.co/ajax/' + S.formulierMail, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify({ naam: d.naam, email: d.email, organisatie: d.organisatie || '', _subject: 'Interesse in je eindstagerapport', _template: 'table', _honey: d._honey || '' }) }); } catch (_) {}
-    form.innerHTML = `<h3>Bedankt, ${esc(d.naam)}!</h3><p>Je download staat klaar.</p><a class="btn lime" href="${S.rapport}" download target="_blank" rel="noopener">Download het rapport (PDF)</a>`; };
+    try { await fetch('https://formsubmit.co/ajax/' + S.formulierMail, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify({ naam: d.naam, email: d.email, _subject: 'Interesse in je eindstagerapport', _template: 'table', _honey: d._honey || '' }) }); } catch (_) {}
+    form.innerHTML = `<h3>Bedankt, ${esc(d.naam)}</h3><p>Lees het rapport hier op de website of download de PDF.</p><a class="btn lime" href="${online}">Lees het rapport online</a><a class="btn" href="${S.rapport}" download target="_blank" rel="noopener">Download PDF</a>`; };
   if (window._srScroll) { removeEventListener('scroll', window._srScroll); window._srScroll = null; }
 };
