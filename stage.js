@@ -26,10 +26,10 @@ window.STAGE = {
   /* Samenvatting: de stage in 30 seconden */
   kern: [
     ["6", "demo's van CertProof zelf gegeven, waarvan 3 volledig alleen"],
-    ["2", "klanten kopen het portaal aan na mijn demo"],
     ["7", "demo-afspraken uit mijn eerste twee nieuwsbrieven"],
     ["±600", "inschrijvingen gecontroleerd, nu met een AI-skill"],
-    ["2", "AI-skills gebouwd en overgedragen aan het team"]
+    ["2", "AI-skills gebouwd en overgedragen aan het team"],
+    ["10", "LinkedIn-posts klaar voor de campagne van 2027"]
   ],
 
   bedrijf: [
@@ -107,7 +107,7 @@ window.STAGE = {
       deed: ["De betaalstatus van ongeveer 600 inschrijvingen gecontroleerd.", "Een automatisatie met AI gebouwd die die controle overneemt, met een promptbestand voor collega's.", "Eerste offerte in Teamleader Focus en een eigen demo.", "Spamprobleem van de campagne opgelost met een eigen domein."],
       anders: "Een nieuwe taak, niet gepland: de betaalstatus. Dat was zoveel handwerk dat ik het idee kreeg om het te automatiseren. De draaidag ging niet door: de klant wou geen filmploeg." },
     { w: 5, d: "11/12", s: "Aandacht nodig", t: "Demo's",
-      deed: ["Drie demo's, waarvan twee volledig alleen. Beide klanten kopen het portaal aan.", "Twee extra nieuwsbrieven voor nieuwe doelgroepen, omdat de eerste twee 7 demo-afspraken opleverden.", "Een Q&A-mail voor alle inschrijvers van de webinar.", "Start van de overdracht met een mappenstructuur."],
+      deed: ["Drie demo's, waarvan twee volledig alleen, met opvolging en verslag.", "Twee extra nieuwsbrieven voor nieuwe doelgroepen, omdat de eerste twee 7 demo-afspraken opleverden.", "Een Q&A-mail voor alle inschrijvers van de webinar.", "Start van de overdracht met een mappenstructuur."],
       anders: "Er kwamen opnieuw nieuwe taken bij. Zelf demo's geven liep goed: ik voelde me zeker genoeg om ze alleen te doen." },
     { w: 6, d: "18/12", s: "Op schema", t: "Afronden en overdragen",
       deed: ["Een Claude-organisatieaccount opgezet voor het team, met Jolien als beheerder.", "Twee AI-skills overgedragen met demonstratie en handleidingen.", "Lemlist-campagne, nieuwsbrieven, posts en het demo-overzicht overgedragen.", "Een demo aan een groot logistiek bedrijf.", "Afsluiting met het team: Niek was tevreden."],
@@ -210,7 +210,7 @@ window.STAGE = {
       ["25/11", "Demo-gids", "Aanpak, demoscript, prijzen en vragen op papier."],
       ["26/11", "Eerste eigen demo", "14 minuten, aan een zusterbedrijf in Nederland."],
       ["3/12", "Demo met een collega", "Twee demo's, waarvan ik er één zelf gaf."],
-      ["10/12", "Volledig zelfstandig", "Twee demo's van een halfuur, met opvolging en verslag. Beide klanten kopen het portaal aan."],
+      ["10/12", "Volledig zelfstandig", "Twee demo's van een halfuur, met opvolging en verslag."],
       ["14/12", "Een groot logistiek bedrijf", "Concrete vragen, ze zien de meerwaarde en wachten op budget."]
     ],
     stappen: [["Afspraak", "Via de nieuwsbrief, Lemcal of na een telefoontje naar webinar-inschrijvers."], ["Demo", "Online in Teams, ongeveer 15 minuten tot een halfuur."], ["Opvolging", "Bedrijf toevoegen aan het portaal, beheerders aanmaken, terugkoppeling inplannen, verslag schrijven."]]
@@ -273,7 +273,7 @@ window.STAGE = {
 
   /* ---------- B. IMPACT ---------- */
   impact: [
-    { t: "Demo's", r: "In totaal gaf ik 6 demo's zelf, waarvan drie volledig zelfstandig met opvolging en verslag. **Twee klanten kopen het portaal aan.** Een groot logistiek bedrijf ziet de meerwaarde, maar wacht op een nieuwe aanwerving en budget.", b: "Bedrijven toegevoegd aan het portaal, beheerders aangemaakt, verslag geschreven (10/12)", s: "Gerealiseerd" },
+    { t: "Demo's", r: "In totaal gaf ik 6 demo's zelf, waarvan drie volledig zelfstandig met opvolging en verslag. Een groot logistiek bedrijf ziet de meerwaarde, maar wacht op een nieuwe aanwerving en budget.", b: "Bedrijven toegevoegd aan het portaal, beheerders aangemaakt, verslag geschreven (10/12)", s: "Gerealiseerd" },
     { t: "Nieuwsbrieven", r: "De nieuwsbrieven voor HR en preventieadviseurs leverden **7 demo-afspraken** op. Daarom startte ik nieuwsbrieven voor nieuwe persona's: ploegchefs en werfleiders, en zaakvoerders.", b: "Eerste demo-afspraken via de nieuwsbrief opgevolgd (3/12)", s: "Gerealiseerd" },
     { t: "Controle van de betaalstatus", r: "Ik controleerde de betaalstatus van **ongeveer 600 inschrijvingen** in MyPraxis aan de hand van Teamleader. Daarna bouwde ik een automatisatie die dit overneemt, met een handleiding zodat collega's het ook kunnen.", b: "Geïnstalleerd bij collega's (3/12), overgedragen met handleiding (15 tot 18/12)", s: "Gerealiseerd" },
     { t: "Claude-account voor het team", r: "Een organisatieaccount met Jolien als beheerder en **4 medewerkers**, met context over Normec Praxis. Twee skills overgezet, gedemonstreerd en gedocumenteerd.", b: "Tweede skill geïnstalleerd op de computer van Jolien (18/12)", s: "Gerealiseerd" },
@@ -281,7 +281,7 @@ window.STAGE = {
     { t: "Overdracht", r: "LinkedIn-posts, nieuwsbrieven, een plan voor 2027 en een overzicht van de demo's, gebundeld in een mappenstructuur met stappenplannen.", b: "Canva-map gedeeld en overgedragen aan marketing (17 en 18/12)", s: "Verwacht effect" }
   ],
   drie: {
-    gerealiseerd: ["6 demo's zelf gegeven", "2 klanten kopen CertProof aan", "7 demo-afspraken uit de nieuwsbrieven voor HR en preventie", "Betaalstatus van ongeveer 600 inschrijvingen gecontroleerd", "2 skills overgedragen aan het team", "1 offerte in Teamleader", "LinkedIn-posts online en ingepland"],
+    gerealiseerd: ["6 demo's zelf gegeven", "7 demo-afspraken uit de nieuwsbrieven voor HR en preventie", "Betaalstatus van ongeveer 600 inschrijvingen gecontroleerd", "2 skills overgedragen aan het team", "1 offerte in Teamleader", "LinkedIn-posts online en ingepland"],
     verwacht: ["De lemlist-campagne wordt na de kerstvakantie gelanceerd door collega's", "De algemene nieuwsbrief is gepland op 4 januari 2027; daarna beslist Niek welke nieuwsbrieven in wacht nog vertrekken, zodat niemand er twee krijgt", "Vanaf 1 januari krijgt elke klant drie maanden CertProof; de algemene nieuwsbrief legt uit hoe ze inloggen", "Jolien legt de skills verder uit aan de collega's", "Marketing post de tien LinkedIn-posts voor 2027 tussen 1 januari en 31 maart"],
     aanbevolen: ["De demo voor het importeren van externe certificaten vanuit een eigen Excel afwerken (70% klaar)", "Mail 2 met use cases versturen zodra die goedgekeurd zijn", "De demovideo's en de contactlijst van Jorne toevoegen aan de nieuwsbrieven"]
   },
@@ -569,84 +569,99 @@ window.renderRapport = function (el, H) {
 };
 
 /* =====================================================================
-   WEBSITE: de stagepagina zelf (interactief verhaal in 6 stappen).
+   WEBSITE: de stagepagina zelf, met een aparte sectie per hoofdtaak.
    Het volledige rapport staat achter het formulier (?rapport=1 of PDF).
    ===================================================================== */
-window.STAGE.reis = [
-  { k: "boek", kort: "Het boek", wanneer: "Dag 1 · 13/11",
-    titel: "Het begon met een boek",
-    tekst: ["Mijn eerste stagedag begon niet achter een computer, maar met **Slim Prospecteren** van Jorik Van den Bosch: een gids om structureel nieuwe B2B-klanten te vinden. Ik las het volledig uit, in 6 uur.",
-      "Het stond niet in mijn takenpakket, maar het werd de basis van de CertProof-campagne: de aanpak per persona en de opbouw van de mails."],
-    res: [["6 u", "gelezen op dag 1"], ["3", "persona's als basis voor de campagne"]],
-    stand: ["Gerealiseerd", "ok"] },
-  { k: "lemlist", kort: "Lemlist", wanneer: "Week 2 tot 6",
-    titel: "Een campagne voor nieuwe klanten",
-    tekst: ["In lemlist stelde ik een campagne op voor bedrijven die CertProof nog niet kennen, met een eigen aanpak voor drie persona's: preventieadviseur, HR en bedrijfsleider. Elke mail heeft een A- en een B-versie, en een automatische belstap via Aircall volgt op.",
-      "School of Sales gaf ons tips om de mails beter op te stellen, en Niek liet me ze herschrijven volgens probleem en oplossing. Toen de mails in de spam belandden, stapten we met IT over naar een eigen domein. Die mailbox moest eerst opwarmen, dus de campagne is opgesteld en overgedragen, maar nog **niet gelanceerd**."],
-    res: [["3", "persona's"], ["A/B", "versies per mail"], ["25,5 u", "werk aan de campagne"]],
-    stand: ["Opgesteld en overgedragen, nog niet gelanceerd", ""] },
-  { k: "nieuwsbrief", kort: "Nieuwsbrieven", wanneer: "Week 3 tot 6",
-    titel: "Nieuwsbrieven voor wie CertProof al kent",
-    tekst: ["Voor klanten en webinarinschrijvers schreef ik nieuwsbrieven per doelgroep, met telkens een knop om een demo van 15 minuten te plannen. De eerste twee, voor HR en preventieadviseurs, werden verstuurd en leverden **7 demo-afspraken** op.",
-      "In de laatste week besliste het bedrijf dat elke klant vanaf 1 januari drie maanden CertProof gratis krijgt. Daarom maakte ik nog een algemene nieuwsbrief die uitlegt hoe klanten inloggen. De vier nieuwsbrieven voor januari 2027 zijn klaar en overgedragen aan marketing."],
-    res: [["7", "demo-afspraken uit de eerste twee"], ["4", "nieuwsbrieven klaar voor januari 2027"]],
-    stand: ["Verstuurd en klaar voor januari", "ok"] },
-  { k: "posts", kort: "LinkedIn", wanneer: "Week 2 tot 6",
-    titel: "LinkedIn-posts in Canva",
-    tekst: ["Ik ontwierp posts in Canva in de huisstijl van Normec Praxis, eerst algemeen en daarna per persona. Ik werd beheerder van de bedrijfspagina en plande ze zelf in. De eerste post ging online op 24/11.",
-      "Voor 2027 maakte ik **tien nieuwe posts** over de gratis periode tot 31 maart, elk met een beeld en een tekst klaar om te kopiëren. Marketing plant ze in vanaf januari."],
-    res: [["24/11", "eerste post online"], ["10", "posts voor de campagne van 2027"]],
-    stand: ["Online en overgedragen", "ok"] },
-  { k: "demo", kort: "Demo's", wanneer: "Week 2 tot 6",
-    titel: "Van meekijken naar zelf demo's geven",
-    tekst: ["Eerst keek ik mee bij collega's. Daarna schreef ik een demo-gids met aanpak, script, prijzen en veelgestelde vragen, en gaf ik mijn eerste eigen demo.",
-      "In week 5 gaf ik twee demo's volledig zelfstandig, met opvolging en verslag. **Beide klanten kopen het portaal aan.**"],
-    res: [["6", "demo's zelf gegeven"], ["3", "volledig zelfstandig"], ["2", "klanten kopen CertProof aan"]],
-    stand: ["Gerealiseerd", "ok"] },
-  { k: "ai", kort: "AI-skills", wanneer: "Week 4 tot 6",
-    titel: "Twee AI-skills voor het team",
-    tekst: ["Op 30/11 vroeg Jolien me de betaalstatus van ongeveer 600 inschrijvingen in MyPraxis te controleren aan de hand van de facturen in Teamleader. Dat was veel handwerk, dus vroeg ik toestemming om het met AI te automatiseren.",
-      "Het werden twee skills voor Claude in Chrome. Na overleg met Niek zette ik een Claude-account op voor het team, met Jolien als beheerder en 4 medewerkers, en droeg ik **beide skills over met handleidingen**."],
-    res: [["±600", "inschrijvingen gecontroleerd"], ["2", "skills overgedragen"], ["1 + 4", "beheerder en medewerkers op het Claude-account"]],
-    stand: ["Gerealiseerd en overgedragen", "ok"] }
+/* Stappenplan van de lemlist-campagne: [datum, titel, uitleg] */
+window.STAGE.lemplan = [
+  ["13/11", "Het boek", "Op mijn eerste dag las ik Slim Prospecteren van Jorik Van den Bosch volledig uit (6 uur): een gids om structureel nieuwe B2B-klanten te vinden. De aanpak per persona werd de basis van de campagne."],
+  ["16 tot 19/11", "Drie persona's", "In lemlist werkte ik de campagne uit voor de preventieadviseur, HR en de bedrijfsleider, met een A- en een B-versie per mail. De contacten importeerde ik op basis van zoekwoorden."],
+  ["20/11", "School of Sales", "In een gesprek met Frank Billen van School of Sales kregen we tips om de mails beter op te stellen."],
+  ["24/11", "Mails herschreven", "Na feedback van Niek herschreef ik de mails volgens probleem en oplossing, met een duidelijke oproep: via Lemcal een Teams-gesprek van 15 minuten boeken (versie A) of de website bezoeken (versie B)."],
+  ["25/11", "Belstap via Aircall", "Ik koppelde Aircall aan lemlist: een automatische belstap in de campagne."],
+  ["1 tot 4/12", "Eigen domein", "De mails kwamen in de spam. Met Jorne van IT stapten we over naar een eigen betalend domein en losten we de foutmeldingen op."],
+  ["8/12", "Mailbox opwarmen", "De nieuwe mailbox moest eerst opwarmen. Op 8/12 stond de warmup-score op 67/100, dus de campagne kon pas na de kerstvakantie starten."],
+  ["18/12", "Overgedragen", "De campagne is afgewerkt en overgedragen aan Niek en Jorne, met mail 2 per sector in twee versies: met use cases zodra die goedgekeurd zijn, en algemeen zolang dat niet zo is. Collega's lanceren ze na de kerstvakantie."]
 ];
 
 window.renderStage = function (el, H) {
   if (/[?&]rapport=1/.test(location.search)) return window.renderRapport(el, H);
-  const S = window.STAGE, esc = H.esc, img = H.img, R = S.reis, C = S.campagne, N = S.nieuwsbrief, A = S.ai;
+  const S = window.STAGE, esc = H.esc, img = H.img, C = S.campagne, N = S.nieuwsbrief, A = S.ai, LP = S.lemplan, T = S.tiktok;
   const md = t => esc(t).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
   const online = '?rapport=1#project/stage-normec-praxis';
   const $$ = (q, r = el) => [...r.querySelectorAll(q)];
+  const taken = [["st-lemlist", "Lemlist-campagne"], ["st-posts", "LinkedIn-posts"], ["st-nieuwsbrief", "Nieuwsbrieven"], ["st-ai", "AI-skills"]];
+  const res = r => `<div class="sj-res">${r.map(x => `<div><b data-n="${esc(x[0])}">${esc(x[0])}</b><span>${esc(x[1])}</span></div>`).join('')}</div>`;
+  const kopT = (nr, eye, titel) => `<div class="sk-head"><b class="sk-nr">0${nr}</b><div><span class="eyebrow">Hoofdtaak ${nr} · ${esc(eye)}</span><h2>${esc(titel)}</h2></div></div>`;
 
   /* HERO */
   let h = `<div class="phead st-hero"><div class="wrap st-herogrid">
     <div><a class="crumb" href="#portfolio">← Terug naar portfolio</a><span class="eyebrow" style="color:var(--lime);display:flex">Stage · 13 november tot 18 december 2026</span><h1>Stage bij Normec Praxis</h1>
-    <p>Zes weken sales en marketing voor CertProof, het nieuwe portaal waarin bedrijven de attesten van hun medewerkers opvolgen. Van een boek op dag 1 tot twee AI-skills voor het team.</p>
-    <div class="sr-jump"><a href="#" data-jump="st-reis"><b>→</b>Bekijk mijn stage in 6 stappen</a><a href="#" data-jump="st-cta"><b>↓</b>Volledig stagerapport</a></div></div>
+    <p>Zes weken sales en marketing voor CertProof, het nieuwe portaal waarin bedrijven de attesten van hun medewerkers opvolgen.</p>
+    <div class="sr-jump"><a href="#" data-jump="st-taken"><b>→</b>Mijn vier hoofdtaken</a><a href="#" data-jump="st-cta"><b>↓</b>Volledig stagerapport</a></div></div>
     <div class="st-photo">${S.hero ? `<img src="${img(S.hero, 1000)}" alt="Victor aan het werk bij Normec Praxis" data-lb="${S.hero}" data-cap="Aan het werk bij Normec Praxis">` : ''}<div class="st-logo"><img src="${S.logo}" alt="Normec"><b>Praxis</b></div></div>
   </div></div>`;
   h += `<div class="band" style="padding-top:0"><div class="wrap"><div class="facts">${S.feiten.map(f => `<div><span>${esc(f[0])}</span><b>${esc(f[1])}</b></div>`).join('')}</div>`;
 
-  /* IN HET KORT + tellers */
-  h += `<div class="st-chap sj-intro"><div><span class="eyebrow">Mijn stage in het kort</span><h2>Een nieuw product, van campagne tot klant</h2>
-    <p>Normec Praxis geeft veiligheidsopleidingen zoals heftruck, hoogwerker en VCA. Tijdens mijn stage lanceerde het bedrijf CertProof, en dat werd de rode draad: ik werkte mee aan elk deel van de verkoop, en automatiseerde daarna twee controles voor het team.</p></div>
+  /* IN HET KORT */
+  h += `<div class="st-chap sj-intro"><div><span class="eyebrow">Mijn stage in het kort</span><h2>Een nieuw product, van campagne tot demo</h2>
+    <p>Normec Praxis geeft veiligheidsopleidingen zoals heftruck, hoogwerker en VCA. Tijdens mijn stage lanceerde het bedrijf CertProof, en dat werd de rode draad. Ik werkte aan een lemlist-campagne, LinkedIn-posts en nieuwsbrieven, gaf demo's, en automatiseerde twee controles met AI.</p></div>
     <div class="sj-count">${S.kern.map(k => `<div><b data-n="${esc(k[0])}">${esc(k[0])}</b><span>${esc(k[1])}</span></div>`).join('')}</div></div>`;
 
   /* CertProof zonder/met */
   h += `<div class="versus st-chap sj-cp"><div><span class="eyebrow" style="color:var(--lime)">Waar het om draait</span><h2>${esc(S.probleem.vraag)}</h2></div>
     <div><div class="switch" role="tablist" id="sj-sw"><button class="on" data-k="zonder">Zonder CertProof</button><button data-k="met">Met CertProof</button></div><ul class="st-list" id="sj-list"></ul></div></div>`;
 
-  /* DE REIS IN 6 STAPPEN */
-  h += `<div class="st-chap sj" id="st-reis"><div class="sj-top"><div><span class="eyebrow">Wat ik deed</span><h2>Mijn stage in 6 stappen</h2></div><p>Klik op een stap, gebruik de pijltjes of swipe.</p></div>
-    <ol class="sj-rail" role="tablist">${R.map((r, i) => `<li><button role="tab" data-i="${i}" aria-selected="${!i}"><b>${i + 1}</b><span>${esc(r.kort)}</span><em>${esc(r.wanneer)}</em></button></li>`).join('')}<i class="sj-prog" id="sj-prog"></i></ol>
-    <div class="sj-stage" id="sj-stage">${R.map((r, i) => `<section class="sj-panel${i ? '' : ' on'}" data-i="${i}" role="tabpanel"><div class="sj-txt">
-      <span class="sj-step">Stap ${i + 1} van ${R.length} · ${esc(r.wanneer)}</span><h3>${esc(r.titel)}</h3>${r.tekst.map(t => `<p>${md(t)}</p>`).join('')}
-      <div class="sj-res">${r.res.map(x => `<div><b data-n="${esc(x[0])}">${esc(x[0])}</b><span>${esc(x[1])}</span></div>`).join('')}</div>
-      <span class="sj-stand ${r.stand[1]}">${esc(r.stand[0])}</span></div><div class="sj-vis" data-k="${r.k}"></div></section>`).join('')}</div>
-    <div class="sj-nav"><button class="btn" id="sj-prev" aria-label="Vorige stap">← Vorige</button><span id="sj-pos">1 / ${R.length}</span><button class="btn lime" id="sj-next">Volgende stap →</button></div></div>`;
+  /* overzicht hoofdtaken */
+  h += `<div class="st-chap" id="st-taken"><span class="eyebrow">Wat ik deed</span><h2 style="margin-bottom:22px">Mijn vier hoofdtaken</h2>
+    <div class="sk-ov">${taken.map((t, i) => `<a href="#" data-jump="${t[0]}"><b>0${i + 1}</b><span>${esc(t[1])}</span><i>↓</i></a>`).join('')}</div></div>`;
+
+  /* 1. LEMLIST */
+  h += `<section class="st-chap sk" id="st-lemlist">${kopT(1, 'Week 1 tot 6', 'De lemlist-campagne')}
+    <div class="sk-intro"><p>Een campagne in lemlist om bedrijven te bereiken die CertProof nog niet kennen, met een eigen aanpak voor drie persona's. Ze begon bij een boek en groeide stap voor stap. De campagne is volledig opgesteld en overgedragen, maar werd tijdens mijn stage <b>nog niet gelanceerd</b>: de nieuwe mailbox moest eerst opwarmen.</p>
+    <div>${res(C.cijfers)}<span class="sj-stand">Opgesteld en overgedragen, nog niet gelanceerd</span></div></div>
+    <h3 class="sk-sub">Het stappenplan, van boek tot overdracht</h3>
+    <ol class="sk-plan" id="sk-plan">${LP.map((p, i) => `<li><button data-i="${i}" class="${i ? '' : 'on'}"><b>${i + 1}</b><span>${esc(p[1])}</span><em>${esc(p[0])}</em></button></li>`).join('')}</ol>
+    <div class="sk-pd" id="sk-pd"></div>
+    <div class="sk-pnav"><button class="btn" data-d="-1">← Vorige</button><button class="btn lime" data-d="1">Volgende stap →</button></div>
+    <h3 class="sk-sub">De mails in lemlist</h3>
+    <div class="sk-two"><div><p>Per persona dezelfde reeks: een eerste mail over het probleem en de oplossing, een tweede mail per sector, en daarna een automatische belstap via Aircall. Van elke mail bestaat een A- en een B-versie, met een andere oproep.</p></div>
+    <div class="sj-lem"><div class="sj-pers">${C.personas.map(p => `<span>${esc(p[0])}</span>`).join('')}</div>
+      <div class="switch" id="sj-ab"><button class="on" data-v="a">Versie A</button><button data-v="b">Versie B</button></div>
+      <ol class="sj-flow">${C.stappen.map((s, i) => `<li><button class="${i ? '' : 'on'}" data-i="${i}"><span>${esc(s.dag)}</span><b>${esc(s.titel)}</b></button></li>`).join('')}</ol>
+      <div class="sj-mail" id="sj-mail"></div></div></div></section>`;
+
+  /* 2. LINKEDIN */
+  const p27 = S.posts.filter(p => p[2] == 'Campagne 2027'), p1 = S.posts.filter(p => p[2] != 'Campagne 2027');
+  h += `<section class="st-chap sk" id="st-posts">${kopT(2, 'Ter ondersteuning van de campagne', 'LinkedIn-posts in Canva')}
+    <div class="sk-two"><div><p>Naast de mails moest CertProof ook zichtbaar zijn op LinkedIn. Ik ontwierp posts in Canva in de huisstijl van Normec Praxis, eerst algemeen en daarna per persona. Op LinkedIn viel de beeldkwaliteit tegen, dus herwerkte ik ze. Ik werd beheerder van de bedrijfspagina en plande de posts zelf in. De eerste post ging online op 24/11.</p>
+    <p>Voor 2027 maakte ik <b>tien nieuwe posts</b> over de gratis periode tot 31 maart, elk met een beeld en een tekst klaar om te kopiëren. Op 17/12 droeg ik ze over aan Brit van marketing.</p>
+    ${res([["24/11", "eerste post online"], ["10", "posts voor de campagne van 2027"]])}<span class="sj-stand ok">Online en overgedragen</span></div>
+    <div class="sj-li"><div class="switch" id="sj-lis"><button class="on" data-g="27">Campagne 2027 (${p27.length})</button><button data-g="1">Eerste posts (${p1.length})</button></div>
+      <div class="sj-car" data-g="27">${p27.map(p => `<figure data-lb="${p[0]}" data-cap="${esc(p[1])}"><img loading="lazy" src="${img(p[0], 700)}" alt="${esc(p[1])}"><figcaption>${esc(p[1])}</figcaption></figure>`).join('')}</div>
+      <div class="sj-car" data-g="1" hidden>${p1.map(p => `<figure data-lb="${p[0]}" data-cap="${esc(p[1])}"><img loading="lazy" src="${img(p[0], 700)}" alt="${esc(p[1])}"><figcaption><i>${esc(p[2])}</i>${esc(p[1])}</figcaption></figure>`).join('')}</div>
+      <div class="sj-carnav"><button aria-label="Vorige post" data-d="-1">←</button><button aria-label="Volgende post" data-d="1">→</button></div></div></div></section>`;
+
+  /* 3. NIEUWSBRIEVEN */
+  h += `<section class="st-chap sk" id="st-nieuwsbrief">${kopT(3, 'Week 3 tot 6', 'Nieuwsbrieven voor wie CertProof al kent')}
+    <div class="sk-two"><div><p>Voor klanten en webinarinschrijvers schreef ik nieuwsbrieven per doelgroep, met telkens een knop om een demo van 15 minuten te plannen. De eerste twee, voor HR en preventieadviseurs, werden verstuurd en leverden <b>7 demo-afspraken</b> op.</p>
+    <p>In de laatste week besliste het bedrijf dat elke klant vanaf 1 januari drie maanden CertProof gratis krijgt. Daarom maakte ik nog een algemene nieuwsbrief die uitlegt hoe klanten inloggen.</p>
+    ${res([["7", "demo-afspraken uit de eerste twee"], ["4", "nieuwsbrieven klaar voor januari 2027"]])}
+    <ul class="sr-nbl">${N.reeks.map(r => `<li><b>${esc(r[0])}</b><span class="${r[1] == 'Verstuurd' ? 'ok' : ''}">${esc(r[1])}</span></li>`).join('')}</ul></div>
+    <div class="sj-nb"><div class="tabs sj-nbt">${N.brieven.map((n, i) => `<button class="${i ? '' : 'on'}" data-i="${i}">${esc(n[1].replace(' en werfleiders', '').replace('inschrijvers', ''))}</button>`).join('')}</div>
+      <div class="sj-nbgrid"><figure class="st-nbshot sj-mailframe" id="sj-nbshot"></figure><div class="sj-nbinfo" id="sj-nbinfo"></div></div></div></div>
+    <p class="sj-src">Om privacyredenen staan er geen contactgegevens op deze pagina. De voorbeelden gebruiken een fictieve aanhef.</p></section>`;
+
+  /* 4. AI-SKILLS */
+  h += `<section class="st-chap sk sk-dark" id="st-ai">${kopT(4, 'Week 4 tot 6', 'Twee AI-skills voor het team')}
+    <div class="sk-two"><div><p>Op 30/11 vroeg Jolien me de betaalstatus van ongeveer 600 inschrijvingen in MyPraxis te controleren aan de hand van de facturen in Teamleader. Dat was veel handwerk, dus vroeg ik toestemming om het met AI te automatiseren.</p>
+    <p>Zo maakte ik twee skills voor Claude in Chrome. Na overleg met Niek zette ik een Claude-account op voor het team, met Jolien als beheerder en 4 medewerkers, en droeg ik <b>beide skills over met handleidingen</b>.</p>
+    ${res([["±600", "inschrijvingen gecontroleerd"], ["2", "AI-skills overgedragen"], ["1 + 4", "beheerder en medewerkers op het Claude-account"]])}
+    <div class="switch" id="sj-vn"><button class="on" data-k="voor">Vroeger, met de hand</button><button data-k="na">Nu, met de skill</button></div><ul class="st-list" id="sj-vnl"></ul></div>
+    <div class="sj-ai"><div class="sj-sk">${A.skills.map((s, i) => `<button class="${i ? '' : 'on'}" data-i="${i}"><code>${esc(s.naam)}</code><b>${esc(s.titel)}</b></button>`).join('')}</div>
+      <div class="sj-skd" id="sj-skd"></div><p class="sj-src">Om veiligheidsredenen toon ik geen schermen van het interne portaal of klantgegevens.</p></div></div></section>`;
 
   /* TIKTOK */
-  const T = S.tiktok;
   h += `<div class="st-chap sj-tt"><div class="st-phone"><video src="${T.video}" poster="${T.poster}" controls playsinline preload="none"></video></div>
     <div><span class="eyebrow">Een dag op stage</span><h2>Mijn stagedag op TikTok</h2><p>${esc(T.tekst)}</p>
     ${T.momenten ? `<p class="sj-tthint">Klik op een moment om ernaartoe te springen.</p><ol class="sj-ttm">${T.momenten.map(m => `<li><button data-t="${m[0]}">${m[1] ? `<b>${esc(m[1])}</b>` : ''}${esc(m[2])}</button></li>`).join('')}</ol>` : ''}<span class="st-school">Schoolopdracht</span></div></div>`;
@@ -676,62 +691,37 @@ window.renderStage = function (el, H) {
   h += `<div class="cta" style="margin-top:56px"><a class="btn" href="#portfolio">← Alle projecten</a><a class="btn lime" href="#contact">Contact</a></div></div></div>`;
   el.innerHTML = h;
 
-  /* ---------- visuals per stap ---------- */
-  const vis = {
-    boek: () => `<figure class="sj-book" data-lb="${S.boek.foto}" data-cap="Slim Prospecteren – Jorik Van den Bosch"><img loading="lazy" src="${img(S.boek.foto, 700)}" alt="Het boek Slim Prospecteren"></figure>
-      <div class="sj-arrow"><span>Aanpak per persona</span><i>→</i><span>Basis voor de campagne</span></div>`,
-    lemlist: () => `<div class="sj-lem"><div class="sj-pers">${C.personas.map(p => `<span>${esc(p[0])}</span>`).join('')}</div>
-      <div class="switch" id="sj-ab"><button class="on" data-v="a">Versie A</button><button data-v="b">Versie B</button></div>
-      <ol class="sj-flow">${C.stappen.map((s, i) => `<li><button class="${i ? '' : 'on'}" data-i="${i}"><span>${esc(s.dag)}</span><b>${esc(s.titel)}</b></button></li>`).join('')}</ol>
-      <div class="sj-mail" id="sj-mail"></div>
-      <ol class="sj-evo">${C.verloop.map(v => `<li><span>${esc(v[0])}</span>${esc(v[1])}</li>`).join('')}</ol></div>`,
-    nieuwsbrief: () => `<div class="sj-nb"><div class="tabs sj-nbt">${N.brieven.map((n, i) => `<button class="${i ? '' : 'on'}" data-i="${i}">${esc(n[1].replace(' en werfleiders', '').replace('inschrijvers', ''))}</button>`).join('')}</div>
-      <div class="sj-nbgrid"><figure class="st-nbshot sj-mailframe" id="sj-nbshot"></figure><div class="sj-nbinfo" id="sj-nbinfo"></div></div></div>`,
-    posts: () => { const p27 = S.posts.filter(p => p[2] == 'Campagne 2027'), p1 = S.posts.filter(p => p[2] != 'Campagne 2027');
-      return `<div class="sj-li"><div class="switch" id="sj-lis"><button class="on" data-g="27">Campagne 2027 (${p27.length})</button><button data-g="1">Eerste posts (${p1.length})</button></div>
-      <div class="sj-car" id="sj-car" data-g="27">${p27.map(p => `<figure data-lb="${p[0]}" data-cap="${esc(p[1])}"><img loading="lazy" src="${img(p[0], 700)}" alt="${esc(p[1])}"><figcaption>${esc(p[1])}</figcaption></figure>`).join('')}</div>
-      <div class="sj-car" data-g="1" hidden>${p1.map(p => `<figure data-lb="${p[0]}" data-cap="${esc(p[1])}"><img loading="lazy" src="${img(p[0], 700)}" alt="${esc(p[1])}"><figcaption><i>${esc(p[2])}</i>${esc(p[1])}</figcaption></figure>`).join('')}</div>
-      <div class="sj-carnav"><button aria-label="Vorige post" data-d="-1">←</button><button aria-label="Volgende post" data-d="1">→</button></div></div>`; },
-    demo: () => `<ol class="sj-ladder">${S.demo.ladder.map((l, i) => `<li style="--i:${i}"><span>${esc(l[0])}</span><b>${esc(l[1])}</b><p>${esc(l[2])}</p></li>`).join('')}</ol>`,
-    ai: () => `<div class="sj-ai"><div class="switch" id="sj-vn"><button class="on" data-k="voor">Vroeger, met de hand</button><button data-k="na">Nu, met de skill</button></div><ul class="st-list" id="sj-vnl"></ul>
-      <div class="sj-sk">${A.skills.map((s, i) => `<button class="${i ? '' : 'on'}" data-i="${i}"><code>${esc(s.naam)}</code><b>${esc(s.titel)}</b></button>`).join('')}</div>
-      <div class="sj-skd" id="sj-skd"></div><p class="sj-src">Om veiligheidsredenen toon ik geen schermen van het interne portaal of klantgegevens.</p></div>`
-  };
-  $$('.sj-vis').forEach(v => v.innerHTML = vis[v.dataset.k]());
-
-  /* tellers: tel op vanaf 0 als ze in beeld komen */
+  /* tellers */
   const tel = b => { if (/\//.test(b.dataset.n)) return; const m = b.dataset.n.match(/^([^\d]*)(\d+)(.*)$/); if (!m || b.dataset.done) return; b.dataset.done = 1; const doel = +m[2], t0 = performance.now(), dur = 900;
     const stap = t => { const p = Math.min(1, (t - t0) / dur), v = Math.round(doel * (1 - Math.pow(1 - p, 3))); b.textContent = m[1] + v + m[3]; if (p < 1) requestAnimationFrame(stap); }; requestAnimationFrame(stap); };
   const io = 'IntersectionObserver' in window ? new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { tel(e.target); io.unobserve(e.target); } }), { threshold: .6 }) : null;
-  const watch = r => $$('[data-n]', r).forEach(b => io ? io.observe(b) : 0);
-  watch(el.querySelector('.sj-count')); watch(el.querySelector('.sj-exp'));
+  if (io) $$('[data-n]').forEach(b => io.observe(b));
 
-  /* zonder / met */
+  /* zonder / met, vroeger / nu */
   const tog = (sw, list, data) => { const set = k => { $$('button', sw).forEach(b => b.classList.toggle('on', b.dataset.k == k)); list.className = 'st-list ' + (k == 'na' || k == 'met' ? 'met' : 'zonder'); list.innerHTML = data[k].map(x => `<li>${esc(x)}</li>`).join(''); }; sw.onclick = e => { const b = e.target.closest('button'); if (b) set(b.dataset.k); }; set(sw.querySelector('button').dataset.k); };
   tog(el.querySelector('#sj-sw'), el.querySelector('#sj-list'), S.probleem);
   tog(el.querySelector('#sj-vn'), el.querySelector('#sj-vnl'), A);
 
-  /* de reis */
-  let cur = 0; const panels = $$('.sj-panel'), tabs = $$('.sj-rail button'), prog = el.querySelector('#sj-prog'), pos = el.querySelector('#sj-pos'), stageEl = el.querySelector('#sj-stage');
-  const go = (i, scroll) => { cur = (i + R.length) % R.length;
-    panels.forEach((p, j) => p.classList.toggle('on', j == cur)); tabs.forEach((b, j) => { b.classList.toggle('on', j == cur); b.classList.toggle('done', j < cur); b.setAttribute('aria-selected', j == cur); });
-    prog.style.setProperty('--p', cur / (R.length - 1)); pos.textContent = `${cur + 1} / ${R.length}`;
-    el.querySelector('#sj-next').textContent = cur == R.length - 1 ? 'Opnieuw bekijken ↺' : 'Volgende stap →';
-    $$('[data-n]', panels[cur]).forEach(b => { delete b.dataset.done; tel(b); });
-    if (scroll) { const t = el.querySelector('.sj-rail'); if (t.getBoundingClientRect().top < 60) scrollTo({ top: t.getBoundingClientRect().top + scrollY - 90, behavior: 'smooth' }); } };
-  el.querySelector('.sj-rail').onclick = e => { const b = e.target.closest('button'); if (b) go(+b.dataset.i); };
-  el.querySelector('#sj-prev').onclick = () => go(cur - 1, 1); el.querySelector('#sj-next').onclick = () => go(cur + 1, 1);
-  el.querySelector('#st-reis').addEventListener('keydown', e => { if (e.target.matches('input,textarea')) return; if (e.key == 'ArrowRight') { go(cur + 1); e.preventDefault(); } if (e.key == 'ArrowLeft') { go(cur - 1); e.preventDefault(); } });
-  let x0 = null; stageEl.addEventListener('touchstart', e => { if (!e.target.closest('.sj-car,.st-nbshot')) x0 = e.touches[0].clientX; }, { passive: true });
-  stageEl.addEventListener('touchend', e => { if (x0 == null) return; const dx = e.changedTouches[0].clientX - x0; x0 = null; if (Math.abs(dx) > 60) go(cur + (dx < 0 ? 1 : -1)); });
-  go(0);
+  /* lemlist: stappenplan */
+  let pc = 0; const pd = el.querySelector('#sk-pd'), plan = el.querySelector('#sk-plan');
+  const setP = i => { pc = (i + LP.length) % LP.length; const p = LP[pc];
+    $$('button', plan).forEach((b, j) => { b.classList.toggle('on', j == pc); b.classList.toggle('done', j < pc); }); plan.style.setProperty('--p', pc / (LP.length - 1));
+    pd.innerHTML = `${pc == 0 ? `<figure class="sk-book" data-lb="${S.boek.foto}" data-cap="Slim Prospecteren – Jorik Van den Bosch"><img src="${img(S.boek.foto, 400)}" alt="Het boek Slim Prospecteren"></figure>` : ''}<div><span>Stap ${pc + 1} van ${LP.length} · ${esc(p[0])}</span><h3>${esc(p[1])}</h3><p>${esc(p[2])}</p></div>`;
+    const ab = plan.querySelector('button.on'); if (ab && plan.scrollWidth > plan.clientWidth) plan.scrollTo({ left: ab.offsetLeft - plan.clientWidth / 2 + ab.offsetWidth / 2, behavior: 'smooth' }); };
+  plan.onclick = e => { const b = e.target.closest('button'); if (b) setP(+b.dataset.i); };
+  el.querySelector('.sk-pnav').onclick = e => { const b = e.target.closest('button'); if (b) setP(pc + +b.dataset.d); }; setP(0);
 
-  /* lemlist: A/B en stappen */
+  /* lemlist: A/B */
   let v = 'a', ms = 0; const mail = el.querySelector('#sj-mail');
   const setM = () => { const s = C.stappen[ms]; $$('.sj-flow button').forEach(b => b.classList.toggle('on', +b.dataset.i == ms)); $$('#sj-ab button').forEach(b => b.classList.toggle('on', b.dataset.v == v));
     mail.innerHTML = `<span>${esc(s.dag)} · ${esc(s.kanaal)}${s.b ? ` · versie ${v.toUpperCase()}` : ''}</span><p>${esc(v == 'b' && s.b ? s.b : s.a)}</p>`; };
   el.querySelector('.sj-flow').onclick = e => { const b = e.target.closest('button'); if (b) { ms = +b.dataset.i; setM(); } };
   el.querySelector('#sj-ab').onclick = e => { const b = e.target.closest('button'); if (b) { v = b.dataset.v; setM(); } }; setM();
+
+  /* LinkedIn */
+  const lis = el.querySelector('#sj-lis'), cars = $$('.sj-car');
+  lis.onclick = e => { const b = e.target.closest('button'); if (!b) return; $$('button', lis).forEach(x => x.classList.toggle('on', x == b)); cars.forEach(c => { c.hidden = c.dataset.g != b.dataset.g; c.scrollLeft = 0; }); };
+  el.querySelector('.sj-carnav').onclick = e => { const b = e.target.closest('button'); if (!b) return; const c = cars.find(x => !x.hidden), f = c.querySelector('figure'); c.scrollBy({ left: (+b.dataset.d) * (f.offsetWidth + 14), behavior: 'smooth' }); };
 
   /* nieuwsbrieven */
   const nbS = el.querySelector('#sj-nbshot'), nbI = el.querySelector('#sj-nbinfo');
@@ -740,22 +730,17 @@ window.renderStage = function (el, H) {
     nbI.innerHTML = `<span>Onderwerp</span><b>${esc(n[2])}</b>${n[4] ? `<span>Preheader</span><p>${esc(n[4])}</p>` : ''}<div class="sj-nbmeta">${n[3] ? `<em><strong>${esc(n[3])}</strong> contacten</em>` : `<em>Alle klanten met CertProof</em>`}</div><p class="sj-nbst">${esc(n[5] || '')}</p>`; };
   el.querySelector('.sj-nbt').onclick = e => { const b = e.target.closest('button'); if (b) setN(+b.dataset.i); }; setN(0);
 
-  /* LinkedIn-carrousel */
-  const lis = el.querySelector('#sj-lis'), cars = $$('.sj-car');
-  lis.onclick = e => { const b = e.target.closest('button'); if (!b) return; $$('button', lis).forEach(x => x.classList.toggle('on', x == b)); cars.forEach(c => { c.hidden = c.dataset.g != b.dataset.g; c.scrollLeft = 0; }); };
-  el.querySelector('.sj-carnav').onclick = e => { const b = e.target.closest('button'); if (!b) return; const c = cars.find(x => !x.hidden), f = c.querySelector('figure'); c.scrollBy({ left: (+b.dataset.d) * (f.offsetWidth + 14), behavior: 'smooth' }); };
+  /* AI-skills */
+  const skd = el.querySelector('#sj-skd');
+  const setS = i => { const s = A.skills[i]; $$('.sj-sk button').forEach(b => b.classList.toggle('on', +b.dataset.i == i));
+    skd.innerHTML = `<p>${esc(s.tekst)}</p><ol>${(s.werking || []).map(w => `<li><b>${esc(w[0])}</b><span>${esc(w[1])}</span></li>`).join('')}</ol><ul>${s.regels.map(r => `<li>${esc(r)}</li>`).join('')}</ul>`; };
+  el.querySelector('.sj-sk').onclick = e => { const b = e.target.closest('button'); if (b) setS(+b.dataset.i); }; setS(0);
 
   /* TikTok: spring naar een moment */
   const vid = el.querySelector('.sj-tt video'), ttm = el.querySelector('.sj-ttm');
   if (vid && ttm) { ttm.onclick = e => { const b = e.target.closest('button'); if (!b) return; vid.preload = 'auto'; const t = +b.dataset.t, play = () => { vid.currentTime = t; vid.play().catch(() => {}); };
       vid.readyState >= 1 ? play() : (vid.addEventListener('loadedmetadata', play, { once: true }), vid.load()); };
     vid.addEventListener('timeupdate', () => { const t = vid.currentTime; let a = -1; T.momenten.forEach((m, i) => { if (t >= m[0]) a = i; }); [...ttm.querySelectorAll('button')].forEach((b, i) => b.classList.toggle('on', i == a)); }); }
-
-  /* AI-skills */
-  const skd = el.querySelector('#sj-skd');
-  const setS = i => { const s = A.skills[i]; $$('.sj-sk button').forEach(b => b.classList.toggle('on', +b.dataset.i == i));
-    skd.innerHTML = `<p>${esc(s.tekst)}</p><ol>${(s.werking || []).map(w => `<li><b>${esc(w[0])}</b><span>${esc(w[1])}</span></li>`).join('')}</ol><ul>${s.regels.map(r => `<li>${esc(r)}</li>`).join('')}</ul>`; };
-  el.querySelector('.sj-sk').onclick = e => { const b = e.target.closest('button'); if (b) setS(+b.dataset.i); }; setS(0);
 
   $$('[data-jump]').forEach(a => a.onclick = e => { e.preventDefault(); const t = el.querySelector('#' + a.dataset.jump); if (t) scrollTo({ top: t.getBoundingClientRect().top + scrollY - 90, behavior: 'smooth' }); });
 
