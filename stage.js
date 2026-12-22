@@ -644,13 +644,14 @@ window.renderStage = function (el, H) {
 
   /* 3. NIEUWSBRIEVEN */
   h += `<section class="st-chap sk" id="st-nieuwsbrief">${kopT(3, 'Week 3 tot 6', 'Nieuwsbrieven voor wie CertProof al kent')}
-    <div class="sk-two"><div><p>Voor klanten en webinarinschrijvers schreef ik nieuwsbrieven per doelgroep, met telkens een knop om een demo van 15 minuten te plannen. De eerste twee, voor HR en preventieadviseurs, werden verstuurd en leverden <b>7 demo-afspraken</b> op.</p>
-    <p>In de laatste week besliste het bedrijf dat elke klant vanaf 1 januari drie maanden CertProof gratis krijgt. Daarom maakte ik nog een algemene nieuwsbrief die uitlegt hoe klanten inloggen.</p>
-    ${res([["7", "demo-afspraken uit de eerste twee"], ["4", "nieuwsbrieven klaar voor januari 2027"]])}
-    <ul class="sr-nbl">${N.reeks.map(r => `<li><b>${esc(r[0])}</b><span class="${r[1] == 'Verstuurd' ? 'ok' : ''}">${esc(r[1])}</span></li>`).join('')}</ul></div>
-    <div class="sj-nb"><div class="tabs sj-nbt">${N.brieven.map((n, i) => `<button class="${i ? '' : 'on'}" data-i="${i}">${esc(n[1].replace(' en werfleiders', '').replace('inschrijvers', ''))}</button>`).join('')}</div>
-      <div class="sj-nbgrid"><figure class="st-nbshot sj-mailframe" id="sj-nbshot"></figure><div class="sj-nbinfo" id="sj-nbinfo"></div></div></div></div>
-    <p class="sj-src">Om privacyredenen staan er geen contactgegevens op deze pagina. De voorbeelden gebruiken een fictieve aanhef.</p></section>`;
+    <div class="sk-intro"><div><p>Voor klanten en webinarinschrijvers schreef ik nieuwsbrieven per doelgroep, met telkens een knop om een demo van 15 minuten te plannen. De eerste twee, voor HR en preventieadviseurs, werden verstuurd en leverden <b>7 demo-afspraken</b> op.</p>
+    <p>In de laatste week besliste het bedrijf dat elke klant vanaf 1 januari drie maanden CertProof gratis krijgt. Daarom maakte ik nog een algemene nieuwsbrief die uitlegt hoe klanten inloggen.</p></div>
+    <div>${res([["7", "demo-afspraken uit de eerste twee"], ["4", "nieuwsbrieven klaar voor januari 2027"]])}
+    <ul class="sr-nbl">${N.reeks.map(r => `<li><b>${esc(r[0])}</b><span class="${r[1] == 'Verstuurd' ? 'ok' : ''}">${esc(r[1])}</span></li>`).join('')}</ul></div></div>
+    <h3 class="sk-sub">De vier nieuwsbrieven van januari 2027</h3>
+    <div class="sj-nb"><div class="tabs sj-nbt">${N.brieven.map((n, i) => `<button class="${i ? '' : 'on'}" data-i="${i}">${esc(n[1])}</button>`).join('')}</div>
+      <div class="nb2"><figure class="st-nbshot nb2-frame" id="sj-nbshot"></figure><div class="sj-nbinfo nb2-info" id="sj-nbinfo"></div></div></div>
+    <p class="sj-src">Scroll in de nieuwsbrief om ze volledig te lezen, of klik erop om ze groot te openen. Om privacyredenen staan er geen contactgegevens op deze pagina; de voorbeelden gebruiken een fictieve aanhef.</p></section>`;
 
   /* 4. AI-SKILLS */
   h += `<section class="st-chap sk sk-dark" id="st-ai">${kopT(4, 'Week 4 tot 6', 'Twee AI-skills voor het team')}
