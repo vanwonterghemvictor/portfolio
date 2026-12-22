@@ -627,3 +627,12 @@
 .ai2-flow li+li:before{color:var(--c)}
 .ai2-flow i{background:color-mix(in srgb,var(--c) 18%,transparent);color:var(--c)}
 @media(max-width:600px){.ai2-tabs button{font-size:16px;padding:12px 14px}}
+
+/* Nieuwsbrieven groot en leesbaar */
+.nb2{display:grid;grid-template-columns:minmax(0,680px) minmax(0,1fr);gap:22px;align-items:start;margin-top:14px}
+.nb2-frame{transform:none;max-height:min(80vh,860px);margin:0}
+.nb2-frame img{width:100%}
+.nb2-info{position:sticky;top:100px}
+.nb2-info b{font-size:20px}
+.sj-nbt button{font-size:15px}
+@media(max-width:1000px){.nb2{grid-template-columns:1fr}.nb2-info{position:static;order:-1}.nb2-frame{max-height:75vh}}
